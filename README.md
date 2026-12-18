@@ -82,8 +82,9 @@ Reconstruction uses saved decisions and measurements. A fresh search generates n
 | Closed-loop search vs. independent Best-of-6 | **75/105 vs. 64/105** accepted searches | 35 matrices, three searches per matrix and method, six proposals per search |
 | Selected configurations from those searches | **30.1% lower solve time**, **4.5% lower deployment time** | Independent replay on the 20 matrices accepted by both methods in all three repetitions. Across all 35 matrices, median full search time was **75.23 s vs. 53.37 s**. |
 | Knowledge plus retrieved experience vs. knowledge alone | **38/42 vs. 19/42** selected configurations met the performance target in independent replay | Three searches per held-out PDE parameter point. Both conditions accepted 42/42 searches. The target required a verified solve within 1.05 times the best stable fixed recipe's solve time. |
+| Five identical presets, 32 right-hand sides per batch | **33.8% lower batch deployment time vs. SMAC** (95% paired-matrix bootstrap interval 10.3–53.1%) | Three proposals per search. ATSolver accepted 24/35 matrices and SMAC accepted 20/35. The timing comparison uses the 20 joint successes. Against model-based search on 24 joint successes, the reduction was 5.1%. |
 
-Solve time covers numerical solution. Deployment adds preprocessing, setup, and any required state transfer. Full search includes proposal generation and the cost of attempted trials through verification. The [cost analysis](experiments/cost_accounting/) compares search plus repeated deployment under explicit reuse assumptions.
+Solve time covers numerical solution. Deployment adds preprocessing, setup, and any required state transfer. Full search includes proposal generation and the cost of attempted trials through verification. The [reported matched-space comparisons](https://openreview.net/forum?id=xG43DNdNfo&noteId=Y1ed1p0Ycl) give the additional baseline results. The [cost analysis](experiments/cost_accounting/) evaluates search plus repeated verified deployments. Against SMAC in the 32-RHS comparison, eight of the 20 joint successes had lower projected total time after 100 additional batches.
 
 ## Citation
 
