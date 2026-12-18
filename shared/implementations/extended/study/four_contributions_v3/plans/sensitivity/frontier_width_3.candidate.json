@@ -1,0 +1,3963 @@
+{
+  "analysis_revision": "native_sensitivity_ofat_v1",
+  "analysis_seed": 20260810,
+  "arm_order_rule": "sha256_campaign_seed_permutation_v1",
+  "artifact_bindings": null,
+  "best_of_n_width": 3,
+  "bootstrap_samples": 10000,
+  "epsilon_b": 1e-15,
+  "evaluation_panel": {
+    "active_agent_arms": {
+      "RQ3_M": [
+        "joint_seeded_atsolver"
+      ],
+      "RQ3_Q": [
+        "joint_seeded_atsolver"
+      ]
+    },
+    "benchmark_evidence_tier": "teacher_screened_primary_population",
+    "benchmark_id": "advisor-research-v1-35",
+    "best_of_n_width": 3,
+    "candidate_budget_per_arm": 3,
+    "claim_eligibility": "eligible_for_prespecified_controller_contrasts_after_linux_reprobe_approval_freeze_and_complete_postflight",
+    "classification": [
+      "S"
+    ],
+    "comparison_protocol": "native_sensitivity_ofat_v1",
+    "comparison_system_class": "method",
+    "comparison_system_id": "best_of_n_seeded_atsolver",
+    "confirmatory_default": false,
+    "evidence_tier": "diagnostic",
+    "execution_platform": "autopcg_native_v1",
+    "expert_prior_condition": "expert_guided",
+    "expert_prior_enabled": true,
+    "expert_prior_sha256": "2c90b7113745cca39ba45c70941d5122eae19c6c92819f2a916e5ac3597ae367",
+    "fixed_default_uses_llm": false,
+    "formal_native_resources_required": true,
+    "implementation_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+    "include_seeded_atsolver": true,
+    "incumbent_noise_margin_policy": "disabled_zero",
+    "intended_execution_evidence_tier": "formal_evaluation_after_review_and_freeze",
+    "legacy_628_population_role": "historical_protocol_reference_only",
+    "llm_systems_share_expert_prior": true,
+    "native_driver_binding": {
+      "backend_versions": {
+        "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+        "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+      },
+      "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+      "execution_platform": "autopcg_native_v1",
+      "hypre": {
+        "commit": "9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+        "executable_sha256": "6383fe30063a83e545fa82142ef5a429cd5f9bc68d6808785c42f56ddb1fa5cd",
+        "receipt_sha256": "059f594404ee1a52951099ac1a3f3bee91830fac4646eb26eb7af20d3184caa0",
+        "version": "3.1.0"
+      },
+      "resource_contract": "linux_cgroup_v2_required_for_formal_efficacy",
+      "schema_version": "atsolver-native-driver-binding-v1",
+      "superlu_serial": {
+        "commit": "9c2665629b1fcc003726c87118dd1ccb895d94f8",
+        "executable_sha256": "3925daf9810ec5ffc7bbebb5a67b192a611f1f7e6e78f55f19af45e4ae445e53",
+        "receipt_sha256": "39435d92ac012c9f0ed242078faacaf84199b325db90b2fa22c49d6a7707cac9",
+        "version": "7.0.0"
+      }
+    },
+    "no_hidden_rescue": true,
+    "population_candidate_sha256": "bf88e453300de27e586666b4f366fc5ae0fc7ca16304a48d2acdac6ac4ae188b",
+    "population_family_group_count": 32,
+    "population_generator_counts": {
+      "matrix_market": 29,
+      "mfem_assembly": 6
+    },
+    "population_id": "advisor-research-v1",
+    "population_selection_mode": "teacher_native_probe_outcome_stratified_before_current_controller_evaluation",
+    "population_split_counts": {
+      "main": 35
+    },
+    "population_workload_count": 35,
+    "provider_reasoning_effort": "medium",
+    "provider_sampling_policy": "openai_gpt_5_6_terra_temperature_omitted_reasoning_effort_medium",
+    "resource_contract": "linux_cgroup_v2_kernel_enforced",
+    "result_pooling_rule": "never_pool_sensitivity_with_confirmatory",
+    "seeded_repair_protocol": {
+      "diversity_rule": "distinct_solver_preconditioner_then_fill_v1",
+      "frontier_width": 3,
+      "initial_width": 3,
+      "repairs_per_branch": 2,
+      "scheduling_rule": "shared_sequential_full_history_v1",
+      "selection_rule": "verified_feasibility_coverage_residual_cost_v1"
+    },
+    "sensitivity_axis": "frontier_width",
+    "sensitivity_design": "prespecified_one_factor_at_a_time",
+    "sensitivity_value": 3,
+    "source_population_evidence_tier": "teacher_development_at_selection_time",
+    "supporting_feedback_arms": [],
+    "supporting_reference_arms": []
+  },
+  "f2_eligibility_rule": "prespecified_parent_failure",
+  "f2_placebo_bank_path": null,
+  "failure_penalty_sec": 180.0,
+  "horizon": 3,
+  "plan_id": "final-native-sensitivity-frontier_width_3",
+  "plan_sha256": "d6ca21750ac123c67c0b15e81315d9c888e4078cbe1f7a31a5ec50e5f4c732a1",
+  "protocol_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+  "provider": {
+    "cache_creation_price_per_million_usd": null,
+    "cache_read_price_per_million_usd": 0.2,
+    "effort": "medium",
+    "input_price_per_million_usd": 2.0,
+    "max_completion_tokens": 8192,
+    "model_id": "gpt-5.6-terra",
+    "output_price_per_million_usd": 12.0,
+    "pricing_source": "OpenAI GPT-5.6 Terra model page, https://developers.openai.com/api/docs/models/compare, accessed 2026-09-15",
+    "provider": "openai",
+    "request_seed_supported": false,
+    "retry_policy": {
+      "backoff_multiplier": 2.0,
+      "initial_backoff_sec": 0.5,
+      "jitter_ratio": 0.25,
+      "max_attempts": 4,
+      "max_backoff_sec": 8.0,
+      "max_retry_after_sec": 10.0,
+      "max_total_retry_sleep_sec": 10.0,
+      "respect_retry_after": true,
+      "retry_on_transport_error": true,
+      "retryable_http_statuses": [
+        408,
+        409,
+        425,
+        429,
+        500,
+        502,
+        503,
+        504,
+        529
+      ]
+    },
+    "temperature": null,
+    "thinking_level": null,
+    "timeout_sec": 90.0,
+    "transport": "openai_chat"
+  },
+  "purpose": "formal_evaluation",
+  "retiming_repeats": null,
+  "retrieval_corpus_path": "rq4_frozen_corpus.json",
+  "retrieval_limit": 4,
+  "rq1_arms": [
+    "best_of_n_seeded_atsolver"
+  ],
+  "rq3_m_control_bundle_path": null,
+  "seeded_repair_protocol": {
+    "diversity_rule": "distinct_solver_preconditioner_then_fill_v1",
+    "frontier_width": 3,
+    "initial_width": 3,
+    "repairs_per_branch": 2,
+    "scheduling_rule": "shared_sequential_full_history_v1",
+    "selection_rule": "verified_feasibility_coverage_residual_cost_v1"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "sequential_atsolver_protocol": {
+    "accepted_transition_rule": "stop_or_verified_cost_refinement_v1",
+    "controller_rule": "one_typed_decision_per_charged_slot_v1",
+    "failure_transition_rule": "diagnosis_grounded_local_or_global_revision_v1",
+    "history_rule": "all_trusted_current_unit_history_v1",
+    "q_transition_rule": "verified_commit_then_next_position_v1",
+    "schema_version": "atsolver-sequential-policy-v1",
+    "selection_rule": "verified_lowest_deployment_cost_within_contract_v1"
+  },
+  "single_tune_funnel_protocol": null,
+  "status": "draft",
+  "worker_timeout_sec": 240.0,
+  "workloads": [
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-poisson3d-c20",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 20,
+              "expected_file_sha256s": {
+                "matrix_sha256": "f21330ffc468b181eb97a53fa2577015c2f5823d9f36aab2675f0cbe32fa64ec",
+                "metadata_sha256": "5db66445992eafd8e9b685cbe793b7d76600591196696f202d23d6c3c3ce0fc4",
+                "rhs_sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+              },
+              "family": "poisson3d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/poisson3d",
+                "matrix_origin": "mfem_poisson3d_cells20",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "c04fd2461e97d8053fffa1b9159d0ab7f559759aafb81deb0850d072d060c594"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-poisson3d-c20"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-poisson3d-c40",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 40,
+              "expected_file_sha256s": {
+                "matrix_sha256": "57070a1e2bd2e0ee401e2082da4a8147eaf986833da3455969b7514ced5f8706",
+                "metadata_sha256": "f3997f2146ccddb41367f5071d666d0c283e5c0d92c5802b2c2040f5d6493357",
+                "rhs_sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+              },
+              "family": "poisson3d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/poisson3d",
+                "matrix_origin": "mfem_poisson3d_cells40",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "c04fd2461e97d8053fffa1b9159d0ab7f559759aafb81deb0850d072d060c594"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-poisson3d-c40"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-anisodiff3d-c20",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 20,
+              "expected_file_sha256s": {
+                "matrix_sha256": "e97858d338edea1b4d3a29ee9bcade765018bb5119877cb87d8e250cb78e0d07",
+                "metadata_sha256": "1ca2416fd4736fa78f655ac2294baae8ae246f74aaf051ed5578186b316281c9",
+                "rhs_sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+              },
+              "family": "anisodiff3d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/anisodiff3d",
+                "matrix_origin": "mfem_anisodiff3d_cells20",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "b5bc45596535ff3dc0fbd27fbb69f53b6da2e530c4487628e4d2b52e10cefc6c"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-anisodiff3d-c20"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-anisodiff3d-c40",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 40,
+              "expected_file_sha256s": {
+                "matrix_sha256": "752c0a008f6d0608914d385c51d060275829ba1756ef877ee748cd41fc3a2ad5",
+                "metadata_sha256": "32f7bce66e2e6171fbce1848a984661485d02d472f680331e88882a79e70833f",
+                "rhs_sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+              },
+              "family": "anisodiff3d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/anisodiff3d",
+                "matrix_origin": "mfem_anisodiff3d_cells40",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "b5bc45596535ff3dc0fbd27fbb69f53b6da2e530c4487628e4d2b52e10cefc6c"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-anisodiff3d-c40"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-advdiff2d-c128",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 128,
+              "expected_file_sha256s": {
+                "matrix_sha256": "866f9805b23b5714784108c2d0f97388d6b98250abe707c654ef37f1c247a60f",
+                "metadata_sha256": "bb3512ca875fdac6b0dbeaf88709a991837cf6115639fe4998127c7a89ff3fad",
+                "rhs_sha256": "4c73c0527676450ded9ff6de3d3322b41d37627b1da8e48928443d9fd0f26e64"
+              },
+              "family": "advdiff2d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/advdiff2d",
+                "matrix_origin": "mfem_advdiff2d_cells128",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "bdb671b18fb6d3110e8478294b4b16bcc9990e1fc2472d81a13e563edd09b6c9"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-advdiff2d-c128"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "mfem-advdiff2d-c256",
+            "generator": "mfem_assembly",
+            "params": {
+              "cells": 256,
+              "expected_file_sha256s": {
+                "matrix_sha256": "7979fecc9f8b442942fae012b4f075d2829dbdfb6dad5fd7528a44fbc7ef31cc",
+                "metadata_sha256": "9b8a1a14d4ae48e4dcfa786cb74dbd47b60e603d0a1034155473d2b824fc4aef",
+                "rhs_sha256": "07c1c87a96f2b3ca15b3dc98f8d0901d70099c4d1e942fa6d55171af11281e00"
+              },
+              "family": "advdiff2d",
+              "license_id": "BSD-3-Clause",
+              "metadata": {
+                "family": "mfem/advdiff2d",
+                "matrix_origin": "mfem_advdiff2d_cells256",
+                "source": "mfem"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "generated_pde"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "bdb671b18fb6d3110e8478294b4b16bcc9990e1fc2472d81a13e563edd09b6c9"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "mfem-advdiff2d-c256"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-tuma1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "616b60fcc77c3c85f2a5b2ef9bd41469b7ac5278f2a30aa4a019df9ca2adfae8",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_indef/tuma1.mat",
+              "metadata": {
+                "family": "GHS_indef/tuma1",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "2D/3D problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_indef/tuma1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "4a9af6ad2cb5ed4d76414e9fc49fcf7e5aebe1a8a1245b2a7caf7edae1cecf95"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-tuma1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-TSOPF_FS_b162_c1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "02413c0b8a56048b303a412d527d18f5ce327438bc81d62bc337fca1bdb90bb6",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/TSOPF/TSOPF_FS_b162_c1.mat",
+              "metadata": {
+                "family": "TSOPF/TSOPF_FS_b162_c1",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "power network problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/TSOPF/TSOPF_FS_b162_c1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "dfa19fb26447e9068f54264b43a1e0530f62f27a376057bd6e55b23049f0555e"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-TSOPF_FS_b162_c1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-g7jac140",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "0fd32c23dc40353be7096bde39e791593f915086076b6d7354acab83b521485e",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Hollinger/g7jac140.mat",
+              "metadata": {
+                "family": "Hollinger/g7jac140",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "economic problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Hollinger/g7jac140"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "9b85f096e2516a89c5dc1503a3d85f280def5d57c3101beef67802d59278c45a"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-g7jac140"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-bcsstk36",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "d32d947705a6d418bab39d7d72855deea3c786bdd024fe598a6453251254ffab",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Boeing/bcsstk36.mat",
+              "metadata": {
+                "family": "Boeing/bcsstk36",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "structural problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Boeing/bcsstk36"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "8d84c87dde7b3e035833cca02f4186d1c313b99dac561541819fe794bbd9db14"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-bcsstk36"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-helm3d01",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "349b94deed460518bad31e6e645b08840f2b93e3e37c18470bb931501da891a8",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_indef/helm3d01.mat",
+              "metadata": {
+                "family": "GHS_indef/helm3d01",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "2D/3D problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_indef/helm3d01"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "2e8f2cae37acc1c5f9d5ccc7eab1583e0181b0ad41447147cfef192247355916"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-helm3d01"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-raefsky3",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "16b3808c2c0700c751700b80fafda942a3af02eff67b7628c0c21a089d94125c",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Simon/raefsky3.mat",
+              "metadata": {
+                "family": "Simon/raefsky3",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "computational fluid dynamics problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Simon/raefsky3"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "44b99ce189f30dc830c0342c8c4f406fd852ef883493cbc0a0e2ac674b6e2d88"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-raefsky3"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-c-66",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "0c23bb5bb245c9a35f84c25624305ad3289407042ae711c8108e99b86e767453",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Schenk_IBMNA/c-66.mat",
+              "metadata": {
+                "family": "Schenk_IBMNA/c-66",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "optimization problem sequence",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Schenk_IBMNA/c-66"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "04244ae0e67f5dbe90498521530cd03d541ad69c910ea0fb12b72a4c084a8f39"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-c-66"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-venkat25",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "e9f74c05de0d07a94669ec1816a61236d2f0f1b9df728d94ffa941c38c5c7018",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Simon/venkat25.mat",
+              "metadata": {
+                "family": "Simon/venkat25",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "subsequent computational fluid dynamics problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Simon/venkat25"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "679306941052c22771263808cd2c0c08e6cf96b8cdb3d5557358ee26c8fa53a6"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-venkat25"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-msc10848",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "6925d80866e8dfbdc4b58eb1271dbdfa739d6d311e748e491c03b1be6da94695",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Boeing/msc10848.mat",
+              "metadata": {
+                "family": "Boeing/msc10848",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "structural problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Boeing/msc10848"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "80f119af55dcbc63ada151a092f31255b80d43724f024d62c44675259dd99be4"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-msc10848"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-Na5",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "1dfbd969bc0d514fff45587ccb747be523c992e01dcf8f0167cd07efe2c2e5fd",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/PARSEC/Na5.mat",
+              "metadata": {
+                "family": "PARSEC/Na5",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "theoretical/quantum chemistry problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/PARSEC/Na5"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "c5876078b92d2b6555640580f78dd8435e725e180170aeea62d8e69f4c898928"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-Na5"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-t3dl_a",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "8a22b925c11f8688bd49858f7da707d475adc42c880f4149f7da62a8c4ea116e",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Oberwolfach/t3dl_a.mat",
+              "metadata": {
+                "family": "Oberwolfach/t3dl_a",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "duplicate model reduction problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Oberwolfach/t3dl_a"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "7ba06010ef91ea6ad670c2621b0c4ea6574c26528d7cce2f8da872dedae57faf"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-t3dl_a"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-epb3",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "29c4923ed9b8c063a469d811ef0e5054559bbc5f7cef50f82da5b9290331a523",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Averous/epb3.mat",
+              "metadata": {
+                "family": "Averous/epb3",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "thermal problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Averous/epb3"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "3036348b819963ca8300e4d6ab125aecbefc4c9bd5853ec520742a2fab8eba9e"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-epb3"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-cbuckle",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "1bae0c4da3fdc7fba90ddb708e495422bc01946613d8bb3d9e318558db150f77",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/TKK/cbuckle.mat",
+              "metadata": {
+                "family": "TKK/cbuckle",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "structural problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/TKK/cbuckle"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "59931fac681151dde74ddd3045db5a0bfff89ffff95d10bb39963f48a4966e9d"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-cbuckle"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-bcsstk17",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "752d4a7a1bad12bdf73ba877779ab54ab4d93516a515bf263f4534354baf37f1",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/HB/bcsstk17.mat",
+              "metadata": {
+                "family": "HB/bcsstk17",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "structural problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/HB/bcsstk17"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "3e1ceeaf56d6aeb06a83aab53794fb00afe34963d39f1719e7e7a2dbeb3c3d71"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-bcsstk17"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-ncvxqp1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "91828748242b31a1f6be6f47248b12557cc53816bed1e5e3332f4046c195bfb0",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_indef/ncvxqp1.mat",
+              "metadata": {
+                "family": "GHS_indef/ncvxqp1",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "optimization problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_indef/ncvxqp1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "d795f5fe82b029fe5b774566526ae848b1a3be8394220cb9bee1c1a58f988d56"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-ncvxqp1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-bcircuit",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "d9cd796a32cc8dc3a13f22e1bbd52a8a8314249b648b588aa3655f0734e6584f",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Hamm/bcircuit.mat",
+              "metadata": {
+                "family": "Hamm/bcircuit",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "circuit simulation problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Hamm/bcircuit"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "b79b01a3cb420da3719762c9b70bceada583a1de662ed2fabd1be151e6ae7cc1"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-bcircuit"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-denormal",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "59a316ef06afa4aaa4bef4ef72ca1d9089d716258001828e14438d5737281713",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Castrillon/denormal.mat",
+              "metadata": {
+                "family": "Castrillon/denormal",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "counter-example problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Castrillon/denormal"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "6a3b2777fc2beffbe2a6279fb887ce616ae639ff40fa4ae890ea09ed5a3df4d3"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-denormal"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-cfd1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "26987a40c0bcb69af2aa1282bf8f33023b52cc7e06cf29482a37c1bfdeba98e3",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Rothberg/cfd1.mat",
+              "metadata": {
+                "family": "Rothberg/cfd1",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "computational fluid dynamics problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Rothberg/cfd1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "7128b206446060962f1b75a10152d0b1e889a115fb153b811095a780be2fa7bd"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-cfd1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-ibm_matrix_2",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "cde5cf412930391e2c2a60425c022ab824fbbee8be9ebda184550cd4327c128a",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Schenk_IBMSDS/ibm_matrix_2.mat",
+              "metadata": {
+                "family": "Schenk_IBMSDS/ibm_matrix_2",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "semiconductor device problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Schenk_IBMSDS/ibm_matrix_2"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "e83934d9e9e9a784b191426972aac83da1fc01f791ce21da95505ef181d911b7"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-ibm_matrix_2"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-ASIC_100ks",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "d0231983803547eb3ead18bd60cd95d65192469028176981fd64dc250fa4c5f4",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Sandia/ASIC_100ks.mat",
+              "metadata": {
+                "family": "Sandia/ASIC_100ks",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "circuit simulation problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Sandia/ASIC_100ks"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "c25c6ae1a9f36e565c3750abfc29d596e178ea6a7231d13aa1703a90f4f5c907"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-ASIC_100ks"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-Trefethen_20000b",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "de7e400545e721211ce93465e49c523eb1f0e7f0a8e4e9541d372c6d23a1a41e",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/JGD_Trefethen/Trefethen_20000b.mat",
+              "metadata": {
+                "family": "JGD_Trefethen/Trefethen_20000b",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "combinatorial problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/JGD_Trefethen/Trefethen_20000b"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "072a9f9eda2b838eab8acd7132f3e7b0d50ca0ac80311d0f784d78d0c9bb2010"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-Trefethen_20000b"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-epb2",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "f0a36dbf41d7bb6314eb8442335022f6acc64914316eaba3e339c44c177f6752",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Averous/epb2.mat",
+              "metadata": {
+                "family": "Averous/epb2",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "thermal problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Averous/epb2"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "8f21421f261a523931896fd314fc81802927dd17bdd275c4ffbf09c8ede163ea"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-epb2"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-wang3",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "f483a0f04d67fc9fd2679b1a094e26673647ba87fc7fb9cad3c3a902999178c6",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Wang/wang3.mat",
+              "metadata": {
+                "family": "Wang/wang3",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "semiconductor device problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Wang/wang3"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "7f589ff7b15202b37d5c9af48889b6317e458f30bc9d9782cff19989a8f224a6"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-wang3"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-Dubcova1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "76493e72f998564cb61fe60f4c4987bf6e89e56b88b676a57bc977dac4c983e9",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/UTEP/Dubcova1.mat",
+              "metadata": {
+                "family": "UTEP/Dubcova1",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "2D/3D problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/UTEP/Dubcova1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "6024d1fd402f11b6e1f17d331ccfa1b62680326cf9d582faa091f761c05b8617"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-Dubcova1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-jnlbrng1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "993a99ca355ad3a488ab0d0550969b710da7970b189c87322050e9dc2753fc98",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_psdef/jnlbrng1.mat",
+              "metadata": {
+                "family": "GHS_psdef/jnlbrng1",
+                "is_spd": true,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "optimization problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_psdef/jnlbrng1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "6fc2dd8ca64729d2ef79492055f7f357365fa8e9a09dbf2caeedb904be4c1551"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-jnlbrng1"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-rdb5000",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "6c7f321c46fdbb139f35f07eadadd9554c023261a2a54d0d9fefbb13986217cd",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Bai/rdb5000.mat",
+              "metadata": {
+                "family": "Bai/rdb5000",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "computational fluid dynamics problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Bai/rdb5000"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "a45acb91dabd0842541c09adfce910c1916826f98a2149266ecaea53c7335f3d"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-rdb5000"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-mimo28x28_system",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "9f7cb6d2d10d00c06a0efdd72b6b122113ee91983851a735c7a729cb3046d925",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/Rommes/mimo28x28_system.mat",
+              "metadata": {
+                "family": "Rommes/mimo28x28_system",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "eigenvalue/model reduction problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/Rommes/mimo28x28_system"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "142d36c6ffa79c81f4fe05b92dab03e809b3b115ae6e8f8afac540b0a9174ea1"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-mimo28x28_system"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-aug3d",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "06fed67549b5d67d53258e3d487cb7bd9e53cc3d617ffa781cb22178e004e046",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_indef/aug3d.mat",
+              "metadata": {
+                "family": "GHS_indef/aug3d",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "2D/3D problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_indef/aug3d"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "bc76f06b02be0b5ee9ad0c5e8f0faf0684a155faad6c05beeaed21ad24f15129"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-aug3d"
+      }
+    },
+    {
+      "fixed_action": null,
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": null,
+      "research_questions": [
+        "RQ1"
+      ],
+      "workload": {
+        "case_specs": [
+          {
+            "case_id": "ss-boyd1",
+            "generator": "matrix_market",
+            "params": {
+              "file_sha256": "181415822a60addda4d2018ee4b75c3fbf7b19566f5cb76df7c2646a1618e84d",
+              "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+              "license_notes": "SuiteSparse Matrix Collection matrix. Preserve the SuiteSparse citation, the matrix metadata, and any matrix-specific citation notes.",
+              "matrix_path": "data/matrices/advisor/research-v1/mat/GHS_indef/boyd1.mat",
+              "metadata": {
+                "family": "GHS_indef/boyd1",
+                "is_spd": false,
+                "matrix_origin": "suitesparse_probed_research_v1",
+                "notes": "optimization problem",
+                "source": "suitesparse"
+              },
+              "rhs_protocol": "seeded_gaussian",
+              "rhs_seed": 7,
+              "source_kind": "suite_sparse",
+              "source_uri": "https://sparse.tamu.edu/GHS_indef/boyd1"
+            }
+          }
+        ],
+        "contract": {
+          "action_worker_startup_timeout_sec": 30.0,
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab",
+            "direct"
+          ],
+          "allow_direct": true,
+          "available_backends": [
+            "hypre_native_session",
+            "superlu_serial_session"
+          ],
+          "capability_record": {
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session",
+              "superlu_serial_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "matrix_representation": "assembled_sparse",
+            "precision": "float64"
+          },
+          "contract_id": "native-contract::b809e9653dee2cedaedc65b092c74a63b0a6ba5fc88f4a035e1658b9030b794c",
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0
+          ],
+          "deployment_repetitions": 1,
+          "execution_platform": "autopcg_native_v1",
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "missing_result_rule": "failure",
+          "next_execution_overhead_estimate_sec": 0.0,
+          "next_provider_overhead_estimate_sec": 0.0,
+          "peak_memory_bytes": 1073741824,
+          "per_action_timeout_sec": 30.0,
+          "proposal_budget": 3,
+          "provider_cost_budget_usd": null,
+          "regime": "S",
+          "rhs_count": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "system_count": 1,
+          "target_tolerance": 1e-08,
+          "time_contract_scope": "numerical_lifecycle",
+          "trusted_execution_budget": 3,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "workload_deadline_sec": 60.0
+        },
+        "natural_language_context": null,
+        "prespecified_missing_result_reasons": [],
+        "provenance_sha256s": [
+          "be1743240e89b204ba0e685042d85026ec2d387ede5c277cadd63821f24c85fe"
+        ],
+        "rhs_paths": [],
+        "rhs_provenance_sha256s": [],
+        "rhs_seeds": [
+          7
+        ],
+        "workload_id": "ss-boyd1"
+      }
+    }
+  ]
+}

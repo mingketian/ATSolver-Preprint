@@ -1,0 +1,114 @@
+# ATSolver formal execution guest for Lima (https://lima-vm.io).
+#
+# This template replaces docker/Dockerfile.formal.  It boots an Ubuntu 24.04
+# guest whose systemd (255) delegates the memory and pids cgroup-v2 controllers
+# to the unprivileged user session, which is exactly what
+# scripts/with_native_cgroup.sh needs.  Nothing here requires administrator
+# rights on the macOS host: Lima's vz driver and virtiofs mounts run
+# unprivileged and the default network is user-mode.
+#
+# Exactly two host directories are mounted:
+#   {{.Param.SourceRoot}}  -> /mnt/atsolver-src   read-only; synced from, never run
+#   {{.Param.ResultsRoot}} -> /results            writable; the only way out
+# The checkout is rsynced to /opt/atsolver on the guest disk and built there,
+# because native build receipts bind absolute paths and a virtiofs mount is
+# not a build file system.
+#
+# Create the instance with lima/lima_formal.sh create, which fills both
+# params and scales the memory from the host.
+minimumLimaVersion: "1.1.0"
+
+# Ubuntu 24.04 server cloud images, mirrored from Lima's own
+# templates/_images/ubuntu-24.04.yaml.  Dated entries carry digests; the
+# undated entries are the fallback once a dated image is retired.  No `base:`
+# is used so that Lima's default read-only mount of the whole host home
+# directory is not inherited.
+images:
+- location: "https://cloud-images.ubuntu.com/releases/noble/release-20260705/ubuntu-24.04-server-cloudimg-arm64.img"
+  arch: "aarch64"
+  digest: "sha256:7df0201546f75b8bcc1044594c806c35749421ad3c9bc1be2a3ab806cfae39cc"
+- location: "https://cloud-images.ubuntu.com/releases/noble/release-20260705/ubuntu-24.04-server-cloudimg-amd64.img"
+  arch: "x86_64"
+  digest: "sha256:ffe6203da54deeb6db5d2a98a83f9ec8e55f149d3f7ba622e1abe5fa966ee3d6"
+- location: "https://cloud-images.ubuntu.com/releases/noble/release/ubuntu-24.04-server-cloudimg-arm64.img"
+  arch: "aarch64"
+- location: "https://cloud-images.ubuntu.com/releases/noble/release/ubuntu-24.04-server-cloudimg-amd64.img"
+  arch: "x86_64"
+
+# The largest action contract is 8 GiB; the guest must hold more than that.
+# lima/lima_formal.sh create lowers this on small hosts and warns below 10 GiB.
+cpus: 4
+memory: "12GiB"
+disk: "60GiB"
+
+# Filled by lima/lima_formal.sh create (--param SourceRoot=... ResultsRoot=...).
+param:
+  SourceRoot: "/nonexistent/atsolver-source"
+  ResultsRoot: "/nonexistent/atsolver-results"
+
+mounts:
+- location: "{{.Param.SourceRoot}}"
+  mountPoint: /mnt/atsolver-src
+  writable: false
+  # Linux hosts mount with 9p, whose default fscache keeps serving a file's
+  # old contents after the host edits it.  The source tree must be read fresh.
+  9p:
+    cache: "none"
+- location: "{{.Param.ResultsRoot}}"
+  mountPoint: /results
+  writable: true
+
+containerd:
+  system: false
+  user: false
+
+rosetta:
+  enabled: false
+  binfmt: false
+
+ssh:
+  loadDotSSHPubKeys: false
+  forwardAgent: false
+
+# The same single-thread pins the Docker image carried.  PYTHONPATH is
+# deliberately absent: the Makefile and the wrappers set it, and only one tree
+# may be importable at a time.
+env:
+  OMP_NUM_THREADS: "1"
+  OMP_DYNAMIC: "FALSE"
+  OMP_THREAD_LIMIT: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  NUMEXPR_NUM_THREADS: "1"
+  PYTHONUNBUFFERED: "1"
+
+# Runs as root on every boot, so it must stay idempotent.
+provision:
+- mode: system
+  script: |
+    #!/bin/bash
+    set -euo pipefail
+    export DEBIAN_FRONTEND=noninteractive
+    packages=(build-essential cmake git pkg-config rsync python3-venv python3-dev ca-certificates tmux)
+    if ! dpkg -s "${packages[@]}" >/dev/null 2>&1; then
+      apt-get update
+      apt-get install -y --no-install-recommends "${packages[@]}"
+    fi
+    install -d -m 0755 /opt/atsolver
+    chown "{{.User}}:" /opt/atsolver
+    loginctl enable-linger "{{.User}}"
+    if [ "$(stat -fc %T /sys/fs/cgroup)" != cgroup2fs ]; then
+      echo "ATSolver formal execution requires a cgroup v2 guest" >&2
+      exit 1
+    fi
+
+probes:
+- description: cgroup v2 with the memory controller delegated to the user manager
+  script: |
+    #!/bin/bash
+    set -eu
+    [ "$(stat -fc %T /sys/fs/cgroup)" = cgroup2fs ]
+    grep -qw memory "/sys/fs/cgroup/user.slice/user-$(id -u).slice/user@$(id -u).service/cgroup.controllers"
+  hint: |
+    Ubuntu 24.04 (systemd 255) with cgroup v2 and "Delegate=pids memory cpu"
+    on user@.service is required.  See /var/log/cloud-init-output.log.

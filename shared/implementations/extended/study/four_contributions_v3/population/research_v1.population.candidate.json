@@ -1,0 +1,1603 @@
+{
+  "base_problem_count": 35,
+  "candidate_sha256": "bf88e453300de27e586666b4f366fc5ae0fc7ca16304a48d2acdac6ac4ae188b",
+  "case_count": 35,
+  "family_group_count": 32,
+  "freeze_blockers": [],
+  "generator_counts": {
+    "matrix_market": 29,
+    "mfem_assembly": 6
+  },
+  "mfem_input_preparation": {
+    "case_count": 6,
+    "generator": "atsolver-mfem-assemble-v1",
+    "mfem_version": "4.8",
+    "status": "complete"
+  },
+  "population_id": "advisor-research-v1",
+  "rows": [
+    {
+      "base_problem_id": "mfem-poisson3d-c20",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:poisson3d",
+      "family_id": "mfem/poisson3d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 20,
+      "mfem_family": "poisson3d",
+      "nnz": 166375,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 166375,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "f21330ffc468b181eb97a53fa2577015c2f5823d9f36aab2675f0cbe32fa64ec",
+        "metadata_sha256": "5db66445992eafd8e9b685cbe793b7d76600591196696f202d23d6c3c3ce0fc4",
+        "mfem_version": "4.8",
+        "rhs_sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_poisson3d_cells20",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        6859,
+        6859
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 166375,
+      "workload_id": "mfem-poisson3d-c20"
+    },
+    {
+      "base_problem_id": "mfem-poisson3d-c40",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:poisson3d",
+      "family_id": "mfem/poisson3d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 40,
+      "mfem_family": "poisson3d",
+      "nnz": 1520875,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 1520875,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "57070a1e2bd2e0ee401e2082da4a8147eaf986833da3455969b7514ced5f8706",
+        "metadata_sha256": "f3997f2146ccddb41367f5071d666d0c283e5c0d92c5802b2c2040f5d6493357",
+        "mfem_version": "4.8",
+        "rhs_sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_poisson3d_cells40",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        59319,
+        59319
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 1520875,
+      "workload_id": "mfem-poisson3d-c40"
+    },
+    {
+      "base_problem_id": "mfem-anisodiff3d-c20",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:anisodiff3d",
+      "family_id": "mfem/anisodiff3d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 20,
+      "mfem_family": "anisodiff3d",
+      "nnz": 166375,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 166375,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "e97858d338edea1b4d3a29ee9bcade765018bb5119877cb87d8e250cb78e0d07",
+        "metadata_sha256": "1ca2416fd4736fa78f655ac2294baae8ae246f74aaf051ed5578186b316281c9",
+        "mfem_version": "4.8",
+        "rhs_sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_anisodiff3d_cells20",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        6859,
+        6859
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 166375,
+      "workload_id": "mfem-anisodiff3d-c20"
+    },
+    {
+      "base_problem_id": "mfem-anisodiff3d-c40",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:anisodiff3d",
+      "family_id": "mfem/anisodiff3d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 40,
+      "mfem_family": "anisodiff3d",
+      "nnz": 1520875,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 1520875,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "752c0a008f6d0608914d385c51d060275829ba1756ef877ee748cd41fc3a2ad5",
+        "metadata_sha256": "32f7bce66e2e6171fbce1848a984661485d02d472f680331e88882a79e70833f",
+        "mfem_version": "4.8",
+        "rhs_sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_anisodiff3d_cells40",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        59319,
+        59319
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 1520875,
+      "workload_id": "mfem-anisodiff3d-c40"
+    },
+    {
+      "base_problem_id": "mfem-advdiff2d-c128",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:advdiff2d",
+      "family_id": "mfem/advdiff2d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 128,
+      "mfem_family": "advdiff2d",
+      "nnz": 143641,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 143641,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "866f9805b23b5714784108c2d0f97388d6b98250abe707c654ef37f1c247a60f",
+        "metadata_sha256": "bb3512ca875fdac6b0dbeaf88709a991837cf6115639fe4998127c7a89ff3fad",
+        "mfem_version": "4.8",
+        "rhs_sha256": "4c73c0527676450ded9ff6de3d3322b41d37627b1da8e48928443d9fd0f26e64"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_advdiff2d_cells128",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        16129,
+        16129
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 143641,
+      "workload_id": "mfem-advdiff2d-c128"
+    },
+    {
+      "base_problem_id": "mfem-advdiff2d-c256",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "mfem",
+      "family_group": "mfem:advdiff2d",
+      "family_id": "mfem/advdiff2d",
+      "freeze_blockers": [],
+      "generator": "mfem_assembly",
+      "license_id": "BSD-3-Clause",
+      "mfem_cells": 256,
+      "mfem_family": "advdiff2d",
+      "nnz": 582169,
+      "nnz_semantics": "assembled_at_build_time",
+      "numerical_nnz": 582169,
+      "prepared_input": {
+        "generator": "atsolver-mfem-assemble-v1",
+        "matrix_sha256": "7979fecc9f8b442942fae012b4f075d2829dbdfb6dad5fd7528a44fbc7ef31cc",
+        "metadata_sha256": "9b8a1a14d4ae48e4dcfa786cb74dbd47b60e603d0a1034155473d2b824fc4aef",
+        "mfem_version": "4.8",
+        "rhs_sha256": "07c1c87a96f2b3ca15b3dc98f8d0901d70099c4d1e942fa6d55171af11281e00"
+      },
+      "provenance_notes": [
+        "matrix_origin=mfem_advdiff2d_cells256",
+        "requires=scripts/build_mfem_assembly.sh"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        65025,
+        65025
+      ],
+      "source_kind": "generated_pde",
+      "source_uri": "https://mfem.org",
+      "split": "main",
+      "stored_nnz": 582169,
+      "workload_id": "mfem-advdiff2d-c256"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_indef/tuma1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_indef",
+      "family_group": "suitesparse:GHS_indef/tuma1",
+      "family_id": "SuiteSparse/GHS_indef/tuma1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 87760,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 87760,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_indef_tuma1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_indef/tuma1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        22967,
+        22967
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_indef/tuma1",
+      "split": "main",
+      "stored_nnz": 87760,
+      "suitesparse_kind": "2D/3D problem",
+      "workload_id": "ss-tuma1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/TSOPF/TSOPF_FS_b162_c1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "tsopf",
+      "family_group": "suitesparse:TSOPF/TSOPF_FS_b162_c1",
+      "family_id": "SuiteSparse/TSOPF/TSOPF_FS_b162_c1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 608540,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 608540,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_TSOPF_TSOPF_FS_b162_c1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/TSOPF/TSOPF_FS_b162_c1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        10798,
+        10798
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/TSOPF/TSOPF_FS_b162_c1",
+      "split": "main",
+      "stored_nnz": 608540,
+      "suitesparse_kind": "power network problem",
+      "workload_id": "ss-TSOPF_FS_b162_c1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Hollinger/g7jac140",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "hollinger",
+      "family_group": "suitesparse:Hollinger/g7jac140",
+      "family_id": "SuiteSparse/Hollinger/g7jac140",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 488633,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 488633,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Hollinger_g7jac140",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Hollinger/g7jac140.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        41490,
+        41490
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Hollinger/g7jac140",
+      "split": "main",
+      "stored_nnz": 488633,
+      "suitesparse_kind": "economic problem",
+      "workload_id": "ss-g7jac140"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Boeing/bcsstk36",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "boeing",
+      "family_group": "suitesparse:Boeing/bcsstk36",
+      "family_id": "SuiteSparse/Boeing/bcsstk36",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1143140,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1143140,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Boeing_bcsstk36",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Boeing/bcsstk36.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        23052,
+        23052
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Boeing/bcsstk36",
+      "split": "main",
+      "stored_nnz": 1143140,
+      "suitesparse_kind": "structural problem",
+      "workload_id": "ss-bcsstk36"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_indef/helm3d01",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_indef",
+      "family_group": "suitesparse:GHS_indef/helm3d01",
+      "family_id": "SuiteSparse/GHS_indef/helm3d01",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 428444,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 428444,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_indef_helm3d01",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_indef/helm3d01.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        32226,
+        32226
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_indef/helm3d01",
+      "split": "main",
+      "stored_nnz": 428444,
+      "suitesparse_kind": "2D/3D problem",
+      "workload_id": "ss-helm3d01"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Simon/raefsky3",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "simon",
+      "family_group": "suitesparse:Simon/raefsky3",
+      "family_id": "SuiteSparse/Simon/raefsky3",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1488768,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1488768,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Simon_raefsky3",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Simon/raefsky3.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        21200,
+        21200
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Simon/raefsky3",
+      "split": "main",
+      "stored_nnz": 1488768,
+      "suitesparse_kind": "computational fluid dynamics problem",
+      "workload_id": "ss-raefsky3"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Schenk_IBMNA/c-66",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "schenk_ibmna",
+      "family_group": "suitesparse:Schenk_IBMNA/c-66",
+      "family_id": "SuiteSparse/Schenk_IBMNA/c-66",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 444853,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 444853,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Schenk_IBMNA_c-66",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Schenk_IBMNA/c-66.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        49989,
+        49989
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Schenk_IBMNA/c-66",
+      "split": "main",
+      "stored_nnz": 444853,
+      "suitesparse_kind": "optimization problem sequence",
+      "workload_id": "ss-c-66"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Simon/venkat25",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "simon",
+      "family_group": "suitesparse:Simon/venkat25",
+      "family_id": "SuiteSparse/Simon/venkat25",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1717763,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1717763,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Simon_venkat25",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Simon/venkat25.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        62424,
+        62424
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Simon/venkat25",
+      "split": "main",
+      "stored_nnz": 1717763,
+      "suitesparse_kind": "subsequent computational fluid dynamics problem",
+      "workload_id": "ss-venkat25"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Boeing/msc10848",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "boeing",
+      "family_group": "suitesparse:Boeing/msc10848",
+      "family_id": "SuiteSparse/Boeing/msc10848",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1229776,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1229776,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Boeing_msc10848",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Boeing/msc10848.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        10848,
+        10848
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Boeing/msc10848",
+      "split": "main",
+      "stored_nnz": 1229776,
+      "suitesparse_kind": "structural problem",
+      "workload_id": "ss-msc10848"
+    },
+    {
+      "base_problem_id": "SuiteSparse/PARSEC/Na5",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "parsec",
+      "family_group": "suitesparse:PARSEC/Na5",
+      "family_id": "SuiteSparse/PARSEC/Na5",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 305630,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 305630,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_PARSEC_Na5",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/PARSEC/Na5.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        5832,
+        5832
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/PARSEC/Na5",
+      "split": "main",
+      "stored_nnz": 305630,
+      "suitesparse_kind": "theoretical/quantum chemistry problem",
+      "workload_id": "ss-Na5"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Oberwolfach/t3dl_a",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "oberwolfach",
+      "family_group": "suitesparse:Oberwolfach/t3dl_a",
+      "family_id": "SuiteSparse/Oberwolfach/t3dl_a",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 509866,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 509866,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Oberwolfach_t3dl_a",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Oberwolfach/t3dl_a.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        20360,
+        20360
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Oberwolfach/t3dl_a",
+      "split": "main",
+      "stored_nnz": 509866,
+      "suitesparse_kind": "duplicate model reduction problem",
+      "workload_id": "ss-t3dl_a"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Averous/epb3",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "averous",
+      "family_group": "suitesparse:Averous/epb3",
+      "family_id": "SuiteSparse/Averous/epb3",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 463625,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 463625,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Averous_epb3",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Averous/epb3.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        84617,
+        84617
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Averous/epb3",
+      "split": "main",
+      "stored_nnz": 463625,
+      "suitesparse_kind": "thermal problem",
+      "workload_id": "ss-epb3"
+    },
+    {
+      "base_problem_id": "SuiteSparse/TKK/cbuckle",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "tkk",
+      "family_group": "suitesparse:TKK/cbuckle",
+      "family_id": "SuiteSparse/TKK/cbuckle",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 676515,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 676515,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_TKK_cbuckle",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/TKK/cbuckle.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        13681,
+        13681
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/TKK/cbuckle",
+      "split": "main",
+      "stored_nnz": 676515,
+      "suitesparse_kind": "structural problem",
+      "workload_id": "ss-cbuckle"
+    },
+    {
+      "base_problem_id": "SuiteSparse/HB/bcsstk17",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "hb",
+      "family_group": "suitesparse:HB/bcsstk17",
+      "family_id": "SuiteSparse/HB/bcsstk17",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 428650,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 428650,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_HB_bcsstk17",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/HB/bcsstk17.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        10974,
+        10974
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/HB/bcsstk17",
+      "split": "main",
+      "stored_nnz": 428650,
+      "suitesparse_kind": "structural problem",
+      "workload_id": "ss-bcsstk17"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_indef/ncvxqp1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_indef",
+      "family_group": "suitesparse:GHS_indef/ncvxqp1",
+      "family_id": "SuiteSparse/GHS_indef/ncvxqp1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 73963,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 73963,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_indef_ncvxqp1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_indef/ncvxqp1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        12111,
+        12111
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_indef/ncvxqp1",
+      "split": "main",
+      "stored_nnz": 73963,
+      "suitesparse_kind": "optimization problem",
+      "workload_id": "ss-ncvxqp1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Hamm/bcircuit",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "hamm",
+      "family_group": "suitesparse:Hamm/bcircuit",
+      "family_id": "SuiteSparse/Hamm/bcircuit",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 375558,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 375558,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Hamm_bcircuit",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Hamm/bcircuit.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        68902,
+        68902
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Hamm/bcircuit",
+      "split": "main",
+      "stored_nnz": 375558,
+      "suitesparse_kind": "circuit simulation problem",
+      "workload_id": "ss-bcircuit"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Castrillon/denormal",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "castrillon",
+      "family_group": "suitesparse:Castrillon/denormal",
+      "family_id": "SuiteSparse/Castrillon/denormal",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1156224,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1156224,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Castrillon_denormal",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Castrillon/denormal.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        89400,
+        89400
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Castrillon/denormal",
+      "split": "main",
+      "stored_nnz": 1156224,
+      "suitesparse_kind": "counter-example problem",
+      "workload_id": "ss-denormal"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Rothberg/cfd1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "rothberg",
+      "family_group": "suitesparse:Rothberg/cfd1",
+      "family_id": "SuiteSparse/Rothberg/cfd1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1825580,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1825580,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Rothberg_cfd1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Rothberg/cfd1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        70656,
+        70656
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Rothberg/cfd1",
+      "split": "main",
+      "stored_nnz": 1825580,
+      "suitesparse_kind": "computational fluid dynamics problem",
+      "workload_id": "ss-cfd1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Schenk_IBMSDS/ibm_matrix_2",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "schenk_ibmsds",
+      "family_group": "suitesparse:Schenk_IBMSDS/ibm_matrix_2",
+      "family_id": "SuiteSparse/Schenk_IBMSDS/ibm_matrix_2",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 537038,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 537038,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Schenk_IBMSDS_ibm_matrix_2",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Schenk_IBMSDS/ibm_matrix_2.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        51448,
+        51448
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Schenk_IBMSDS/ibm_matrix_2",
+      "split": "main",
+      "stored_nnz": 537038,
+      "suitesparse_kind": "semiconductor device problem",
+      "workload_id": "ss-ibm_matrix_2"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Sandia/ASIC_100ks",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "sandia",
+      "family_group": "suitesparse:Sandia/ASIC_100ks",
+      "family_id": "SuiteSparse/Sandia/ASIC_100ks",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 578890,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 578890,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Sandia_ASIC_100ks",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Sandia/ASIC_100ks.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        99190,
+        99190
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Sandia/ASIC_100ks",
+      "split": "main",
+      "stored_nnz": 578890,
+      "suitesparse_kind": "circuit simulation problem",
+      "workload_id": "ss-ASIC_100ks"
+    },
+    {
+      "base_problem_id": "SuiteSparse/JGD_Trefethen/Trefethen_20000b",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "jgd_trefethen",
+      "family_group": "suitesparse:JGD_Trefethen/Trefethen_20000b",
+      "family_id": "SuiteSparse/JGD_Trefethen/Trefethen_20000b",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 554435,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 554435,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_JGD_Trefethen_Trefethen_20000b",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/JGD_Trefethen/Trefethen_20000b.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        19999,
+        19999
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/JGD_Trefethen/Trefethen_20000b",
+      "split": "main",
+      "stored_nnz": 554435,
+      "suitesparse_kind": "combinatorial problem",
+      "workload_id": "ss-Trefethen_20000b"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Averous/epb2",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "averous",
+      "family_group": "suitesparse:Averous/epb2",
+      "family_id": "SuiteSparse/Averous/epb2",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 175027,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 175027,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Averous_epb2",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Averous/epb2.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        25228,
+        25228
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Averous/epb2",
+      "split": "main",
+      "stored_nnz": 175027,
+      "suitesparse_kind": "thermal problem",
+      "workload_id": "ss-epb2"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Wang/wang3",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "wang",
+      "family_group": "suitesparse:Wang/wang3",
+      "family_id": "SuiteSparse/Wang/wang3",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 177168,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 177168,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Wang_wang3",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Wang/wang3.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        26064,
+        26064
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Wang/wang3",
+      "split": "main",
+      "stored_nnz": 177168,
+      "suitesparse_kind": "semiconductor device problem",
+      "workload_id": "ss-wang3"
+    },
+    {
+      "base_problem_id": "SuiteSparse/UTEP/Dubcova1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "utep",
+      "family_group": "suitesparse:UTEP/Dubcova1",
+      "family_id": "SuiteSparse/UTEP/Dubcova1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 253009,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 253009,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_UTEP_Dubcova1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/UTEP/Dubcova1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        16129,
+        16129
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/UTEP/Dubcova1",
+      "split": "main",
+      "stored_nnz": 253009,
+      "suitesparse_kind": "2D/3D problem",
+      "workload_id": "ss-Dubcova1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_psdef/jnlbrng1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_psdef",
+      "family_group": "suitesparse:GHS_psdef/jnlbrng1",
+      "family_id": "SuiteSparse/GHS_psdef/jnlbrng1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 199200,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 199200,
+      "posdef": true,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_psdef_jnlbrng1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_psdef/jnlbrng1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        40000,
+        40000
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_psdef/jnlbrng1",
+      "split": "main",
+      "stored_nnz": 199200,
+      "suitesparse_kind": "optimization problem",
+      "workload_id": "ss-jnlbrng1"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Bai/rdb5000",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "bai",
+      "family_group": "suitesparse:Bai/rdb5000",
+      "family_id": "SuiteSparse/Bai/rdb5000",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 29600,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 29600,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Bai_rdb5000",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Bai/rdb5000.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        5000,
+        5000
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Bai/rdb5000",
+      "split": "main",
+      "stored_nnz": 29600,
+      "suitesparse_kind": "computational fluid dynamics problem",
+      "workload_id": "ss-rdb5000"
+    },
+    {
+      "base_problem_id": "SuiteSparse/Rommes/mimo28x28_system",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "rommes",
+      "family_group": "suitesparse:Rommes/mimo28x28_system",
+      "family_id": "SuiteSparse/Rommes/mimo28x28_system",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 48737,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 48737,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_Rommes_mimo28x28_system",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/Rommes/mimo28x28_system.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        13251,
+        13251
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/Rommes/mimo28x28_system",
+      "split": "main",
+      "stored_nnz": 48737,
+      "suitesparse_kind": "eigenvalue/model reduction problem",
+      "workload_id": "ss-mimo28x28_system"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_indef/aug3d",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_indef",
+      "family_group": "suitesparse:GHS_indef/aug3d",
+      "family_id": "SuiteSparse/GHS_indef/aug3d",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 69984,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 69984,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_indef_aug3d",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_indef/aug3d.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        24300,
+        24300
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_indef/aug3d",
+      "split": "main",
+      "stored_nnz": 69984,
+      "suitesparse_kind": "2D/3D problem",
+      "workload_id": "ss-aug3d"
+    },
+    {
+      "base_problem_id": "SuiteSparse/GHS_indef/boyd1",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": "ghs_indef",
+      "family_group": "suitesparse:GHS_indef/boyd1",
+      "family_id": "SuiteSparse/GHS_indef/boyd1",
+      "freeze_blockers": [],
+      "generator": "matrix_market",
+      "license_id": "LicenseRef-SuiteSparse-Matrix-Specific-Terms",
+      "nnz": 1211231,
+      "nnz_semantics": "stored_entries; numerical_nnz excludes explicit numerical zeros",
+      "numerical_nnz": 1211231,
+      "posdef": false,
+      "provenance_notes": [
+        "matrix_origin=suitesparse_GHS_indef_boyd1",
+        "screened_by=advisor_native_registry_probe_20260908"
+      ],
+      "relative_path": "mat/GHS_indef/boyd1.mat",
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": [
+        93279,
+        93279
+      ],
+      "source_kind": "suite_sparse",
+      "source_uri": "https://sparse.tamu.edu/GHS_indef/boyd1",
+      "split": "main",
+      "stored_nnz": 1211231,
+      "suitesparse_kind": "optimization problem",
+      "workload_id": "ss-boyd1"
+    }
+  ],
+  "schema_version": "atsolver-advisor-population-v1",
+  "source_csv": "research-v1.csv",
+  "split_counts": {
+    "main": 35
+  },
+  "split_leakage": [],
+  "status": "candidate"
+}

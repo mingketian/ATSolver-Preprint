@@ -1,0 +1,24 @@
+{
+  "freeze_blocker": "prespecify exact resampling unit, failure penalties, missing/provider rules, ties, and power sensitivity",
+  "multiplicity": "Holm correction within each RQ family",
+  "paired_design": true,
+  "planned_inference": [
+    "paired bootstrap confidence intervals",
+    "sign test",
+    "Wilcoxon where assumptions permit"
+  ],
+  "primary_estimands": [
+    "coverage_at_budget",
+    "time_to_verified_solution",
+    "lifecycle_wall_time",
+    "peak_rss_bytes"
+  ],
+  "secondary_estimands": [
+    "proposal_tokens",
+    "provider_cost_usd",
+    "attempts",
+    "setup_amortization",
+    "oracle_regret"
+  ],
+  "status": "draft"
+}

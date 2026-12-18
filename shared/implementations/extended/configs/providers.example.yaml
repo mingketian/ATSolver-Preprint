@@ -1,0 +1,25 @@
+# This file is documentation for Stage 0. The Stage 0 code does not parse YAML yet.
+default_provider: fake
+live_api_guard:
+  env: AGENTIC_SOLVER_ALLOW_LIVE_API
+  default: "0"
+  meaning: "Even if an API key is present, live token-consuming calls are blocked unless this is set to 1 for an approved run."
+
+providers:
+  fake:
+    model: fake-stage0
+    live: false
+  nvidia:
+    model: nvidia/nemotron-3-ultra-550b-a55b
+    base_url_env: NVIDIA_BASE_URL
+    api_key_env: NVIDIA_API_KEY
+    live: true
+  openai_compatible:
+    model_env: OPENAI_MODEL
+    base_url_env: OPENAI_BASE_URL
+    api_key_env: OPENAI_API_KEY
+    live: true
+  anthropic_compatible:
+    model_env: ANTHROPIC_MODEL
+    api_key_env: ANTHROPIC_API_KEY
+    live: true

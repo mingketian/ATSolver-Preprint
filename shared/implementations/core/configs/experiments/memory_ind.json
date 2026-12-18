@@ -1,0 +1,186 @@
+{
+  "name": "memory_ind",
+  "provider": "configs/providers/anthropic.json",
+  "knowledge": "configs/knowledge/knowledge.json",
+  "knowledge_limit": 3,
+  "renderer": {
+    "bins": 128,
+    "resolution": 512
+  },
+  "cases": {
+    "m6": {
+      "matrix": "data/ind/ind_m6/A.mtx",
+      "matrix_sha256": "2263317846400dbcab841fd75cce644dd671469c5a78bdda9b7bc042473c23f9",
+      "rhs": "data/ind/ind_m6/b.txt",
+      "rhs_sha256": "19d6eb79f9f87aae7256361a714b0b23428d17b9666f5f1df16185e31e39e91e"
+    },
+    "m8": {
+      "matrix": "data/ind/ind_m8/A.mtx",
+      "matrix_sha256": "8c974550648b04b6e99c89c3c6ea2a2cd5c6ae7969bda73794f7ffe5c153d355",
+      "rhs": "data/ind/ind_m8/b.txt",
+      "rhs_sha256": "19d6eb79f9f87aae7256361a714b0b23428d17b9666f5f1df16185e31e39e91e"
+    },
+    "m6r1": {
+      "matrix": "data/ind/ind_m6/A.mtx",
+      "matrix_sha256": "2263317846400dbcab841fd75cce644dd671469c5a78bdda9b7bc042473c23f9",
+      "rhs": "data/ind/ind_m6/b1.txt",
+      "rhs_sha256": "b4bc931edbe21fc0e2bbb3e7eedcf80bd3b7896c401c120d06c67ac9fa580d35"
+    },
+    "m8r1": {
+      "matrix": "data/ind/ind_m8/A.mtx",
+      "matrix_sha256": "8c974550648b04b6e99c89c3c6ea2a2cd5c6ae7969bda73794f7ffe5c153d355",
+      "rhs": "data/ind/ind_m8/b1.txt",
+      "rhs_sha256": "b4bc931edbe21fc0e2bbb3e7eedcf80bd3b7896c401c120d06c67ac9fa580d35"
+    }
+  },
+  "contract": {
+    "action_worker_startup_timeout_sec": 30.0,
+    "admissible_preconditioners": [
+      "none",
+      "amg",
+      "ilu",
+      "fsai"
+    ],
+    "admissible_solvers": [
+      "pcg",
+      "gmres",
+      "fgmres",
+      "bicgstab"
+    ],
+    "allow_direct": false,
+    "available_backends": [
+      "hypre_native_session"
+    ],
+    "capability_record": {
+      "accelerator_count": 0,
+      "available_components": [
+        "hypre_native_session"
+      ],
+      "backend_versions": {},
+      "environment_fingerprint_sha256": null,
+      "hardware_class": "cpu",
+      "logical_cpu_count": null,
+      "matrix_representation": "assembled_sparse",
+      "precision": "float64"
+    },
+    "coverage_threshold": 1.0,
+    "coverage_weights": [
+      1.0
+    ],
+    "deployment_repetitions": 1,
+    "execution_platform": "autopcg_native_v1",
+    "incumbent_min_absolute_improvement_sec": 0.0,
+    "incumbent_min_relative_improvement": 0.05,
+    "memory_contract_scope": "workload_retained_rss",
+    "missing_result_rule": "failure",
+    "next_execution_overhead_estimate_sec": 0.0,
+    "next_provider_overhead_estimate_sec": 0.0,
+    "peak_memory_bytes": 8589934592,
+    "per_action_timeout_sec": 120.0,
+    "proposal_budget": 6,
+    "provider_cost_budget_usd": null,
+    "regime": "S",
+    "rhs_count": 1,
+    "search_stopping_rule": "fixed_horizon",
+    "system_count": 1,
+    "target_tolerance": 1e-08,
+    "time_contract_scope": "numerical_lifecycle",
+    "trusted_execution_budget": 6,
+    "workload_deadline_scope": "trusted_numerical_worker",
+    "workload_deadline_sec": 900.0
+  },
+  "tunable_parameters": true,
+  "groups": {
+    "exp1": {
+      "m6": null,
+      "m8": null
+    },
+    "exp2a_mem": {
+      "m6r1": "configs/memory/bank_m6.json",
+      "m8r1": "configs/memory/bank_m8.json"
+    },
+    "exp2a_off": {
+      "m6r1": null,
+      "m8r1": null
+    },
+    "exp2b": {
+      "m6": "configs/memory/bank_m8.json"
+    },
+    "exp2c": {
+      "m8": "configs/memory/bank_m6.json"
+    }
+  },
+  "repetitions": [
+    0,
+    1,
+    2
+  ],
+  "reference_configurations": {
+    "ref_class_default": {
+      "preconditioner": {
+        "amg": {
+          "agg_levels": 0,
+          "coarsen_type": "hmis",
+          "interp_type": "extended+i",
+          "max_levels": 25,
+          "num_sweeps": 1,
+          "p_max": 4,
+          "relax_coarse": "ge",
+          "relax_down": "forward-hl1gs",
+          "relax_up": "backward-hl1gs",
+          "restriction_type": "p_transpose",
+          "strong_threshold": 0.5,
+          "trunc_factor": 0.1
+        },
+        "family": "amg"
+      },
+      "solver": {
+        "max_iter": 5000,
+        "method": "bicgstab"
+      }
+    },
+    "ref_gmres200_amg": {
+      "preconditioner": {
+        "amg": {
+          "agg_levels": 0,
+          "coarsen_type": "hmis",
+          "interp_type": "extended+i",
+          "max_levels": 25,
+          "num_sweeps": 1,
+          "p_max": 4,
+          "relax_coarse": "ge",
+          "relax_down": "forward-hl1gs",
+          "relax_up": "backward-hl1gs",
+          "restriction_type": "p_transpose",
+          "strong_threshold": 0.25,
+          "trunc_factor": 0.0
+        },
+        "family": "amg"
+      },
+      "solver": {
+        "krylov_dim": 200,
+        "max_iter": 5000,
+        "method": "fgmres"
+      }
+    }
+  },
+  "retrieval_only": {
+    "configs/memory/bank_m6.json": [
+      "m6r1",
+      "m8"
+    ],
+    "configs/memory/bank_m8.json": [
+      "m8r1",
+      "m6"
+    ]
+  },
+  "epsilon_b": 1e-15,
+  "order_seed": 20261114,
+  "worker_timeout_sec": 3420.0,
+  "replay_worker_timeout_sec": 300.0,
+  "selection_objective": "solve_time",
+  "replay": {
+    "warmups": 1,
+    "measured": 3
+  }
+}

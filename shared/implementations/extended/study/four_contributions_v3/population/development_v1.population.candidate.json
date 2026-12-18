@@ -1,0 +1,314 @@
+{
+  "base_problem_count": 7,
+  "candidate_sha256": "aa2e72311c4de12bb6ee0d7bdc4953e0ce8c572eb2509a76c620648c67139e8e",
+  "case_count": 7,
+  "family_group_count": 4,
+  "freeze_blockers": [],
+  "generator_counts": {
+    "advdiff2d": 1,
+    "saddlepoint2d": 3,
+    "scaledspd": 2,
+    "shiftedlap2d": 1
+  },
+  "population_id": "advisor-development-v1",
+  "rows": [
+    {
+      "base_problem_id": "dev-scaledspd-4",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:scaledspd",
+      "family_id": "development/scaledspd",
+      "freeze_blockers": [],
+      "generator": "scaledspd",
+      "generator_params": {
+        "decades": 2,
+        "n": 4
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_scaledspd",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-scaledspd-4"
+    },
+    {
+      "base_problem_id": "dev-saddlepoint-4",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:saddlepoint2d",
+      "family_id": "development/saddlepoint2d",
+      "freeze_blockers": [],
+      "generator": "saddlepoint2d",
+      "generator_params": {
+        "n": 4
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_saddlepoint2d",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-saddlepoint-4"
+    },
+    {
+      "base_problem_id": "dev-saddlepoint-6",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:saddlepoint2d",
+      "family_id": "development/saddlepoint2d",
+      "freeze_blockers": [],
+      "generator": "saddlepoint2d",
+      "generator_params": {
+        "n": 6
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_saddlepoint2d",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-saddlepoint-6"
+    },
+    {
+      "base_problem_id": "dev-shiftedlap-96",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:shiftedlap2d",
+      "family_id": "development/shiftedlap2d",
+      "freeze_blockers": [],
+      "generator": "shiftedlap2d",
+      "generator_params": {
+        "n": 96,
+        "shift": 2.0
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_shiftedlap2d",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-shiftedlap-96"
+    },
+    {
+      "base_problem_id": "dev-saddlepoint-96",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:saddlepoint2d",
+      "family_id": "development/saddlepoint2d",
+      "freeze_blockers": [],
+      "generator": "saddlepoint2d",
+      "generator_params": {
+        "n": 96
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_saddlepoint2d",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-saddlepoint-96"
+    },
+    {
+      "base_problem_id": "dev-scaledspd-96",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:scaledspd",
+      "family_id": "development/scaledspd",
+      "freeze_blockers": [],
+      "generator": "scaledspd",
+      "generator_params": {
+        "decades": 10,
+        "n": 96
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_scaledspd",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-scaledspd-96"
+    },
+    {
+      "base_problem_id": "dev-advdiff-128",
+      "declared_contract": {
+        "execution_budget": 6,
+        "peak_memory_bytes": 1073741824,
+        "per_action_timeout_sec": 30.0,
+        "proposal_budget": 6,
+        "regime": "S",
+        "relative_tolerance": 1e-08
+      },
+      "evidence_tier": "development",
+      "external_collection": null,
+      "family_group": "synthetic:advdiff2d",
+      "family_id": "development/advdiff2d",
+      "freeze_blockers": [],
+      "generator": "advdiff2d",
+      "generator_params": {
+        "n": 128,
+        "peclet": 500
+      },
+      "license_id": null,
+      "nnz": null,
+      "nnz_semantics": "generated_at_build_time",
+      "numerical_nnz": null,
+      "provenance_notes": [
+        "matrix_origin=synthetic_advdiff2d",
+        "development_only=never_enters_research_results"
+      ],
+      "rhs_protocol": {
+        "application_rhs_claim_allowed": false,
+        "construction": "seeded_gaussian",
+        "count": 1,
+        "seed": 7
+      },
+      "rhs_source_kind": "synthetic",
+      "shape": null,
+      "source_kind": "synthetic",
+      "source_uri": null,
+      "split": "development",
+      "stored_nnz": null,
+      "workload_id": "dev-advdiff-128"
+    }
+  ],
+  "schema_version": "atsolver-advisor-population-v1",
+  "source_csv": "development-v1.csv",
+  "split_counts": {
+    "development": 7
+  },
+  "split_leakage": [],
+  "status": "candidate"
+}

@@ -1,0 +1,47 @@
+{
+  "acceptance": "rho <= frozen target_tolerance",
+  "candidate_sha256": "c8cbed077cae6729f096351c3856d0600ceae9c4547b51c0dda85b0911dc326f",
+  "epsilon_b": 1e-15,
+  "execution_failure_taxonomy": [
+    "dependency_missing",
+    "invalid_workflow",
+    "preconditioner_setup_failure",
+    "solver_exception",
+    "timeout",
+    "memory_limit_exceeded",
+    "memory_measurement_unavailable",
+    "assumption_mismatch",
+    "non_finite_solution",
+    "missing_solution",
+    "true_residual_rejection",
+    "breakdown",
+    "stagnation",
+    "native_action_crash",
+    "action_worker_exit_nonzero",
+    "action_worker_exception",
+    "action_worker_cleanup_timeout",
+    "unknown_failure"
+  ],
+  "finite_solution_required": true,
+  "freeze_blockers": [
+    "teacher approval of epsilon_b and final failure taxonomy"
+  ],
+  "memory": "maximum measured peak RSS across the outer controller worker and all numerical-action workers is authoritative; object-footprint estimate is diagnostic only",
+  "method_assumptions_required": true,
+  "original_system_validation": true,
+  "proposal_failure_taxonomy": [
+    "provider_failed",
+    "malformed",
+    "illegal",
+    "duplicate",
+    "unaffordable",
+    "execution_budget_exhausted"
+  ],
+  "provider_failure": "charged proposal with parse_status=not_received; distinct from malformed JSON; never rescued by hidden deterministic policy",
+  "public_private_projection": "public feedback exposes bounded numerical labels and costs; identities, raw exceptions, paths, and private matrices remain private",
+  "replay": "every accepted action and campaign is hash-bound to the protocol and private replay certificate",
+  "residual": "||A*x-b||_2/max(||b||_2,epsilon_b)",
+  "status": "ready_for_review",
+  "timeout": "fresh spawned numerical-action worker timeout plus independent spawned workload-arm worker timeout",
+  "tolerance_multiplier": 1.0
+}

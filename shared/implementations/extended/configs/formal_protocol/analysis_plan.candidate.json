@@ -1,0 +1,47 @@
+{
+  "analysis_seed": 20260810,
+  "bootstrap_samples": 10000,
+  "candidate_sha256": "74cc7f6c0509ded2bd763f4130fcd15e3fed372276af245432f3195b19c17070",
+  "f2_eligibility": "all F2 workloads and one shared parent action are frozen before evaluation; child-arm estimands are conditional on observed parent failure; parent-success workloads remain reported as ineligible and are never replaced",
+  "failure_penalty_rule": "A failed workload receives 180 seconds, equal to the frozen workload deadline; the same penalty is used for deployment, trusted-search, and end-to-end time estimands.",
+  "failure_penalty_sec": 180.0,
+  "freeze_blockers": [
+    "development pilot must confirm that the prespecified 180-second penalty and seven retiming repeats remain operationally feasible"
+  ],
+  "inference": [
+    "paired bootstrap CI",
+    "two-sided sign test",
+    "Wilcoxon where defined",
+    "Holm correction within RQ"
+  ],
+  "missingness": "failure penalty required before aggregation; no post-hoc exclusion; outer-worker timeout/crash is infrastructure missingness and remains an intent-to-treat coverage failure; an isolated numerical-action crash is a charged execution failure, with unavailable component costs null and measured action wall time retained",
+  "multiplicity_family": "all prespecified contrasts within each research question and estimand family",
+  "paired_unit": "workload x registered campaign repetition under a common frozen contract; MiniMax request seed is not claimed unless provider_request_seed_supported=true",
+  "primary_estimands": [
+    "coverage_at_budget",
+    "penalized_time_to_first_verified_solution",
+    "penalized_selected_policy_deployment_time",
+    "penalized_trusted_search_execution_time",
+    "measured_peak_rss_fraction_of_frozen_budget"
+  ],
+  "provider_accounting": "solver success, clean-provider success, malformed JSON, provider not-received, and non-provider controls reported separately",
+  "retiming": {
+    "appendix_only": "all accepted candidates may be retimed as a candidate-set oracle; it is excluded from live-agent estimands and primary aggregation",
+    "partial_instability": "a partially repeatable selected policy retains its online-success label, but its successful-repeat median is conditional diagnostic evidence only and the primary deployment-cost comparison applies the frozen failure penalty",
+    "primary": "the incumbent selected online is rerun in seven fresh workers; retiming never changes the selected action or online success; the primary deployment-time estimand requires all seven repeats to satisfy the verifier"
+  },
+  "retiming_repeats": 7,
+  "secondary_estimands": [
+    "full_search_lifecycle_wall_time",
+    "proposal_count",
+    "trusted_execution_count",
+    "provider_latency",
+    "tokens",
+    "provider_cost",
+    "setup_amortization",
+    "retained_rss"
+  ],
+  "status": "ready_for_review",
+  "tie_rule": "zero paired differences are excluded from the sign-test denominator and retained in effect summaries",
+  "timing_warning_threshold_sec": 0.0001
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "atsolver-task7-targets-v2",
+  "selection": "Six-matrix subset selected after the original ten-matrix Task 7 study: Hohn fd12 and sinc15, vanHeukelum cage9 and cage10, and VDOL dynamicSoaringProblem_8 and freeFlyingRobot_16. This is a separately identified subset, not the original prespecified ten-target panel. Statistics for this subset must be calculated from its own run membership.",
+  "novelty_scope": "New source families relative to the current 35-matrix research panel, seven development matrices and frozen E5 donor/target families. Not a claim of absence from LLM pretraining or all historic repository candidate plans.",
+  "rhs": "seeded_gaussian_seed7_not_application_rhs",
+  "matrix_transform": "none",
+  "source_statistics": "data/metadata/suitesparse_ssstats_20231031.csv",
+  "selection_sources": [
+    "https://sparse.tamu.edu/Hohn",
+    "https://sparse.tamu.edu/vanHeukelum",
+    "https://sparse.tamu.edu/VDOL",
+    "https://sparse.tamu.edu/Grund/bayer02",
+    "https://sparse.tamu.edu/Grund/bayer03"
+  ],
+  "targets": [
+    {
+      "group": "Hohn",
+      "name": "fd12",
+      "family": "Hohn/crack",
+      "format": "mat",
+      "n": 7500,
+      "nnz": 28462,
+      "sha256": "c134161b10428fcb7b49c2b2ab12b91e99921f65edadf0da73c32b1cbea10c57"
+    },
+    {
+      "group": "Hohn",
+      "name": "sinc15",
+      "family": "Hohn/crack",
+      "format": "mat",
+      "n": 11532,
+      "nnz": 551184,
+      "sha256": "d4678c32fe5d2def9d4345f7b18f69ca3b4cda930dd5b74bebb940ce6a52bcdb"
+    },
+    {
+      "group": "vanHeukelum",
+      "name": "cage9",
+      "family": "vanHeukelum/cage",
+      "format": "mat",
+      "n": 3534,
+      "nnz": 41594,
+      "sha256": "8d0473546e94e346366c6fa74870ac7f5a992793b01464b21039c2af0752cfa2"
+    },
+    {
+      "group": "vanHeukelum",
+      "name": "cage10",
+      "family": "vanHeukelum/cage",
+      "format": "mat",
+      "n": 11397,
+      "nnz": 150645,
+      "sha256": "815d4e8837b45ff76efc2872720deb3530fcb40f6f593104bbf2064190eac199"
+    },
+    {
+      "group": "VDOL",
+      "name": "dynamicSoaringProblem_8",
+      "family": "VDOL/dynamicSoaringProblem",
+      "format": "mtx",
+      "n": 3543,
+      "nnz": 38136,
+      "sha256": "d31566a54fe544a407c0f7ddc93c8f17a4e7040b51a208d84c5ce53e0b6b1491"
+    },
+    {
+      "group": "VDOL",
+      "name": "freeFlyingRobot_16",
+      "family": "VDOL/freeFlyingRobot",
+      "format": "mtx",
+      "n": 6078,
+      "nnz": 44006,
+      "sha256": "5fa466c27eb87e45111bdaccc60e9484a206b93dc8b03d5518e3608f153fab70"
+    }
+  ],
+  "parent_manifest": "configs/rebuttal/task7_targets.json"
+}

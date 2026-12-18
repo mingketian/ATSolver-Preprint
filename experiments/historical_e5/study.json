@@ -1,0 +1,14 @@
+{
+  "id": "historical_e5",
+  "title": "Historical E5 experience statistics",
+  "implementation": "historical",
+  "source_files": ["e5/recompute.py"],
+  "config_files": [],
+  "phases": {
+    "analyze": {
+      "kind": "script", "target": "e5/recompute.py", "args": [],
+      "description": "Check original experience/knowledge records and print reconstructed statistics.",
+      "execution": "offline", "cgroup": false
+    }
+  }
+}

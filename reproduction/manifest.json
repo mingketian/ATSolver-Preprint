@@ -1,0 +1,384 @@
+{
+  "bundles": {
+    "e5_fixed_probe": {
+      "archive": {
+        "bytes": 128136,
+        "sha256": "fbad3a353b0403db55aa797e53b721f3ffc0dacc9b03da860aebb30f99c1fa55"
+      },
+      "members": {
+        "DATA_DICTIONARY.md": {
+          "bytes": 4031,
+          "sha256": "c1c7ba9e71528a067a85e2043762317e6ab07cd40515f6f81258c11c4d3e0f96"
+        },
+        "EXPERIMENT_SETTINGS.md": {
+          "bytes": 7690,
+          "sha256": "24bd145bca91847288d13cfd311489163dd7bf3b36243dc140edfc8da03346c0"
+        },
+        "donor/point_best_fixed.csv": {
+          "bytes": 6664,
+          "sha256": "696adcb303a97655602fc8029423199cfcc30eb86ca16a8a1ae4a79f37dccf26"
+        },
+        "donor/probe_results.csv": {
+          "bytes": 82832,
+          "sha256": "92f8dc4416b61ba82997fbe3496d89db4f1f8bec3e27f2b4cafbe559d02ce0e8"
+        },
+        "donor/retiming_runs.csv": {
+          "bytes": 227613,
+          "sha256": "6e5ab8e2dcf0927e0e6b4b02fe8d8ccffcb778512467859d049c647ebab82821"
+        },
+        "heldout/point_best_fixed.csv": {
+          "bytes": 3226,
+          "sha256": "7076e71b096be3f58a4697d5aae11c971060076d47aa5b6a5cf9108324287371"
+        },
+        "heldout/probe_results.csv": {
+          "bytes": 37067,
+          "sha256": "c403f17d0211c3a694a40ddcd17ddb7d164f0d820f46c15dae7bba378c3319d6"
+        },
+        "heldout/retiming_runs.csv": {
+          "bytes": 100638,
+          "sha256": "25e2ee056c8bcdb616bb53de678efd50c2bd899bba96a1eece88548521b31785"
+        },
+        "settings/environment.json": {
+          "bytes": 983,
+          "sha256": "0e5c4dca0b191b274d52aa5bf35eafdff8af092399543f5810da4883c696d86b"
+        },
+        "settings/fixed_solver_recipes.json": {
+          "bytes": 5108,
+          "sha256": "2c318c8d0720e896ddb8de64d5eb7ca1612db321f3c329d816fbae5b5ebbd79d"
+        },
+        "settings/parameter_points.csv": {
+          "bytes": 10395,
+          "sha256": "2e6eeb973b31d2f7e851da93f69129d0aa2c111b40be3b92586d8a68c18c1c34"
+        },
+        "settings/point_solver_mapping.csv": {
+          "bytes": 16147,
+          "sha256": "02fb11f698ed33f0bc59ea7639ffc92074e91549a9fd183566be8f1fe18c5027"
+        }
+      },
+      "parts": [
+        {
+          "bytes": 128136,
+          "path": "reproduction/e5_fixed_probe/records.tar.gz",
+          "sha256": "fbad3a353b0403db55aa797e53b721f3ffc0dacc9b03da860aebb30f99c1fa55"
+        }
+      ],
+      "purpose": "All donor and held-out probe records supporting E5 acquisition and targets"
+    },
+    "historical_e123": {
+      "archive": {
+        "bytes": 715397,
+        "sha256": "879f8114168904ec56bdb3eb43a4138e6197206131175d4771ce043566aa1f57"
+      },
+      "members": {
+        "data/E2_choices.jsonl": {
+          "bytes": 253419,
+          "sha256": "dc583c3513c05493c2789dff4777fe57bcc1f067f3b1c6f4babace2469e7c70b"
+        },
+        "data/replays.jsonl": {
+          "bytes": 3347641,
+          "sha256": "adaf51c5e18f9b45776d10c73884cff74a77c57904a94548a20e5b89a4de7b0f"
+        },
+        "data/research-v1.csv": {
+          "bytes": 5917,
+          "sha256": "0b753ab35efbeb9a6a4fb6ffbaa40e2ca166cce4b5568eb0bb7b4d3000216bd8"
+        },
+        "data/runs.jsonl": {
+          "bytes": 1426571,
+          "sha256": "0de527ba2baa579d3bdbc1fcad3f3449ee5ea95084569334e4d2eca936df4d8c"
+        },
+        "data/search_trajectories.jsonl": {
+          "bytes": 2646500,
+          "sha256": "10226e3ab678ead0aef9099483de9b2d0682bcbc10aa69444cd7f94fb75567e2"
+        },
+        "data/settings.jsonl": {
+          "bytes": 2647102,
+          "sha256": "f4122fb50948b9c716a7c96b416ecc6cbb7d8cbdc17e2f1d87eb9498e2a33a67"
+        },
+        "data/suitesparse-manifest.csv": {
+          "bytes": 2622,
+          "sha256": "83dc9ea619181b96043d89f215ca80cb2cb71dca7aa85ab7735ba5e99854fce7"
+        }
+      },
+      "parts": [
+        {
+          "bytes": 715397,
+          "path": "reproduction/historical_e123/records.tar.gz",
+          "sha256": "879f8114168904ec56bdb3eb43a4138e6197206131175d4771ce043566aa1f57"
+        }
+      ],
+      "purpose": "Complete E1/E2/E3 source records for offline reconstruction"
+    },
+    "historical_e5": {
+      "archive": {
+        "bytes": 3082682,
+        "sha256": "455c444aece4dfa19bc202ca70380a3b409c2c816fe527f2b7463c0b6fe638b7"
+      },
+      "members": {
+        "DATA_DICTIONARY.md": {
+          "bytes": 4323,
+          "sha256": "b4b192ca050aa8e120a9150a2fe2c408d70c8eff3377db58db1d2449ae902408"
+        },
+        "EXPERIMENT_SETTINGS.md": {
+          "bytes": 3970,
+          "sha256": "d7c419072153bdea3bd7df5dc9214b0cb9d17c98929f259f8daedc16d0cfcfe9"
+        },
+        "RAG_BEHAVIOR.md": {
+          "bytes": 5148,
+          "sha256": "92f179672d922d9706873bfbdd2c3dd0d1e1228d60d8fb5db82aac16fa01f316"
+        },
+        "data/proposals.jsonl": {
+          "bytes": 477482,
+          "sha256": "b02830a4a044d6901133455d8abeb1b64c9b37db38b62640e94d216d6fc0571a"
+        },
+        "data/replay_measurements.csv": {
+          "bytes": 354201,
+          "sha256": "2e629cf146e1479c772bbb08939c7e9d7ead8b68154554aec4add9349aeb34f2"
+        },
+        "data/replay_variability.csv": {
+          "bytes": 26304,
+          "sha256": "4e9971f28427ce5b638dace8754c5fa7d5a0ee8ccadd9fa59a7f7ce37be0a79b"
+        },
+        "data/replays_including_warmup.csv": {
+          "bytes": 386864,
+          "sha256": "466f99472c3b0cef2a4eba95c51532047cd6777068834a40dd2dcc67ff03074b"
+        },
+        "data/runs.csv": {
+          "bytes": 132122,
+          "sha256": "ca3d9d530fd713bc088b1cddcbd6d762385a56dfab7e27a99c73c56731d126fe"
+        },
+        "data/search_progress.csv": {
+          "bytes": 51341,
+          "sha256": "2defb536ee9b43a4211c0354756624635fba602d9583f5cd32b78b42a75e745f"
+        },
+        "data/search_trajectories.csv": {
+          "bytes": 538635,
+          "sha256": "9ac7f002de660e3ebbac9c75775edb048842aa7e1096bd4a3c6d983b8fd4e1d2"
+        },
+        "rag/E5_probe_corpus.json": {
+          "bytes": 644362,
+          "sha256": "3d450ca79c1fc915625fec00b46ab17119dceebdc9520af6f5165e16c9491218"
+        },
+        "rag/donor_card_catalog.csv": {
+          "bytes": 8581,
+          "sha256": "5e035af9990a12fd24dd97a3c1759dac8b324f435916212695adfc31f2674cd7"
+        },
+        "rag/generic_knowledge.json": {
+          "bytes": 11912,
+          "sha256": "9a3ac304b6537956b0e6dad1a9a378fd741eb05006b3b7b44695647b93bf8667"
+        },
+        "rag/initial_public_contexts.jsonl": {
+          "bytes": 2468976,
+          "sha256": "9ef5a50a4bdf7a4138ef991ea148994ca4a3769a555c368ed1239d048db87bb9"
+        },
+        "rag/ranking_spec.json": {
+          "bytes": 1718,
+          "sha256": "7bd21b609823c8efee1063b6b8cb62140a4842a5bc6f2386341ca38f03e40d8a"
+        },
+        "rag/retrieval_audits.jsonl": {
+          "bytes": 137082,
+          "sha256": "b96c5d58c86965326ce91025eca3769b88d34a39cbc6b7292623e5238943fdc0"
+        },
+        "reference/PROBE_EXPERIMENT_SETTINGS.md": {
+          "bytes": 7690,
+          "sha256": "24bd145bca91847288d13cfd311489163dd7bf3b36243dc140edfc8da03346c0"
+        },
+        "results/E5_final_target_status.csv": {
+          "bytes": 29084,
+          "sha256": "85b261f064124ddd8df66f4441133d544ebdb465ec437ce9304b7b425e50ee89"
+        },
+        "results/E5_oracle_times.csv": {
+          "bytes": 4887,
+          "sha256": "96aa9e9f953f07a95362f3e721effbdf07c96a760728e982d4432f10b7790c88"
+        },
+        "rhs/rhs_c256_seed7.npy": {
+          "bytes": 520328,
+          "sha256": "4a3445826a1a02488cedf5307aa683ff3a1fe369cec28729c072d88a02b18713"
+        },
+        "rhs/rhs_c512_seed7.npy": {
+          "bytes": 2089096,
+          "sha256": "664604edd52cf356093ffb9cfdb7d4d769061b1488a44bf9b8019a919ec015b6"
+        },
+        "settings/environment.json": {
+          "bytes": 983,
+          "sha256": "0e5c4dca0b191b274d52aa5bf35eafdff8af092399543f5810da4883c696d86b"
+        },
+        "settings/fixed_solver_recipes.json": {
+          "bytes": 5108,
+          "sha256": "2c318c8d0720e896ddb8de64d5eb7ca1612db321f3c329d816fbae5b5ebbd79d"
+        },
+        "settings/heldout_points.csv": {
+          "bytes": 3380,
+          "sha256": "40862da7944c62659ee634f98d7164e0ebd618037a0672da0f51c089a7b6074e"
+        },
+        "settings/parameter_points.csv": {
+          "bytes": 10395,
+          "sha256": "2e6eeb973b31d2f7e851da93f69129d0aa2c111b40be3b92586d8a68c18c1c34"
+        },
+        "settings/point_solver_mapping.csv": {
+          "bytes": 16147,
+          "sha256": "02fb11f698ed33f0bc59ea7639ffc92074e91549a9fd183566be8f1fe18c5027"
+        },
+        "settings/task_index.csv": {
+          "bytes": 14835,
+          "sha256": "c5ef3fd45576dae4a7b498a4a1d2974311d21d9f1d520cb9b8e6b08d456bb45e"
+        },
+        "settings/tasks.jsonl": {
+          "bytes": 345126,
+          "sha256": "723fa08019f3b5555c9465d5b006e9e0b365921f7c86ca7c484fd3027fe1892d"
+        }
+      },
+      "parts": [
+        {
+          "bytes": 3082682,
+          "path": "reproduction/historical_e5/records.tar.gz",
+          "sha256": "455c444aece4dfa19bc202ca70380a3b409c2c816fe527f2b7463c0b6fe638b7"
+        }
+      ],
+      "purpose": "Complete E5 run/retrieval records and reconstruction dependencies"
+    },
+    "historical_m": {
+      "archive": {
+        "bytes": 64499,
+        "sha256": "a61d4bb789894ecf585ef49aa71d49fb05fa66b5851c1bc09e8db2303d389338"
+      },
+      "members": {
+        "artifacts/aggregate/public_run_metrics.csv": {
+          "bytes": 535610,
+          "sha256": "50cbdfefc08f2fba8c6a1b0a7dd7091965790ffa16cf77c9e26f4d088b026438"
+        },
+        "protocol/job/arm_assignments.json": {
+          "bytes": 24966,
+          "sha256": "28ad848a2c313db972c572ddfe9cc2e30b15a80cf6cf0f2d689fe81068408c9e"
+        },
+        "protocol/job/campaign_plan.frozen.json": {
+          "bytes": 85000,
+          "sha256": "1101a861861db0e06ade1465a6ff802c5c2d4b3fc17d4f6ef222e11b71ab999f"
+        }
+      },
+      "parts": [
+        {
+          "bytes": 64499,
+          "path": "reproduction/historical_m/records.tar.gz",
+          "sha256": "a61d4bb789894ecf585ef49aa71d49fb05fa66b5851c1bc09e8db2303d389338"
+        }
+      ],
+      "purpose": "Four-matrix historical M protocol, arm assignments and all 252 public arm-run records; one local audit-path metadata field anonymized"
+    },
+    "mfem_inputs": {
+      "archive": {
+        "bytes": 25086676,
+        "sha256": "10acf942945e8b184c8de46e420db74faba2ac9456660d3713208575a4958c28"
+      },
+      "members": {
+        "advdiff2d-c128/matrix.mtx": {
+          "bytes": 4799373,
+          "sha256": "866f9805b23b5714784108c2d0f97388d6b98250abe707c654ef37f1c247a60f"
+        },
+        "advdiff2d-c128/metadata.json": {
+          "bytes": 470,
+          "sha256": "bb3512ca875fdac6b0dbeaf88709a991837cf6115639fe4998127c7a89ff3fad"
+        },
+        "advdiff2d-c128/rhs.txt": {
+          "bytes": 363391,
+          "sha256": "4c73c0527676450ded9ff6de3d3322b41d37627b1da8e48928443d9fd0f26e64"
+        },
+        "advdiff2d-c256/matrix.mtx": {
+          "bytes": 19991223,
+          "sha256": "7979fecc9f8b442942fae012b4f075d2829dbdfb6dad5fd7528a44fbc7ef31cc"
+        },
+        "advdiff2d-c256/metadata.json": {
+          "bytes": 470,
+          "sha256": "9b8a1a14d4ae48e4dcfa786cb74dbd47b60e603d0a1034155473d2b824fc4aef"
+        },
+        "advdiff2d-c256/rhs.txt": {
+          "bytes": 1472690,
+          "sha256": "07c1c87a96f2b3ca15b3dc98f8d0901d70099c4d1e942fa6d55171af11281e00"
+        },
+        "anisodiff3d-c20/matrix.mtx": {
+          "bytes": 5368505,
+          "sha256": "e97858d338edea1b4d3a29ee9bcade765018bb5119877cb87d8e250cb78e0d07"
+        },
+        "anisodiff3d-c20/metadata.json": {
+          "bytes": 470,
+          "sha256": "1ca2416fd4736fa78f655ac2294baae8ae246f74aaf051ed5578186b316281c9"
+        },
+        "anisodiff3d-c20/rhs.txt": {
+          "bytes": 141835,
+          "sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+        },
+        "anisodiff3d-c40/matrix.mtx": {
+          "bytes": 52280820,
+          "sha256": "752c0a008f6d0608914d385c51d060275829ba1756ef877ee748cd41fc3a2ad5"
+        },
+        "anisodiff3d-c40/metadata.json": {
+          "bytes": 472,
+          "sha256": "32f7bce66e2e6171fbce1848a984661485d02d472f680331e88882a79e70833f"
+        },
+        "anisodiff3d-c40/rhs.txt": {
+          "bytes": 1306766,
+          "sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+        },
+        "poisson3d-c20/matrix.mtx": {
+          "bytes": 5415371,
+          "sha256": "f21330ffc468b181eb97a53fa2577015c2f5823d9f36aab2675f0cbe32fa64ec"
+        },
+        "poisson3d-c20/metadata.json": {
+          "bytes": 468,
+          "sha256": "5db66445992eafd8e9b685cbe793b7d76600591196696f202d23d6c3c3ce0fc4"
+        },
+        "poisson3d-c20/rhs.txt": {
+          "bytes": 141835,
+          "sha256": "7127f4a90f30105aebc848b1b3c1893c9611dab8db1dbb40169c67cc1256d263"
+        },
+        "poisson3d-c40/matrix.mtx": {
+          "bytes": 52574365,
+          "sha256": "57070a1e2bd2e0ee401e2082da4a8147eaf986833da3455969b7514ced5f8706"
+        },
+        "poisson3d-c40/metadata.json": {
+          "bytes": 470,
+          "sha256": "f3997f2146ccddb41367f5071d666d0c283e5c0d92c5802b2c2040f5d6493357"
+        },
+        "poisson3d-c40/rhs.txt": {
+          "bytes": 1306766,
+          "sha256": "e528f6ca845eaf1d4e66b16437bc0a14cb440698de0543282e2185fae28c78fc"
+        }
+      },
+      "parts": [
+        {
+          "bytes": 4194304,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part000",
+          "sha256": "252383f06a572b452b7e399f669e62777f84474195d07602ce2ca0e797eb72e9"
+        },
+        {
+          "bytes": 4194304,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part001",
+          "sha256": "af4fd785ded9474461b9fd569c647886bca98b12b87d44ca0ccd1115f6b6489f"
+        },
+        {
+          "bytes": 4194304,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part002",
+          "sha256": "66e6c04b65edf8084995d0b1946714fa7b001a5946383e7ceff9d85d09df9660"
+        },
+        {
+          "bytes": 4194304,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part003",
+          "sha256": "a840ac5ba93a9e9f7484495bf23099ee8aae9c78a8bdcf14a120f5b09a88aabf"
+        },
+        {
+          "bytes": 4194304,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part004",
+          "sha256": "888843401ebdec8604dc0b9e47c58ffb446d5b00a1fa8d2196b1e670ded1586d"
+        },
+        {
+          "bytes": 4115156,
+          "path": "reproduction/mfem_inputs/mfem_inputs.tar.gz.part005",
+          "sha256": "621114cab34182202f31adbec375d0aea646b99c3780e09b262440be80f325f3"
+        }
+      ],
+      "purpose": "Six exact MFEM matrix/RHS/metadata triples required by research35",
+      "retain_archive": true
+    }
+  },
+  "description": "Reproduction inputs; original file bytes retained; transport archive metadata anonymized",
+  "schema_version": 1
+}

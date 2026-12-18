@@ -1,0 +1,76 @@
+{
+  "id": "multimodal_inputs",
+  "title": "Matrix-image input interventions",
+  "implementation": "extended",
+  "source_files": [
+    "scripts/build_contribution_plans.py",
+    "src/agentic_solver/cli/run_formal_campaign.py",
+    "src/agentic_solver/cli/seal_formal_campaign_plan.py",
+    "src/agentic_solver/cli/retime_formal_campaign.py",
+    "src/agentic_solver/cli/aggregate_formal_campaign.py",
+    "src/agentic_solver/evidence/render.py",
+    "src/agentic_solver/formal_protocol/contribution_context.py",
+    "src/agentic_solver/cli/snapshot_formal_implementation.py",
+    "src/agentic_solver/cli/freeze_formal_protocol.py",
+    "src/agentic_solver/formal_protocol/plan_sealing.py"
+  ],
+  "config_files": [
+    "study/four_contributions_v3/plans/c2_multimodal_channels.candidate.json",
+    "study/four_contributions_v3/designs/c2_multimodal_design.candidate.json",
+    "study/four_contributions_v3/population/research_v1.base.candidate.json",
+    "configs/knowledge/student-v1.json"
+  ],
+  "phases": {
+    "prepare": {
+      "kind": "script",
+      "target": "scripts/build_contribution_plans.py",
+      "args": [],
+      "description": "Generate contribution candidates from the reviewed base and source snapshot.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "snapshot": {
+      "kind": "module",
+      "target": "agentic_solver.cli.snapshot_formal_implementation",
+      "args": [],
+      "description": "Write the current source/environment binding.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "seal": {
+      "kind": "module",
+      "target": "agentic_solver.cli.seal_formal_campaign_plan",
+      "args": [],
+      "description": "Seal a candidate against reviewed protocol artifacts; not a bypass for missing artifacts.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "run": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_formal_campaign",
+      "args": [],
+      "description": "Run an already sealed study plan under the original runtime.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "module",
+      "target": "agentic_solver.cli.retime_formal_campaign",
+      "args": [
+        "--mode",
+        "selected_incumbent"
+      ],
+      "description": "Retime selected configurations from a completed campaign; no model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.aggregate_formal_campaign",
+      "args": [],
+      "description": "Reconstruct statistics from completed campaign records.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

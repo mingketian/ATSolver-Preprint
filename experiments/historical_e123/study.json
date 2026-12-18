@@ -1,0 +1,14 @@
+{
+  "id": "historical_e123",
+  "title": "Historical E1/E2/E3 statistical reconstruction",
+  "implementation": "historical",
+  "source_files": ["e123/reproduce.py"],
+  "config_files": [],
+  "phases": {
+    "analyze": {
+      "kind": "script", "target": "e123/reproduce.py", "args": [],
+      "description": "Reconstruct statistics after unpacking the included original run/replay bundle outside the repository.",
+      "execution": "offline", "cgroup": false
+    }
+  }
+}

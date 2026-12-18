@@ -1,0 +1,402 @@
+{
+  "action_capabilities_snapshot": {
+    "filtered_pair_reasons": {},
+    "lifecycle": {
+      "cross_matrix_setup_reuse_supported": false,
+      "initial_guess": [
+        "zero"
+      ],
+      "krylov_recycling_supported": false,
+      "same_matrix_setup_reuse_supported": true,
+      "setup_operation": [
+        "build",
+        "rebuild",
+        "reuse_same_matrix"
+      ],
+      "within_system_zero_start_rhs_setup_reuse_is_automatic": false
+    },
+    "maxiter": {
+      "maximum": 10000,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "pre_execution_blockers": [],
+    "preconditioner_options": {
+      "ilu": {
+        "diag_pivot_thresh": {
+          "maximum": 1.0,
+          "minimum": 0.0
+        },
+        "drop_rule": {
+          "example": "basic,area",
+          "format": "comma-separated nonempty subset",
+          "terms": [
+            "basic",
+            "prows",
+            "column",
+            "area",
+            "secondary",
+            "dynamic",
+            "interp"
+          ]
+        },
+        "drop_tol": {
+          "maximum": 1.0,
+          "minimum": 1e-12
+        },
+        "fill_factor": {
+          "maximum": 50.0,
+          "minimum": 1.0
+        },
+        "panel_size": {
+          "maximum": 1000,
+          "minimum": 1
+        },
+        "permc_spec": [
+          "NATURAL",
+          "MMD_ATA",
+          "MMD_AT_PLUS_A",
+          "COLAMD"
+        ],
+        "relax": {
+          "maximum": 100,
+          "minimum": 1
+        },
+        "semantics": "SuperLU ILUT: lower drop_tol and larger fill_factor usually spend more setup/RAM for a potentially stronger preconditioner; permc_spec controls reordering."
+      },
+      "ilu_k": {
+        "level_of_fill": {
+          "maximum": 8,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "permc_spec": {
+          "const": "NATURAL"
+        },
+        "semantics": "Level-of-fill ILU(k): larger k retains more symbolic fill and can improve convergence at higher setup/RAM cost; this backend currently requires natural ordering."
+      },
+      "pyamg_sa": {
+        "amg_aggregate": [
+          "standard",
+          "naive"
+        ],
+        "amg_cycle": [
+          "V",
+          "W",
+          "F",
+          "AMLI"
+        ],
+        "amg_max_coarse": {
+          "maximum": 10000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "amg_max_levels": {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "amg_smooth": [
+          "jacobi",
+          "energy"
+        ],
+        "amg_smoother": [
+          "jacobi",
+          "gauss_seidel",
+          "block_gauss_seidel"
+        ],
+        "amg_strength": [
+          "symmetric",
+          "classical",
+          "evolution"
+        ],
+        "semantics": "Smoothed-aggregation AMG: cycle, hierarchy depth/coarse size, strength, aggregation, interpolation smoothing, and relaxation affect setup, solve work, and memory."
+      }
+    },
+    "restart": {
+      "maximum": 200,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "scaling": {
+      "enum": [
+        "none",
+        "row",
+        "column",
+        "row_column"
+      ]
+    },
+    "solver_preconditioner_pairs": [
+      [
+        "bicgstab",
+        "ilu"
+      ],
+      [
+        "bicgstab",
+        "ilu_k"
+      ],
+      [
+        "bicgstab",
+        "jacobi"
+      ],
+      [
+        "bicgstab",
+        "none"
+      ],
+      [
+        "bicgstab",
+        "pyamg_sa"
+      ],
+      [
+        "cg",
+        "jacobi"
+      ],
+      [
+        "cg",
+        "none"
+      ],
+      [
+        "cg",
+        "pyamg_sa"
+      ],
+      [
+        "direct",
+        "none"
+      ],
+      [
+        "fgmres",
+        "ilu"
+      ],
+      [
+        "fgmres",
+        "ilu_k"
+      ],
+      [
+        "fgmres",
+        "jacobi"
+      ],
+      [
+        "fgmres",
+        "none"
+      ],
+      [
+        "fgmres",
+        "pyamg_sa"
+      ],
+      [
+        "gmres",
+        "ilu"
+      ],
+      [
+        "gmres",
+        "ilu_k"
+      ],
+      [
+        "gmres",
+        "jacobi"
+      ],
+      [
+        "gmres",
+        "none"
+      ],
+      [
+        "gmres",
+        "pyamg_sa"
+      ],
+      [
+        "lgmres",
+        "ilu"
+      ],
+      [
+        "lgmres",
+        "ilu_k"
+      ],
+      [
+        "lgmres",
+        "jacobi"
+      ],
+      [
+        "lgmres",
+        "none"
+      ],
+      [
+        "lgmres",
+        "pyamg_sa"
+      ],
+      [
+        "minres",
+        "jacobi"
+      ],
+      [
+        "minres",
+        "none"
+      ],
+      [
+        "minres",
+        "pyamg_sa"
+      ]
+    ]
+  },
+  "action_identity": "typed FormalActionProposal plus lifecycle; tolerance_hint excluded from behavior hash",
+  "backends": [
+    "scipy",
+    "scipy_pyamg"
+  ],
+  "candidate_sha256": "3725c7b63df6ce4635c996d0ec3c9c9f0cc85aa53c60e2357589b46a2d30eda7",
+  "combinations": [
+    [
+      "bicgstab",
+      "ilu"
+    ],
+    [
+      "bicgstab",
+      "ilu_k"
+    ],
+    [
+      "bicgstab",
+      "jacobi"
+    ],
+    [
+      "bicgstab",
+      "none"
+    ],
+    [
+      "bicgstab",
+      "pyamg_sa"
+    ],
+    [
+      "cg",
+      "jacobi"
+    ],
+    [
+      "cg",
+      "none"
+    ],
+    [
+      "cg",
+      "pyamg_sa"
+    ],
+    [
+      "direct",
+      "none"
+    ],
+    [
+      "fgmres",
+      "ilu"
+    ],
+    [
+      "fgmres",
+      "ilu_k"
+    ],
+    [
+      "fgmres",
+      "jacobi"
+    ],
+    [
+      "fgmres",
+      "none"
+    ],
+    [
+      "fgmres",
+      "pyamg_sa"
+    ],
+    [
+      "gmres",
+      "ilu"
+    ],
+    [
+      "gmres",
+      "ilu_k"
+    ],
+    [
+      "gmres",
+      "jacobi"
+    ],
+    [
+      "gmres",
+      "none"
+    ],
+    [
+      "gmres",
+      "pyamg_sa"
+    ],
+    [
+      "lgmres",
+      "ilu"
+    ],
+    [
+      "lgmres",
+      "ilu_k"
+    ],
+    [
+      "lgmres",
+      "jacobi"
+    ],
+    [
+      "lgmres",
+      "none"
+    ],
+    [
+      "lgmres",
+      "pyamg_sa"
+    ],
+    [
+      "minres",
+      "jacobi"
+    ],
+    [
+      "minres",
+      "none"
+    ],
+    [
+      "minres",
+      "pyamg_sa"
+    ]
+  ],
+  "freeze_blockers": [
+    "teacher approval of final action bounds and option ranges"
+  ],
+  "minres_translation": "internal rtol=0.01*frozen tolerance; acceptance remains exact original-system rho<=tau",
+  "option_keys": [
+    "amg_aggregate",
+    "amg_cycle",
+    "amg_max_coarse",
+    "amg_max_levels",
+    "amg_smooth",
+    "amg_smoother",
+    "amg_strength",
+    "diag_pivot_thresh",
+    "drop_rule",
+    "drop_tol",
+    "fill_factor",
+    "level_of_fill",
+    "panel_size",
+    "permc_spec",
+    "relax",
+    "restart",
+    "scaling",
+    "tolerance_variant"
+  ],
+  "preconditioners": [
+    "ilu",
+    "ilu_k",
+    "jacobi",
+    "none",
+    "pyamg_sa"
+  ],
+  "sentinel_audit_sha256": "5e957e798a9250ffb38e0d73dbe4387e1a53fa738fb501d9b0a130c0603e49fa",
+  "sentinel_combination_count": 86,
+  "sentinel_parameter_variant_count": 32,
+  "sentinel_passed": true,
+  "solvers": [
+    "bicgstab",
+    "cg",
+    "direct",
+    "fgmres",
+    "gmres",
+    "lgmres",
+    "minres"
+  ],
+  "status": "ready_for_review",
+  "translation": "SolverActionSpec -> WorkflowSpec -> ScipyPyAMGBackend"
+}

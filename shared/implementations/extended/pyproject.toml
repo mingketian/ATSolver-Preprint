@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-solver"
+version = "0.3.0"
+description = "Verifier-grounded sparse-solver configuration under matched test-time budgets"
+requires-python = ">=3.11"
+dependencies = [
+  "matplotlib>=3.8",
+  "networkx>=3.0",
+  "numpy>=1.26",
+  "langgraph>=1.0",
+  "pyamg>=5.0",
+  "pydantic>=2.0",
+  "psutil>=5.9",
+  "reportlab>=4.0",
+  "scipy>=1.13",
+]
+
+[project.optional-dependencies]
+smac = [
+  "smac==2.4.0",
+  "ConfigSpace==1.2.2",
+  "scikit-learn==1.6.1",
+]
+dev = [
+  "cmake>=3.24",
+  "pytest>=8.0",
+  "tomli>=2.0; python_version < '3.11'",
+]
+
+[project.scripts]
+agentic-solver-formal-run = "agentic_solver.cli.run_formal_campaign:main"
+agentic-solver-formal-smoke = "agentic_solver.cli.run_formal_protocol_smoke:main"
+agentic-solver-formal-aggregate = "agentic_solver.cli.aggregate_formal_campaign:main"
+agentic-solver-formal-cost = "agentic_solver.cli.estimate_formal_campaign_cost:main"
+agentic-solver-formal-readiness = "agentic_solver.cli.audit_formal_protocol_readiness:main"
+agentic-solver-benchmark-audit = "agentic_solver.cli.audit_formal_benchmark_design:main"
+agentic-solver-formal-preflight = "agentic_solver.cli.preflight_formal_campaign:main"
+agentic-solver-formal-tuning-analysis = "agentic_solver.cli.analyze_formal_tuning:main"
+agentic-solver-legacy-compatibility = "agentic_solver.cli.build_legacy_compatibility_assets:main"
+agentic-solver-legacy-167-plan = "agentic_solver.cli.build_legacy_167_development_plan:main"
+agentic-solver-rag-freeze-corpus = "agentic_solver.cli.build_formal_frozen_corpus:main"
+agentic-solver-rag-build-plan = "agentic_solver.cli.build_formal_rag_plan:main"
+agentic-solver-rag-audit = "agentic_solver.cli.audit_formal_rag:main"
+agentic-solver-rag-deploy = "agentic_solver.cli.run_formal_rag_deployment:main"
+agentic-solver-final-study = "agentic_solver.cli.run_final_research_study:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Numerical imports must occur after deterministic BLAS/OpenMP environment setup.
+"src/agentic_solver/cli/run_formal_campaign.py" = ["E402"]

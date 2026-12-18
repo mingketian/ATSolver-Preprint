@@ -1,0 +1,18 @@
+{
+  "cross_matrix_preconditioner_reuse": "extension_only_not_claimed",
+  "freeze_blocker": "backend-version-specific validity/invalidation tests and worker-lifetime audit",
+  "krylov_recycling": "extension_only_not_claimed",
+  "regime_M": [
+    "rebuild_every_rhs",
+    "library_default_reuse",
+    "validated_setup_reuse",
+    "lifecycle_aware"
+  ],
+  "regime_Q": [
+    "cold_static",
+    "warm_start",
+    "policy_carryover",
+    "carryover_prespecified_rebuild"
+  ],
+  "status": "draft"
+}

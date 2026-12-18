@@ -1,0 +1,61 @@
+{
+  "benchmark_evidence_tier": "teacher_screened_primary_population",
+  "best_of_n_width": 3,
+  "expert_prior_sha256": "2c90b7113745cca39ba45c70941d5122eae19c6c92819f2a916e5ac3597ae367",
+  "frontier_width": 2,
+  "generated": {
+    "atsolver": "study/four_contributions_v3/plans/core/atsolver.candidate.json",
+    "best_of_n_seeded_atsolver": "study/four_contributions_v3/plans/core/best_of_n_seeded_atsolver.candidate.json",
+    "direct_best_of_n": "study/four_contributions_v3/plans/core/direct_best_of_n.candidate.json",
+    "direct_one_shot": "study/four_contributions_v3/plans/core/direct_one_shot.candidate.json",
+    "expert_guided_best_of_n": "study/four_contributions_v3/plans/core/expert_guided_best_of_n.candidate.json",
+    "expert_guided_one_shot": "study/four_contributions_v3/plans/core/expert_guided_one_shot.candidate.json",
+    "fixed_default": "study/four_contributions_v3/plans/core/fixed_default.candidate.json",
+    "independent_best_of_total_calls_ablation": "study/four_contributions_v3/plans/core/independent_best_of_total_calls_ablation.candidate.json"
+  },
+  "implementation_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+  "index_sha256": "8b208ef733511786d52b5c48fe7dc3b470d2143d7aa9d430d4faacde4887a82c",
+  "master": "study/four_contributions_v3/plans/core/all_seven_systems.candidate.json",
+  "native_driver_binding": {
+    "backend_versions": {
+      "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+      "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+    },
+    "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+    "execution_platform": "autopcg_native_v1",
+    "hypre": {
+      "commit": "9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+      "executable_sha256": "6383fe30063a83e545fa82142ef5a429cd5f9bc68d6808785c42f56ddb1fa5cd",
+      "receipt_sha256": "059f594404ee1a52951099ac1a3f3bee91830fac4646eb26eb7af20d3184caa0",
+      "version": "3.1.0"
+    },
+    "resource_contract": "linux_cgroup_v2_required_for_formal_efficacy",
+    "schema_version": "atsolver-native-driver-binding-v1",
+    "superlu_serial": {
+      "commit": "9c2665629b1fcc003726c87118dd1ccb895d94f8",
+      "executable_sha256": "3925daf9810ec5ffc7bbebb5a67b192a611f1f7e6e78f55f19af45e4ae445e53",
+      "receipt_sha256": "39435d92ac012c9f0ed242078faacaf84199b325db90b2fa22c49d6a7707cac9",
+      "version": "7.0.0"
+    }
+  },
+  "native_rag_corpus_campaign": null,
+  "native_rag_query_base": null,
+  "protocol_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+  "rag_query_template_plan": null,
+  "rag_query_template_plan_sha256": null,
+  "regime_counts": {
+    "M": 0,
+    "Q": 0,
+    "S": 35
+  },
+  "repairs_per_branch": 2,
+  "schema_version": "atsolver-final-native-plan-index-v1",
+  "sensitivity_index": {
+    "path": "study/four_contributions_v3/plans/sensitivity/SENSITIVITY_INDEX.json",
+    "sha256": "36750c62d10b9e5faf4b972beb751ee52727ae1212aec375e8da08a03ebb08f1"
+  },
+  "status": "draft_requires_preflight_and_freeze",
+  "template_plan": "study/four_contributions_v3/population/research_v1.base.candidate.json",
+  "template_plan_sha256": "42cf37b824fab8de8681050ea8b6e58bf27ef3eee5ded87dc25f0a6a65b42f5d",
+  "workload_count": 35
+}

@@ -1,0 +1,52 @@
+{
+  "id": "teacher_matched",
+  "title": "Core five-preset multi-RHS comparison",
+  "implementation": "core",
+  "source_files": [
+    "scripts/run_baselines.py",
+    "src/atsolver/experiment.py",
+    "src/atsolver/protocol/presets.py",
+    "src/atsolver/protocol/m_controls.py",
+    "src/atsolver/protocol/smac_search.py"
+  ],
+  "config_files": [
+    "configs/experiments/baselines_m.json",
+    "configs/populations/research35.json",
+    "configs/knowledge/knowledge.json",
+    "configs/providers/openai.json"
+  ],
+  "phases": {
+    "prepare-inputs": {
+      "kind": "script",
+      "target": "scripts/fetch_data.py",
+      "args": [],
+      "description": "Prepare hashed population inputs after reconstructing and linking the included exact MFEM archive; this does not create a fitted control bundle.",
+      "execution": "input-preparation",
+      "cgroup": false
+    },
+    "run": {
+      "kind": "script",
+      "target": "scripts/run_baselines.py",
+      "args": ["search"],
+      "description": "Run the core five-preset comparison; non-SMAC arms use the supplied frozen control bundle, and the ATSolver arm also requires live API authorization.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "script",
+      "target": "scripts/run_baselines.py",
+      "args": ["replay"],
+      "description": "Replay saved selected presets with one warmup and five measured repeats, without model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "script",
+      "target": "scripts/run_baselines.py",
+      "args": ["summarize"],
+      "description": "Summarize accepted/replay-stable counts and paired geometric-mean deployment ratios from existing search and replay records.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "atsolver-family-grouping-sensitivity-v1",
+  "status": "prespecified_for_statistical_analysis",
+  "primary": {
+    "source": "advisor_csv_family_id",
+    "group_count": 32,
+    "case_identity_changed": false
+  },
+  "sensitivity": {
+    "name": "collapse_explicit_epb_series",
+    "group_count": 31,
+    "overrides": [
+      {
+        "resampling_group_id": "SuiteSparse/Averous/epb-series",
+        "workload_ids": [
+          "ss-epb2",
+          "ss-epb3"
+        ],
+        "basis": "SuiteSparse documents epb0 through epb3 as one submitted plate-fin heat-exchanger model series."
+      }
+    ],
+    "execution_effect": "none",
+    "retrieval_effect": "none_both_members_are_research_queries",
+    "analysis_effect": "outer_bootstrap_resamples_epb2_and_epb3_as_one_cluster"
+  }
+}

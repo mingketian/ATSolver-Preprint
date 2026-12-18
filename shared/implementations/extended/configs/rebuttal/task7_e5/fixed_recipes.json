@@ -1,0 +1,202 @@
+{
+  "backend": "HYPRE",
+  "backend_version": "3.1.0",
+  "relative_tolerance": 1e-08,
+  "absolute_tolerance": 0.0,
+  "recipes": {
+    "fixed_none_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "none"
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_ilu0_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "ilu",
+        "ilu": {
+          "type": "bj-iluk",
+          "fill_level": 0,
+          "max_nnz_row": 200,
+          "drop_threshold": 0.01,
+          "reordering": 1,
+          "tri_solve": 1,
+          "lower_jacobi_iters": 5,
+          "upper_jacobi_iters": 5,
+          "schur_max_iter": 3,
+          "nsh_drop_threshold": 0.01
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_ilu1_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "ilu",
+        "ilu": {
+          "type": "bj-iluk",
+          "fill_level": 1,
+          "max_nnz_row": 200,
+          "drop_threshold": 0.01,
+          "reordering": 1,
+          "tri_solve": 1,
+          "lower_jacobi_iters": 5,
+          "upper_jacobi_iters": 5,
+          "schur_max_iter": 3,
+          "nsh_drop_threshold": 0.01
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_ilu2_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "ilu",
+        "ilu": {
+          "type": "bj-iluk",
+          "fill_level": 2,
+          "max_nnz_row": 200,
+          "drop_threshold": 0.01,
+          "reordering": 1,
+          "tri_solve": 1,
+          "lower_jacobi_iters": 5,
+          "upper_jacobi_iters": 5,
+          "schur_max_iter": 3,
+          "nsh_drop_threshold": 0.01
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_ilu4_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "ilu",
+        "ilu": {
+          "type": "bj-iluk",
+          "fill_level": 4,
+          "max_nnz_row": 200,
+          "drop_threshold": 0.01,
+          "reordering": 1,
+          "tri_solve": 1,
+          "lower_jacobi_iters": 5,
+          "upper_jacobi_iters": 5,
+          "schur_max_iter": 3,
+          "nsh_drop_threshold": 0.01
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_amg_fgmres": {
+      "solver": {
+        "method": "fgmres",
+        "max_iter": 1000,
+        "krylov_dim": 50
+      },
+      "preconditioner": {
+        "family": "amg",
+        "amg": {
+          "coarsen_type": "hmis",
+          "interp_type": "extended+i",
+          "restriction_type": "p_transpose",
+          "strong_threshold": 0.25,
+          "trunc_factor": 0.0,
+          "p_max": 4,
+          "agg_levels": 0,
+          "relax_down": "forward-hl1gs",
+          "relax_up": "backward-hl1gs",
+          "relax_coarse": "ge",
+          "num_sweeps": 1,
+          "max_levels": 25
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    },
+    "fixed_amg_pcg": {
+      "solver": {
+        "method": "pcg",
+        "max_iter": 1000
+      },
+      "preconditioner": {
+        "family": "amg",
+        "amg": {
+          "coarsen_type": "hmis",
+          "interp_type": "extended+i",
+          "restriction_type": "p_transpose",
+          "strong_threshold": 0.25,
+          "trunc_factor": 0.0,
+          "p_max": 4,
+          "agg_levels": 0,
+          "relax_down": "forward-hl1gs",
+          "relax_up": "backward-hl1gs",
+          "relax_coarse": "ge",
+          "num_sweeps": 1,
+          "max_levels": 25
+        }
+      },
+      "lifecycle": {
+        "initial_guess": "zero",
+        "setup_operation": "build",
+        "krylov_recycle_dimension": 0,
+        "rhs_per_setup": 1,
+        "native_rhs_block_size": 1
+      }
+    }
+  }
+}

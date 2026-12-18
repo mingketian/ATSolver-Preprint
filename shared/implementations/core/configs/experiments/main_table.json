@@ -1,0 +1,23 @@
+{
+  "name": "main_table",
+  "population": "configs/populations/research35.json",
+  "provider": "configs/providers/openai.json",
+  "arms": {
+    "fixed_gmres_amg": {"policy": "fixed_default"},
+    "direct_one_shot": {"policy": "one_shot", "prompt": "direct"},
+    "expert_one_shot": {"policy": "one_shot", "prompt": "expert_guided"},
+    "direct_best_of_3": {"policy": "independent_best_of_n", "prompt": "direct"},
+    "expert_best_of_3": {"policy": "independent_best_of_n", "prompt": "expert_guided"},
+    "atsolver": {"policy": "atsolver", "prompt": "expert_guided"}
+  },
+  "horizon": 3,
+  "repetitions": [0, 1, 2],
+  "epsilon_b": 1e-15,
+  "order_seed": 20260810,
+  "worker_timeout_sec": 240.0,
+  "selection_objective": "deployment_time",
+  "first_acceptance_horizon_sec": 180.0,
+  "paired_target": "atsolver",
+  "paired_references": ["direct_best_of_3", "expert_best_of_3"],
+  "replay": {"warmups": 1, "measured": 5}
+}

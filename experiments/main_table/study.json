@@ -1,0 +1,49 @@
+{
+  "id": "main_table",
+  "title": "Three-proposal main-table comparison",
+  "implementation": "core",
+  "source_files": [
+    "scripts/run_main_table.py",
+    "src/atsolver/experiment.py",
+    "src/atsolver/policies.py"
+  ],
+  "config_files": [
+    "configs/experiments/main_table.json",
+    "configs/populations/research35.json",
+    "configs/providers/openai.json"
+  ],
+  "phases": {
+    "prepare-inputs": {
+      "kind": "script",
+      "target": "scripts/fetch_data.py",
+      "args": [],
+      "description": "Download or copy SuiteSparse inputs and unpack exact data/mfem_inputs.tar.gz; prepare the included reproduction parts and local link first.",
+      "execution": "input-preparation",
+      "cgroup": false
+    },
+    "run": {
+      "kind": "script",
+      "target": "scripts/run_main_table.py",
+      "args": ["search"],
+      "description": "Run the three-proposal main-table design; LLM arms require --allow-live-api.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "script",
+      "target": "scripts/run_main_table.py",
+      "args": ["replay"],
+      "description": "Re-execute saved selected configurations with one warmup and five measured repeats; no model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "script",
+      "target": "scripts/run_main_table.py",
+      "args": ["summarize"],
+      "description": "Summarize acceptance, first-acceptance work and search cost; deployment comparisons use online selected-configuration times, not replay records.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

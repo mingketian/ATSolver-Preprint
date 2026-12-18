@@ -1,0 +1,122 @@
+{
+  "id": "matched_presets",
+  "title": "Tasks 2A + 3A: matched five-preset selection",
+  "implementation": "extended",
+  "source_files": [
+    "src/agentic_solver/cli/run_rebuttal_matched.py",
+    "src/agentic_solver/formal_protocol/rebuttal_portfolio.py",
+    "src/agentic_solver/formal_protocol/rebuttal_smac.py",
+    "src/agentic_solver/formal_protocol/rq3_m_controls.py",
+    "scripts/prepare_final_rq3_m_control_assets.py"
+  ],
+  "config_files": [
+    "study/four_contributions_v3/plans/mechanism_rq1_matched_feedback.candidate.json",
+    "study/four_contributions_v3/population/research_v1.population.candidate.json",
+    "study/four_contributions_v3/population/suitesparse-manifest.csv",
+    "configs/knowledge/student-v1.json",
+    "configs/rebuttal/provider.openai.example.json",
+    "configs/rebuttal/provider.gemini.example.json",
+    "study/four_contributions_v3/plans/mechanism_rq3_m_amortization.candidate.json",
+    "study/four_contributions_v3/plans/rq3_m_control_calibration.candidate.json"
+  ],
+  "phases": {
+    "prepare": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "prepare",
+        "--study",
+        "m-presets",
+        "--arms",
+        "restricted_atsolver",
+        "model_based",
+        "smac",
+        "random"
+      ],
+      "description": "Create a draft from the unchanged study design.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "check": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "check"
+      ],
+      "description": "Validate a draft without live calls.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "check-inputs": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "check",
+        "--inputs"
+      ],
+      "description": "Materialize/verify the declared matrix inputs; no API calls.",
+      "execution": "input-preparation",
+      "cgroup": false
+    },
+    "check-native": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "check",
+        "--inputs",
+        "--native"
+      ],
+      "description": "Verify inputs and the formal execution-host binding.",
+      "execution": "native-preflight",
+      "cgroup": true
+    },
+    "freeze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "freeze"
+      ],
+      "description": "Bind verified inputs and the current native execution host.",
+      "execution": "native-preflight",
+      "cgroup": true
+    },
+    "run": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "run"
+      ],
+      "description": "Run the original fixed-budget search protocol.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "replay"
+      ],
+      "description": "Replay selected configurations; no model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_matched",
+      "args": [
+        "summarize"
+      ],
+      "description": "Reconstruct the study summary from an existing output directory.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "prepare-inputs": {
+      "kind": "script",
+      "target": "scripts/prepare_rebuttal_data.py",
+      "args": [],
+      "description": "Prepare/hash-check exact 35-matrix inputs; --fetch explicitly enables downloads.",
+      "execution": "input-preparation",
+      "cgroup": false
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "related_operators",
+  "title": "Related-operator experience acquisition and transfer",
+  "implementation": "core",
+  "source_files": [
+    "scripts/run_memory.py",
+    "scripts/make_ind_problems.py",
+    "src/atsolver/memory.py",
+    "src/atsolver/experiment.py"
+  ],
+  "config_files": [
+    "configs/experiments/memory_ind.json",
+    "configs/knowledge/knowledge.json",
+    "configs/providers/anthropic.json"
+  ],
+  "phases": {
+    "prepare-inputs": {
+      "kind": "script",
+      "target": "scripts/make_ind_problems.py",
+      "args": [],
+      "description": "Generate and hash-check m6/m8 matrices and right-hand sides after the separate MFEM native build; no API calls or searches.",
+      "execution": "input-preparation",
+      "cgroup": false
+    },
+    "run": {
+      "kind": "script",
+      "target": "scripts/run_memory.py",
+      "args": ["search"],
+      "description": "Run selected experience-study groups; memory-on groups require locally supplied or newly built banks and live API authorization.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "build-memory": {
+      "kind": "script",
+      "target": "scripts/run_memory.py",
+      "args": ["build-memory"],
+      "description": "Construct an experience bank from explicitly named existing source-search task directories; requires the hashed numerical inputs but makes no solver/API calls.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "replay": {
+      "kind": "script",
+      "target": "scripts/run_memory.py",
+      "args": ["replay"],
+      "description": "Time references, selected configurations and unchanged retrieved incumbents in a shuffled pass; requires inputs and banks, without model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "script",
+      "target": "scripts/run_memory.py",
+      "args": ["summarize"],
+      "description": "Summarize existing searches and timing records; the original CLI also checks exact matrix/RHS files before this phase.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "prompt": {
+      "kind": "script",
+      "target": "scripts/run_memory.py",
+      "args": ["prompt"],
+      "description": "Render the first prompt for --case with optional --memory; requires exact inputs and does not call the model.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

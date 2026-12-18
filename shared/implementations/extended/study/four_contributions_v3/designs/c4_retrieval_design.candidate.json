@@ -1,0 +1,75 @@
+{
+  "arms": [
+    {
+      "name": "no_rag",
+      "receives": "base expert text only",
+      "role": "reference"
+    },
+    {
+      "name": "knowledge",
+      "receives": "base expert text + retrieved numerical guidance",
+      "role": "treatment"
+    },
+    {
+      "name": "knowledge_experience",
+      "receives": "base expert text + guidance + measured development examples",
+      "role": "treatment"
+    },
+    {
+      "name": "static_text",
+      "receives": "base expert text + a fixed, non-retrieved block matched in length and register",
+      "role": "control",
+      "why": "without it a retrieval benefit cannot be told apart from the prompt simply being longer; this is the same control the RQ2 placebo provides for feedback content"
+    },
+    {
+      "name": "knowledge_static_experience_control",
+      "receives": "base expert text + the same retrieved numerical guidance + two fixed non-guidance cards padded to the exact length of the measured experience increment",
+      "role": "supporting_control",
+      "why": "this preserves the original four-arm knowledge claim while making the incremental experience-content contrast length- and card-count-matched"
+    }
+  ],
+  "candidate_sha256": "49815f97583778b2f2566e5d83c275d634c4f813e61878f4543045aea32c25f0",
+  "claim_role": "primary_contribution",
+  "contribution": "C4_knowledge_and_experience_assisted_selection",
+  "control_contrast": "knowledge - static_text",
+  "experience_bank": {
+    "exclusion_granularity": "family_id",
+    "exclusion_rule": "every evaluation matrix and every matrix sharing its family_id is excluded, so retrieval can never return a measurement of the problem being solved or of a relative of it",
+    "source": "measured development-split runs only"
+  },
+  "experience_contrast": "knowledge_experience - knowledge",
+  "experience_content_contrast": "knowledge_experience - knowledge_static_experience_control",
+  "knowledge_base": {
+    "body_chars": {
+      "max": 390,
+      "median": 348,
+      "min": 291,
+      "total": 5533
+    },
+    "path": "configs/knowledge/student-v1.json",
+    "record_count": 16,
+    "retrieval": "local tag lookup, no embedding API",
+    "version": "student-knowledge-v1"
+  },
+  "primary_contrast": "knowledge - no_rag",
+  "primary_endpoint": "unsuccessful trials before first acceptance",
+  "prior_role": "secondary_extension",
+  "question": "do retrieved advice or measured development examples reduce unsuccessful trials",
+  "schema_version": "atsolver-c4-retrieval-design-v1",
+  "secondary_endpoints": [
+    "contract satisfaction",
+    "legal, affordable and nonduplicate proposal rates",
+    "whether the retrieved record was relevant to the preceding failure"
+  ],
+  "shared_across_all_arms": [
+    "base expert text",
+    "public workload card",
+    "registered action domain",
+    "proposal and execution budgets",
+    "decoding configuration",
+    "frozen provider model"
+  ],
+  "static_text_matching_rule": "knowledge and static_text each contain exactly three cards and are deterministically padded to exactly 4096 canonical ASCII JSON bytes; the static base cards are fixed before any model call, identical across workloads, use the same technical register, and contain no solver-selection guidance",
+  "experience_static_matching_rule": "knowledge_experience and knowledge_static_experience_control each contain the same three knowledge cards plus exactly two additional cards; the control cards are fixed, carry no solver-selection guidance, and the complete control context is padded to the exact canonical ASCII JSON byte length of the complete knowledge_experience context for that workload",
+  "status": "candidate"
+}

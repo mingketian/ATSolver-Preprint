@@ -1,0 +1,88 @@
+{
+  "id": "fixed_parent_feedback",
+  "title": "Fixed-parent one-step feedback attribution",
+  "implementation": "extended",
+  "source_files": [
+    "src/agentic_solver/cli/run_formal_campaign.py",
+    "src/agentic_solver/cli/build_formal_f2_placebo_bank.py",
+    "src/agentic_solver/cli/attach_formal_f2_placebos.py",
+    "src/agentic_solver/cli/seal_formal_campaign_plan.py",
+    "src/agentic_solver/cli/retime_formal_campaign.py",
+    "src/agentic_solver/cli/aggregate_formal_campaign.py",
+    "src/agentic_solver/formal_protocol/experiments.py",
+    "src/agentic_solver/formal_protocol/feedback.py",
+    "src/agentic_solver/formal_protocol/placebo_bank.py",
+    "scripts/prepare_final_rq2_feedback_assets.py",
+    "scripts/build_advisor_rq_plans.py",
+    "src/agentic_solver/cli/snapshot_formal_implementation.py",
+    "src/agentic_solver/cli/freeze_formal_protocol.py",
+    "src/agentic_solver/formal_protocol/plan_sealing.py"
+  ],
+  "config_files": [
+    "study/four_contributions_v3/plans/mechanism_rq2_fixed_parent.candidate.json",
+    "study/four_contributions_v3/plans/rq2_feedback_bank_source.candidate.json",
+    "study/four_contributions_v3/population/development_v1.population.candidate.json",
+    "study/four_contributions_v3/population/research_v1.population.candidate.json"
+  ],
+  "phases": {
+    "prepare-bank": {
+      "kind": "module",
+      "target": "agentic_solver.cli.build_formal_f2_placebo_bank",
+      "args": [],
+      "description": "Build the placebo bank from a completed disjoint development campaign.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "prepare": {
+      "kind": "module",
+      "target": "agentic_solver.cli.attach_formal_f2_placebos",
+      "args": [],
+      "description": "Bind an existing verified placebo bank to the child plan.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "snapshot": {
+      "kind": "module",
+      "target": "agentic_solver.cli.snapshot_formal_implementation",
+      "args": [],
+      "description": "Write the current source/environment binding.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "seal": {
+      "kind": "module",
+      "target": "agentic_solver.cli.seal_formal_campaign_plan",
+      "args": [],
+      "description": "Seal a candidate against reviewed protocol artifacts; not a bypass for missing artifacts.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "run": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_formal_campaign",
+      "args": [],
+      "description": "Run an already sealed study plan under the original runtime.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "module",
+      "target": "agentic_solver.cli.retime_formal_campaign",
+      "args": [
+        "--mode",
+        "selected_incumbent"
+      ],
+      "description": "Retime selected configurations from a completed campaign; no model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.aggregate_formal_campaign",
+      "args": [],
+      "description": "Reconstruct statistics from completed campaign records.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "atsolver-c4-static-control-v1",
+  "version": "static-control-v1",
+  "description": "A fixed technical-register control with no matrix, solver-selection, convergence, resource-allocation, or configuration guidance.",
+  "cards": [
+    {
+      "retrieval_schema_version": "atsolver.retrieved-knowledge.v1",
+      "kind": "knowledge",
+      "record_key": "static-archive-format",
+      "title": "Archive serialization convention",
+      "advice": "Experiment records are serialized with stable field ordering so independent audit tools can compare artifact bytes. Human-readable titles are retained beside machine-readable identifiers. This administrative convention concerns archival reproducibility only and does not recommend a numerical method or parameter setting.",
+      "citation": {
+        "source_id": "ATSolver artifact administration note",
+        "version": "2026-09-11"
+      },
+      "context_padding": ""
+    },
+    {
+      "retrieval_schema_version": "atsolver.retrieved-knowledge.v1",
+      "kind": "knowledge",
+      "record_key": "static-table-layout",
+      "title": "Report table layout convention",
+      "advice": "Final report tables use consistent column order, decimal display, and missing-value notation across experimental sections. Captions distinguish primary endpoints from diagnostics and extensions. These presentation rules describe how completed measurements are displayed; they contain no evidence about the current operator or any action choice.",
+      "citation": {
+        "source_id": "ATSolver reporting administration note",
+        "version": "2026-09-11"
+      },
+      "context_padding": ""
+    },
+    {
+      "retrieval_schema_version": "atsolver.retrieved-knowledge.v1",
+      "kind": "knowledge",
+      "record_key": "static-run-labels",
+      "title": "Run-label formatting convention",
+      "advice": "Run labels combine a registered study name, an opaque workload label, an arm label, and a repeat index. Separators are normalized before files are written, and duplicate completed labels are rejected during resume checks. This naming convention supplies no information about matrix properties, feasibility, or configuration performance.",
+      "citation": {
+        "source_id": "ATSolver run administration note",
+        "version": "2026-09-11"
+      },
+      "context_padding": ""
+    }
+  ]
+}

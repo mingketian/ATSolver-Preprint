@@ -1,0 +1,10 @@
+{
+  "acceptance_threshold": "rho <= target_tolerance (exact frozen contract; no multiplier)",
+  "finite_solution_required": true,
+  "freeze_blocker": "approve epsilon_b; freeze failure taxonomy, worker/RSS semantics, replay, and public/private projections",
+  "memory_and_timeout_enforced": true,
+  "method_assumptions_required": true,
+  "original_system_validation": true,
+  "residual": "||A*x-b||_2/max(||b||_2,1e-15)",
+  "status": "draft"
+}

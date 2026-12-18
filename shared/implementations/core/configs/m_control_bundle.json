@@ -1,0 +1,397 @@
+{
+  "action_models": [
+    {
+      "acceptance_coefficients": [
+        1.4735992392171893,
+        -0.08074846900054727,
+        -0.026326978754004728,
+        4.381565140313488e-16,
+        4.3783795805398254e-15,
+        0.5491381663667326,
+        -0.2849525402177227,
+        -2.265971091266783e-12,
+        -8.267768895259033e-13
+      ],
+      "acceptance_rate": 0.7142857142857143,
+      "accepted_count": 75,
+      "action_id": "gmres_none",
+      "development_observation_count": 105,
+      "log_deployment_cost_coefficients": [
+        -2.0874166450639655,
+        0.314842922106257,
+        0.08957089995054807,
+        0.21195081217627593,
+        -9.937143782668533e-15,
+        -1.2664308184007256,
+        0.5726958130512887,
+        9.404019608821154e-12,
+        1.3723478331873998e-12
+      ],
+      "median_marginal_solve_time_sec": 0.000145917,
+      "median_setup_time_sec": 2.2834e-05
+    },
+    {
+      "acceptance_coefficients": [
+        1.4735992392171893,
+        -0.08074846900054727,
+        -0.026326978754004728,
+        4.381565140313488e-16,
+        4.3783795805398254e-15,
+        0.5491381663667326,
+        -0.2849525402177227,
+        -2.265971091266783e-12,
+        -8.267768895259033e-13
+      ],
+      "acceptance_rate": 0.7142857142857143,
+      "accepted_count": 75,
+      "action_id": "gmres_ilu",
+      "development_observation_count": 105,
+      "log_deployment_cost_coefficients": [
+        -1.7425773054092375,
+        0.2809901874507692,
+        0.08646100696583237,
+        0.0688202023150871,
+        -1.3125639569085563e-14,
+        -1.6391611795167889,
+        0.8802362031232611,
+        7.724096656006924e-12,
+        1.269322948528909e-12
+      ],
+      "median_marginal_solve_time_sec": 3.5411875000000004e-05,
+      "median_setup_time_sec": 4.2791e-05
+    },
+    {
+      "acceptance_coefficients": [
+        1.545495250788127,
+        -0.07608785427353751,
+        -0.07922787984350309,
+        3.2634061618060655e-16,
+        -1.1132152152886794e-25,
+        0.0,
+        -1.5010129127554574e-26,
+        4.560288779970638e-13,
+        -6.409895831381696e-14
+      ],
+      "acceptance_rate": 0.5,
+      "accepted_count": 15,
+      "action_id": "fgmres_fsai",
+      "development_observation_count": 30,
+      "log_deployment_cost_coefficients": [
+        -1.8476241334648411,
+        0.2577260847250963,
+        0.2683620331801777,
+        5.2583444018590485e-05,
+        8.562881720204498e-26,
+        0.0,
+        1.1561882815135557e-26,
+        -3.5680841183099306e-13,
+        7.950196335926653e-14
+      ],
+      "median_marginal_solve_time_sec": 8.270625e-06,
+      "median_setup_time_sec": 9.458e-05
+    },
+    {
+      "acceptance_coefficients": [
+        0.7730546114277527,
+        0.2502531935835818,
+        -0.2959923579449128,
+        -9.82862000037038e-15,
+        6.4317383708963315e-15,
+        1.0349805070139113,
+        0.42187716499073596,
+        -6.586851669827028e-13,
+        -1.2392564309360008e-12
+      ],
+      "acceptance_rate": 0.2857142857142857,
+      "accepted_count": 30,
+      "action_id": "gmres_amg",
+      "development_observation_count": 105,
+      "log_deployment_cost_coefficients": [
+        0.7486363457098653,
+        -0.8758371730176054,
+        1.0374730305331405,
+        0.0236280942761371,
+        -2.144980624881475e-14,
+        -3.4732047000929858,
+        -1.4862937487701244,
+        8.236083090090573e-12,
+        1.6750872196096996e-12
+      ],
+      "median_marginal_solve_time_sec": 0.0085190925,
+      "median_setup_time_sec": 0.00320698
+    },
+    {
+      "acceptance_coefficients": [
+        1.6949826632952298,
+        0.19603921652801365,
+        -0.246283819742311,
+        -7.446061371021987e-15,
+        2.161165894313742e-15,
+        0.16936434062319478,
+        -0.5149997467155578,
+        -1.8779127466888994e-12,
+        -1.3233245139845108e-12
+      ],
+      "acceptance_rate": 0.8571428571428571,
+      "accepted_count": 90,
+      "action_id": "superlu_direct",
+      "development_observation_count": 105,
+      "log_deployment_cost_coefficients": [
+        -2.892271551550241,
+        -0.6009587714877553,
+        0.9404207494218774,
+        0.0037759225427113794,
+        -1.4131723648493889e-14,
+        -1.6881757412857588,
+        1.229792812800614,
+        7.709319235802039e-12,
+        4.375817843281836e-12
+      ],
+      "median_marginal_solve_time_sec": 0.00026285368585377,
+      "median_setup_time_sec": 0.009828674490563571
+    }
+  ],
+  "artifact_sha256": "f4ddd94141218bd06f6ca45b2c0cc591f01c01f4df276d8ab58b4df33d3869fc",
+  "development_tradeoff_audit": {
+    "audit_protocol": "development_only_setup_solve_crossover_v1",
+    "crossover_group_count": 1,
+    "crossover_pair_count": 4,
+    "crossover_pairs": [
+      {
+        "break_even_rhs_count": 2.097859327217126,
+        "higher_setup_action_id": "fgmres_fsai",
+        "higher_setup_class": "fsai",
+        "higher_setup_marginal_solve_time_sec": 8.270625e-06,
+        "higher_setup_time_sec": 9.458e-05,
+        "lower_setup_action_id": "gmres_amg",
+        "lower_setup_class": "amg",
+        "lower_setup_marginal_solve_time_sec": 2.2331625e-05,
+        "lower_setup_time_sec": 6.5082e-05,
+        "provenance_group_sha256": "82629c2b5aed3853b6bc7f403d3da79ca5ae80441082b43374a1a13f4536314e"
+      },
+      {
+        "break_even_rhs_count": 7.811162685384353,
+        "higher_setup_action_id": "gmres_ilu",
+        "higher_setup_class": "ilu",
+        "higher_setup_marginal_solve_time_sec": 1.2145500000000001e-05,
+        "higher_setup_time_sec": 3.3249e-05,
+        "lower_setup_action_id": "gmres_none",
+        "lower_setup_class": "none",
+        "lower_setup_marginal_solve_time_sec": 1.4353750000000001e-05,
+        "lower_setup_time_sec": 1.6e-05,
+        "provenance_group_sha256": "82629c2b5aed3853b6bc7f403d3da79ca5ae80441082b43374a1a13f4536314e"
+      },
+      {
+        "break_even_rhs_count": 12.917702661050035,
+        "higher_setup_action_id": "fgmres_fsai",
+        "higher_setup_class": "fsai",
+        "higher_setup_marginal_solve_time_sec": 8.270625e-06,
+        "higher_setup_time_sec": 9.458e-05,
+        "lower_setup_action_id": "gmres_none",
+        "lower_setup_class": "none",
+        "lower_setup_marginal_solve_time_sec": 1.4353750000000001e-05,
+        "lower_setup_time_sec": 1.6e-05,
+        "provenance_group_sha256": "82629c2b5aed3853b6bc7f403d3da79ca5ae80441082b43374a1a13f4536314e"
+      },
+      {
+        "break_even_rhs_count": 15.827865415013385,
+        "higher_setup_action_id": "fgmres_fsai",
+        "higher_setup_class": "fsai",
+        "higher_setup_marginal_solve_time_sec": 8.270625e-06,
+        "higher_setup_time_sec": 9.458e-05,
+        "lower_setup_action_id": "gmres_ilu",
+        "lower_setup_class": "ilu",
+        "lower_setup_marginal_solve_time_sec": 1.2145500000000001e-05,
+        "lower_setup_time_sec": 3.3249e-05,
+        "provenance_group_sha256": "82629c2b5aed3853b6bc7f403d3da79ca5ae80441082b43374a1a13f4536314e"
+      }
+    ],
+    "crossover_rhs_count_max": 32,
+    "crossover_rhs_count_min": 2,
+    "expert_minimum_acceptance_rate": 0.5,
+    "feasible_class_group_count": 3,
+    "minimum_crossover_groups": 1,
+    "minimum_feasible_class_groups": 3,
+    "passed": true,
+    "provenance_group_count": 4
+  },
+  "expert_minimum_acceptance_rate": 0.5,
+  "feature_schema_version": "atsolver.rq3-m-public-features.v1",
+  "model_search_policy": "frozen_ranker_then_scalar_feedback_without_extra_trials_v1",
+  "portfolio": [
+    {
+      "action_id": "gmres_none",
+      "backend": "hypre_native_session",
+      "configuration": {
+        "preconditioner": {
+          "family": "none"
+        },
+        "solver": {
+          "krylov_dim": 30,
+          "max_iter": 1000,
+          "method": "gmres"
+        }
+      },
+      "preconditioner": "none",
+      "setup_class": "none",
+      "solver": "gmres"
+    },
+    {
+      "action_id": "gmres_ilu",
+      "backend": "hypre_native_session",
+      "configuration": {
+        "preconditioner": {
+          "family": "ilu",
+          "ilu": {
+            "drop_threshold": 0.01,
+            "fill_level": 0,
+            "lower_jacobi_iters": 5,
+            "max_nnz_row": 200,
+            "nsh_drop_threshold": 0.01,
+            "reordering": 0,
+            "schur_max_iter": 3,
+            "tri_solve": 1,
+            "type": "bj-iluk",
+            "upper_jacobi_iters": 5
+          }
+        },
+        "solver": {
+          "krylov_dim": 30,
+          "max_iter": 1000,
+          "method": "gmres"
+        }
+      },
+      "preconditioner": "ilu",
+      "setup_class": "ilu",
+      "solver": "gmres"
+    },
+    {
+      "action_id": "fgmres_fsai",
+      "backend": "hypre_native_session",
+      "configuration": {
+        "preconditioner": {
+          "family": "fsai",
+          "fsai": {
+            "algo_type": "bj-afsai",
+            "eig_max_iters": 5,
+            "kap_tolerance": 0.001,
+            "max_nnz_row": 15,
+            "max_step_size": 3,
+            "max_steps": 5,
+            "num_levels": 1,
+            "threshold": 0.001
+          }
+        },
+        "solver": {
+          "krylov_dim": 30,
+          "max_iter": 1000,
+          "method": "fgmres"
+        }
+      },
+      "preconditioner": "fsai",
+      "setup_class": "fsai",
+      "solver": "fgmres"
+    },
+    {
+      "action_id": "gmres_amg",
+      "backend": "hypre_native_session",
+      "configuration": {
+        "preconditioner": {
+          "amg": {
+            "agg_levels": 0,
+            "coarsen_type": "hmis",
+            "interp_type": "extended+i",
+            "max_levels": 25,
+            "num_sweeps": 1,
+            "p_max": 4,
+            "relax_coarse": "ge",
+            "relax_down": "forward-hl1gs",
+            "relax_up": "backward-hl1gs",
+            "restriction_type": "p_transpose",
+            "strong_threshold": 0.25,
+            "trunc_factor": 0.0
+          },
+          "family": "amg"
+        },
+        "solver": {
+          "krylov_dim": 30,
+          "max_iter": 1000,
+          "method": "gmres"
+        }
+      },
+      "preconditioner": "amg",
+      "setup_class": "amg",
+      "solver": "gmres"
+    },
+    {
+      "action_id": "superlu_direct",
+      "backend": "superlu_serial_session",
+      "configuration": {
+        "column_ordering": "colamd",
+        "diagonal_pivot_threshold": 1.0,
+        "equilibration": true,
+        "symmetric_mode": false
+      },
+      "preconditioner": "none",
+      "setup_class": "direct",
+      "solver": "direct"
+    }
+  ],
+  "ridge_penalty": 1.0,
+  "schema_version": "atsolver.rq3-m-control-bundle.v2",
+  "source_evidence_sha256": "93ad38471b195ca87a61b6593899d5e796dc1bc68ed25c6e012160b9e09d3f2f",
+  "source_plan_sha256": "9c081f535116676b9efff468efde317ab978bce7c0f24a51ef54449733d2c43c",
+  "source_population_sha256": "0ec369a94966c3f688335da8b7f55184c02b9c9065c41a7198f6eb8266e8b770",
+  "source_provenance_sha256s": [
+    "68af17bfb1647b68b33b4db287da4d1a67edf251d3336ef0d082fa69c9ac4033",
+    "97d670ce40cc103e66884005e6361d09c181d44c60d0b86552fe4d64c132d70c",
+    "f3cd8642a535317bf40a60b283e55ba2a8d4e784fe5ac792277fa091920f2c1a",
+    "f88fea57c08dafc42c9c74a65c68874e940140ca33f5f1d5c294c979bfc78467"
+  ],
+  "source_split": "development",
+  "status": "frozen",
+  "surrogate_acceptance_coefficients": [
+    1.8589423522290138,
+    0.41393706125844476,
+    -0.4886897308860987,
+    -1.228287652832712e-05,
+    3.026270117601358e-14,
+    0.6136270681911745,
+    -0.19163432171932676,
+    -6.006880714888173e-11,
+    -9.022481911629432e-12,
+    0.06671518612203158,
+    0.06671518612202938,
+    -0.0010435532974855657,
+    -0.3320106006653284,
+    0.19962378171781678,
+    0.0019517860481291032,
+    0.0019517860481298498,
+    -9.11187101451712e-05,
+    -0.009640676499792123,
+    0.005815940230769817
+  ],
+  "surrogate_exploration_scale": 0.25,
+  "surrogate_log_cost_coefficients": [
+    -3.1477387102236123,
+    -1.2983000466817194,
+    1.629584699077104,
+    0.053533096442389835,
+    -9.609754973287953e-14,
+    -2.29029243838304,
+    0.42273902602783825,
+    1.549769809864644e-10,
+    3.199592315138105e-11,
+    -0.4343593498096635,
+    -0.3802103569615461,
+    0.11298452346738691,
+    1.1014653857867978,
+    -0.39988020247937756,
+    0.1464819122663918,
+    0.004925617868107661,
+    -0.03999530747448999,
+    0.0028114123003006547,
+    -0.060690538504823845
+  ],
+  "surrogate_prior_precision": 1.0
+}

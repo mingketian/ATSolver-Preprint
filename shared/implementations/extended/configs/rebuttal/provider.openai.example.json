@@ -1,0 +1,14 @@
+{
+  "provider": "openai",
+  "model_id": "REPLACE_WITH_ACTUAL_API_MODEL",
+  "transport": "openai_chat",
+  "temperature": null,
+  "effort": null,
+  "max_completion_tokens": 8192,
+  "timeout_sec": 90.0,
+  "input_price_per_million_usd": null,
+  "output_price_per_million_usd": null,
+  "cache_read_price_per_million_usd": null,
+  "cache_creation_price_per_million_usd": null,
+  "pricing_source": null
+}

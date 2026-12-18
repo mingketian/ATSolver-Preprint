@@ -1,0 +1,2538 @@
+{
+  "plan_id": "final-native-rq3-q-policy-transition",
+  "status": "draft",
+  "purpose": "formal_evaluation",
+  "protocol_sha256": "e53b46b755d26f40e33e128e86f3583487573357f7305206502c039050a8c072",
+  "provider": {
+    "provider": "minimax",
+    "model_id": "MiniMax-M2.7",
+    "transport": "anthropic_messages",
+    "temperature": 0.01,
+    "max_completion_tokens": 8192,
+    "timeout_sec": 90.0,
+    "input_price_per_million_usd": 0.3,
+    "output_price_per_million_usd": 1.2,
+    "cache_read_price_per_million_usd": 0.06,
+    "cache_creation_price_per_million_usd": 0.375,
+    "pricing_source": "MiniMax official pay-as-you-go pricing, https://platform.minimax.io/docs/guides/pricing-paygo, accessed 2026-08-13",
+    "request_seed_supported": false
+  },
+  "workloads": [
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::219e7448df7e24b2e2744c80f3abdd1263b8e48ca292f618906565763c3a2eef",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=0",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 8.000000000000001e-6
+            }
+          },
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=1",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 8.000000000000001e-6
+            }
+          },
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=2",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 8.000000000000001e-6
+            }
+          },
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=3",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 0.000018
+            }
+          },
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=4",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 0.000018
+            }
+          },
+          {
+            "case_id": "paper320_seq_graph_n700__q2_regime_switch::system=5",
+            "generator": "shifted_graph_laplacian",
+            "params": {
+              "components": 2,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "graph_scientific_computing",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_graph_n700__q2_regime_switch",
+                "is_graph_laplacian": true,
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative graph-sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 700,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_graph_n700__q2_regime_switch"
+              },
+              "shift": 0.000018
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "010cba62c2314574ce6b193c370a41c798d279956a4ab3fd9eacf24138d6d8f5",
+          "729cfe222214ba9fdcd4bd41e47c720a8454b50cbbe80fa07a6e929f6195e710",
+          "cd72e87ec47e4fa1d6498720b10b84e0b8548ad76291d1dbfb101c2fdab104ba",
+          "03176db92055c08cf805eb0ba689f86238aab18b707d35d6fe77599ba51ca38c",
+          "47abfc995b7f3ff33de0669f06651ee31e24271eece09b15889985750559cc85",
+          "7518750bbfa15dfc6d2524374389ceeb3d61f49e3042102f4137588af12cc6cb"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::254f3e5ee9961e27def1a72d37cb2877f3d1a6e3377a04397240adf3e5dbac6a",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=0",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 4.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=1",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 4.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=2",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 4.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=3",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=4",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n45_c5__q2_regime_switch::system=5",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n45_c5__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 45,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_convection_n45_c5__q2_regime_switch"
+              }
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "1fb248482838e962ac60b2ef0b7f6977805e4c4d6ba63bedeaf23e4debd5c769",
+          "6dc76c8db8bda51c932bb7b71d5e2c0514bca1c142aca90ac3b8f2198a635f78",
+          "3a9522b505ae2fa63d88b46926729ead94c8c6cb866b0b27913f7065502220bb",
+          "572de475f6f418151fbad90d1d3294150a6196dae5610d7ee2a61ecc691e4495",
+          "c05634c05c8cf4975c9fe42373d64a7209dda1574430f67e2b6d2e561fddfd93",
+          "a2b9c7a2d78f00f836b0e62dfbace4d1679f92b61b1273e48eb90ed6b9ed67d7"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::4870710865db8bb538c13f9dcb73c3c9365712edca1a3c00e753340e9966117c",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=0",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.144,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=1",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.144,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=2",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.144,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=3",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.324,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=4",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.324,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch::system=5",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.324,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n55_dt018__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger representative heat-equation sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 55,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_heat_n55_dt018__q2_regime_switch"
+              }
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "f8f7414bd34bf3c78d05fb9f312b883045ec3cd533d2ffbb5e121f7dfc226973",
+          "bdaee8dbfe65c534f53688ae3cc66be5441c1efdaa3cf7a02f7a2b0d0e7a2eae",
+          "35528cbd38c3c8d0fbe2f865b7949746dd62fcaf9cdf99b9e091bc44a4107d1a",
+          "4303255fcc82c7604515fd8a7a9deb4104f6957d46b6303c6d7f0fdd9fbf71c8",
+          "cd993c5dc64cf890ff2ea52ea6ac7d1644760827a12d9858b98c25c4aca51321",
+          "e207c2f95e4023c536dab6deee23ad2524265ae5293b4fa067e629d35b212941"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::b44a3280c8c7b5b411268af9c6ed9b3af4858cf1504aa79b794faa5f98c3f8ca",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=0",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.04000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=1",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.04000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=2",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.04000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=3",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.09000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=4",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.09000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch::system=5",
+            "generator": "implicit_heat_2d",
+            "params": {
+              "diffusivity": 1.0,
+              "dt": 0.09000000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_heat_n40_dt005__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Representative matrix for a heat-equation time sequence. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_heat_equation",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 40,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_heat_n40_dt005__q2_regime_switch"
+              }
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "59158b440fed00c0baec832a2d5a4d55c02c0ac0d0d6df030e4cfdebe8ea171a",
+          "6daa248ed1a5d18e13f5cef886b0f198f5cb084599e4e8be0df03a093f70db00",
+          "c9e25981518800de02481434bf1cf9495d5469f1e4c4a67466e2f71e485abb7c",
+          "cabe72fee34fdccf542cb8e74e1ee3254d668308cc13f4132fa61ade6117db33",
+          "af421e5dc59a299040ff427881ad6d2b6c2054c284ef2c8b480b7477d1dba07a",
+          "415549af1a25dd1c8f0b394f89046d0a844ebb97ff17cb2049da364db7838e3e"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::b62a577fd10416ec7c147ef6bafe2168dc4885172e6bdd2a397e71a281b89af9",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=0",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=1",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=2",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=3",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 1800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=4",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 1800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch::system=5",
+            "generator": "badly_scaled_spd",
+            "params": {
+              "condition_scale": 1800000000000.0,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "expected_ill_conditioned": true,
+                "family": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch",
+                "is_spd": true,
+                "is_symmetric": true,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Scaled SPD sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 200,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_badly_scaled_spd_n200__q2_regime_switch"
+              }
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "c24d10233731ce25df167f43b67affd055b019b2a521a2b60dd8537d4c758b44",
+          "024831e33bd96dc1ce88647e945c425c21fa9563f76ee8d2e9e0bc69656f9fac",
+          "63a8a1e237872a7408bedb0f0ba5644dcc12d36928233641866f3f0b94eaa1b0",
+          "935dcb667f766dba0ebfc2f6c3450891327ad1755717bd402bfae469a808ef91",
+          "2a9d133de10d9767efc397d0388a6b4ef0e10afb2994e81a6c979d799c335ba3",
+          "444c638b500f466ed24516b98b90d6ddad60990be78e7de59bf7b91878147c17"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::f9fe7a6a1227a8a8d0e59a6f9b92182a6ab5b4af7c036efaaa317cb8121d8610",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=0",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=1",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=2",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 9.600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=3",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 21.6,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=4",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 21.6,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          },
+          {
+            "case_id": "paper320_seq_convection_n60_c12__q2_regime_switch::system=5",
+            "generator": "convection_diffusion_2d",
+            "params": {
+              "convection_strength": 21.6,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "scientific_computing",
+                "family": "paper320_seq_convection_n60_c12__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Larger transport sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "pde_type": "time_dependent_convection_diffusion",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "high"
+              },
+              "n": 60,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_convection_n60_c12__q2_regime_switch"
+              }
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "65c025fb5d0d8852c0708c0b360eb4275d437b6d9a52f3e53c95a8113dbd243f",
+          "3691f450870dae00fa83b53f78d8aaccda5311dcad5abc08042ad6b3f18b234e",
+          "73c14a28198d89a7af8daff5a568728a6038cbea5ee4bf46e08ed70561bd3aa6",
+          "3bfc0522c85788e02346d332b1e4657cd24cdf6d82628ecdc77a18e9e18f9140",
+          "50d5e41e8d95586b982666c91a0bbe05ece892503f350423fc68c0b401a0a555",
+          "229840ed1a410bd2231ca9b0e7159741577aef6ceccf4de8565305058f374f95"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    },
+    {
+      "workload": {
+        "workload_id": "benchmark::Q::fe6df86ac59a1c04f16dbfa498009dc49f7d1e7a53940f9e37ae5f46b5e455fe",
+        "contract": {
+          "contract_id": "native-contract::3497589018db2630247c0661dffedd2e1953f164b3b009c785ff2d152247334b",
+          "execution_platform": "autopcg_native_v1",
+          "regime": "Q",
+          "system_count": 6,
+          "rhs_count": 1,
+          "target_tolerance": 1e-8,
+          "coverage_threshold": 1.0,
+          "coverage_weights": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_result_rule": "failure",
+          "admissible_solvers": [
+            "pcg",
+            "gmres",
+            "fgmres",
+            "bicgstab"
+          ],
+          "admissible_preconditioners": [
+            "none",
+            "amg",
+            "ilu",
+            "fsai"
+          ],
+          "available_backends": [
+            "hypre_native_session"
+          ],
+          "peak_memory_bytes": 4294967296,
+          "per_action_timeout_sec": 60.0,
+          "workload_deadline_sec": 360.0,
+          "workload_deadline_scope": "trusted_numerical_worker",
+          "proposal_budget": 6,
+          "trusted_execution_budget": 6,
+          "provider_cost_budget_usd": null,
+          "allow_direct": false,
+          "capability_record": {
+            "precision": "float64",
+            "matrix_representation": "assembled_sparse",
+            "hardware_class": "cpu",
+            "logical_cpu_count": null,
+            "accelerator_count": 0,
+            "available_components": [
+              "hypre_native_session"
+            ],
+            "backend_versions": {
+              "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+              "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+            },
+            "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b"
+          },
+          "incumbent_min_absolute_improvement_sec": 0.0,
+          "incumbent_min_relative_improvement": 0.0,
+          "memory_contract_scope": "workload_retained_rss",
+          "time_contract_scope": "numerical_lifecycle",
+          "action_worker_startup_timeout_sec": 30.0,
+          "deployment_repetitions": 1,
+          "search_stopping_rule": "fixed_horizon",
+          "next_provider_overhead_estimate_sec": 0.0,
+          "next_execution_overhead_estimate_sec": 0.0
+        },
+        "case_specs": [
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=0",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.009600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 0,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          },
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=1",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.009600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 1,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          },
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=2",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.009600000000000001,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 2,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          },
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=3",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.0216,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 3,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          },
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=4",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.0216,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 4,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          },
+          {
+            "case_id": "paper320_seq_diagdom_n260__q2_regime_switch::system=5",
+            "generator": "diagonal_dominant",
+            "params": {
+              "density": 0.0216,
+              "metadata": {
+                "allow_direct": false,
+                "budget": 4,
+                "domain": "numerical_linear_algebra",
+                "family": "paper320_seq_diagdom_n260__q2_regime_switch",
+                "is_spd": false,
+                "is_symmetric": false,
+                "matrix_origin": "paper320_current_runtime_sequence_adapter",
+                "max_solver_time_sec": 60.0,
+                "memory_limit_bytes": 4294967296,
+                "multiple_rhs": true,
+                "notes": "Sparse nonsymmetric sequence matrix. Paper320 contract q2_regime_switch: sequential workload with regime change requiring policy update.",
+                "prefer_iterative": true,
+                "source": "paper320:Q_sequence",
+                "target_accuracy": 1e-8,
+                "trust_level": "medium"
+              },
+              "n": 260,
+              "paper320_provenance": {
+                "paper320_sequence_contract": "q2_regime_switch",
+                "paper320_sequence_position": 5,
+                "paper320_source_case_id": "paper320_seq_diagdom_n260__q2_regime_switch"
+              },
+              "seed": 3230
+            }
+          }
+        ],
+        "rhs_seeds": [
+          0
+        ],
+        "rhs_paths": [],
+        "provenance_sha256s": [
+          "d397f73a71897749b027c894b01f8370815d31ed258a8286bf8cfdf14831e30a",
+          "dba57a73d12daf6a92110f1bf04ac7dc0e4c9b26a4e083a9fc8a8b9e217ef07a",
+          "1b058ea0e79fe2ae7b76dd3cf47bf97a11746a96dcd51871409e099e2669f6b9",
+          "2c420611cd65fcdf79b0def6455205d215492993d50f2a32c1e30cfd90862be8",
+          "dbd8f8eb595821e4ddd64ad7454ec4819d413e05de72175786cfcd0b46922328",
+          "21b699f4801e272563dac8c12d91ddf76c6b72d2eaf87472da7eb8e4c9e669bd"
+        ],
+        "rhs_provenance_sha256s": [],
+        "prespecified_missing_result_reasons": [],
+        "natural_language_context": null
+      },
+      "research_questions": [
+        "RQ3_Q"
+      ],
+      "fixed_action": {
+        "kind": "action",
+        "action": {
+          "execution_platform": "autopcg_native_v1",
+          "backend": "hypre_native_session",
+          "configuration": {
+            "preconditioner": {
+              "amg": {
+                "agg_levels": 0,
+                "coarsen_type": "hmis",
+                "interp_type": "extended+i",
+                "max_levels": 25,
+                "num_sweeps": 1,
+                "p_max": 4,
+                "relax_coarse": "ge",
+                "relax_down": "forward-hl1gs",
+                "relax_up": "backward-hl1gs",
+                "restriction_type": "p_transpose",
+                "strong_threshold": 0.25,
+                "trunc_factor": 0.0
+              },
+              "family": "amg"
+            },
+            "solver": {
+              "krylov_dim": 30,
+              "max_iter": 1000,
+              "method": "gmres"
+            }
+          }
+        },
+        "lifecycle": {
+          "initial_guess": "zero",
+          "setup_operation": "build",
+          "krylov_recycle_dimension": 0,
+          "rhs_per_setup": 1,
+          "native_rhs_block_size": 1
+        }
+      },
+      "placebo_public_result": null,
+      "placebo_source_provenance_sha256": null,
+      "q_rebuild_rule": "rebuild_each_system"
+    }
+  ],
+  "horizon": 4,
+  "best_of_n_width": 8,
+  "seeded_repair_protocol": {
+    "initial_width": 8,
+    "frontier_width": 2,
+    "repairs_per_branch": 2,
+    "selection_rule": "verified_feasibility_coverage_residual_cost_v1",
+    "diversity_rule": "distinct_solver_preconditioner_then_fill_v1",
+    "scheduling_rule": "shared_sequential_full_history_v1"
+  },
+  "sequential_atsolver_protocol": {
+    "schema_version": "atsolver-sequential-policy-v1",
+    "controller_rule": "one_typed_decision_per_charged_slot_v1",
+    "history_rule": "all_trusted_current_unit_history_v1",
+    "failure_transition_rule": "diagnosis_grounded_local_or_global_revision_v1",
+    "accepted_transition_rule": "stop_or_verified_cost_refinement_v1",
+    "q_transition_rule": "verified_commit_then_next_position_v1",
+    "selection_rule": "verified_lowest_deployment_cost_within_contract_v1"
+  },
+  "single_tune_funnel_protocol": null,
+  "rq1_arms": [
+    "package_default"
+  ],
+  "seeds": [
+    0
+  ],
+  "epsilon_b": 1e-15,
+  "worker_timeout_sec": 240.0,
+  "bootstrap_samples": 10000,
+  "analysis_seed": 20260810,
+  "failure_penalty_sec": 180.0,
+  "retiming_repeats": 7,
+  "retrieval_corpus_path": "rq4_frozen_corpus.json",
+  "f2_placebo_bank_path": null,
+  "rq3_m_control_bundle_path": null,
+  "f2_eligibility_rule": "prespecified_parent_failure",
+  "retrieval_limit": 4,
+  "analysis_revision": "rq3_q_policy_transition_v1",
+  "evaluation_panel": {
+    "active_agent_arms": {
+      "RQ3_Q": [
+        "cold_static",
+        "warm_start",
+        "policy_carryover",
+        "carryover_prespecified_rebuild",
+        "joint_structured"
+      ]
+    },
+    "benchmark_dataset_construction_protocol_sha256": "11e9202435cc4c54e8918e9194d0c74161534d9e3a15fbc4d96b91c4b5155887",
+    "benchmark_dataset_path": "configs/formal_protocol/completion_benchmark_dataset_20260815.json",
+    "benchmark_dataset_sha256": "4f74248eab7122afa495bd949d7bf61b7157065d0c2feb2f0c23ad09d9a57660",
+    "benchmark_evidence_tier": "confirmatory_outcome_blind",
+    "benchmark_id": "atsolver-final-unified-smq-20260815",
+    "best_of_n_width": 8,
+    "canonical_contract_workload_ids": [
+      "benchmark::M::005ce70df287b5ae21eae73d5565b4ec43078e8c58dc7005a8a6a1ec55be9ca2",
+      "benchmark::M::041f14068e48e7d4b8d669b0ec84d36ea7af1332c4059b037299c992decce240",
+      "benchmark::M::14d150168ad9b9c1ec53cc837ccbc52d5d5b438216b934a0c4438ebb64b00650",
+      "benchmark::M::1655f822855dcb283995706303880318f3595ad3b95fd6b21970508f40020f86",
+      "benchmark::M::231419baa01db71da7ede39ac7d781420437aaa802907f30efeb355ce1c933ca",
+      "benchmark::M::27e6251b0daa1add55b212177e7fe6d1928754f0d75ef214d872d0143413b4fb",
+      "benchmark::M::2ef9a762c5be2708ae93721868cb1d6abe8f762610b36442bfcfefd8d6e34841",
+      "benchmark::M::3081f7fd12573d29e76012d7c5f76d7a5da25276366ccdf4677e3c329fd756d2",
+      "benchmark::M::31771bd5845dc619649d806dc624eb4c33854606d420540bb4c14151ffda2411",
+      "benchmark::M::3d19807fc79d1819257ba2da5d23f93b1ae4ff1226ec4a096c699858b6ce3fac",
+      "benchmark::M::3f76fab37d0d4d8a7902132f5f6b8587b76c29a434aae58acde429a9680e52b4",
+      "benchmark::M::5740ffd4b54c2615e3a68b4224bca63cbd3d7ddb1d8ae73d0a1c3469a20cc530",
+      "benchmark::M::59b30538d157995bc228b25aba25e6f4be18697f7423ed475c4877acb4b2d803",
+      "benchmark::M::5b2a66e5cf7182084ada54a73062cf6df876f226e657bc9de643cc5002a7b088",
+      "benchmark::M::65d33f5a5c54ef1cd304f43a0b6876649bbf5b87f843b523fd291407cb2fcc30",
+      "benchmark::M::68a688f527a401d8d057ca6e27af86b56b2de98696de1a02961e237cc285f8bb",
+      "benchmark::M::70b5d0746c51dc5bb630c9bb6e099ea77b5524b79e6baa61ba946053db282c71",
+      "benchmark::M::76cf075b4c1fcedca6f63c1f7f77053fce05af0d51695abb479a32f2302da548",
+      "benchmark::M::7796ebf419bdd433c69c822eb1194daaf76d4abcfc1ad0b1d3354c8bd4f5cbe6",
+      "benchmark::M::8975fa711112e707776a5e1b8aac40074a041869940caf505ba53d93b1582289",
+      "benchmark::M::89838a046a6f414568969868dcce9eab37088570c7a3378f8af207bf286becd4",
+      "benchmark::M::904eac85e75f3746117381385297cb7dd992b0c2f3b50ee51a572d6c9d532788",
+      "benchmark::M::91833f6f1b3587320bb761513f8ff47ff847d5be585db818f00a73fba2127729",
+      "benchmark::M::9eb2a97cb4efdedff2a0d408761982cfc3c884442a028e9812b554d6ce920a33",
+      "benchmark::M::a156a092d94674813d8c232bcf0165e856067c17b9320b73caf7686a4acd2a35",
+      "benchmark::M::acf52e738ba35645399772777d2247ba545601ed6118a4c73739377e20a6a76a",
+      "benchmark::M::b504aabe56dc7490cac1ac28bb96cab1cf4c0bed3890ef3830698b9062ec17b6",
+      "benchmark::M::bfab5398fb935c3271997f88754bfc159cc52b19dc2da39a10b3dcef1b660e22",
+      "benchmark::M::c70edde28be443e6e53062d4e93b5081e9a68c691381d641891559cefbca21a8",
+      "benchmark::M::c9e452f8de5ab7dd3bcbf7f9fcfd44891d6da8d992311f3cb6088da19b02ccf6",
+      "benchmark::M::ca83f265d777dc1422a3f9fd8a4d983d7b0a001dabb6842ec960bd876b4782db",
+      "benchmark::M::cdd944c2511a9b7a2c36d2e016b1fc7cf690c34df6d1a0d99afe5801a84d7f15",
+      "benchmark::M::d6ed40d46b4de32d2818b2c5c6e3a1dbddeb737d4e149d8e33a22ba711b3ef3d",
+      "benchmark::M::d7602eac845481e761b5bf832593bd5c0d03ecbd1abf38ef0bce7702a829f54b",
+      "benchmark::M::eb86fac09134430630bccd7ae4a59f5d778758c9cfe8e38625f027b4dd3366a6",
+      "benchmark::M::ee08cd29d2c933909579708aab65f6442654f6bf4e8a4abbf3d3106d9b9cf575",
+      "benchmark::M::f386dcfd19f34e0ef6f052e2f9a297eb73c1631ac56348e21860283919c62186",
+      "benchmark::M::f5de95a6a215675dc84c45bc21f63e5c76bcdd52e4b5a7992c2f6042d8b1f7c3",
+      "benchmark::M::fac1cd18bd6ece990e8176fb60c05c8d614eef51e9a9f519f1796041bf56a783",
+      "benchmark::M::ff379988ada6fae1626e7e2579facb2d8b02dfeaa192c9a9bd24c803c6851912",
+      "benchmark::Q::088044e48e25bdf66b7cb38cee82e7e9fa1a128427f628d685057d6c73f2c246",
+      "benchmark::Q::0d3467eab8b4782c048a61fe9c5012352b3e5f4f849f6ecdbc1a8e94a8b17f0e",
+      "benchmark::Q::26e786ce32bfc51ceacf6ff46bc2102cdb2e11806a76ae712cf8f5ba3e9bedaf",
+      "benchmark::Q::4672aa30b31871b8dde9a69a2131a6aae4334cc1016f4886f2d33f04db172734",
+      "benchmark::Q::cb598dde9e2fb6a779e08ddcee95caf869bffb9b6946a6f861a2d45c8e529f39",
+      "benchmark::Q::d9577c8da328ec4a8096c9cf44857c64d3d5e8a3299ec57a2cfe7cac479691e8",
+      "benchmark::S::023578a7faa6f2e448a2105627639a75890d48b1692904eb7631dcde1483aff9",
+      "benchmark::S::03e253ab384118da0b4b8c3a3632afdc989c36c0650fa93b36690c517da5121f",
+      "benchmark::S::04f36bdcb7bbb9636a5ec664575e09992a8e40d5cadcef2bbadac49018a4e5b7",
+      "benchmark::S::07443edeb8a02b74b4baad7d316fa00290d99b215d70c780a2496d2bf9c29b4d",
+      "benchmark::S::0b90ca609954ca8c9217072f0b3e63e87349d788e0df4e8efd335b5f5ce110ad",
+      "benchmark::S::0ff5df8298fb06d44c499cf0f5f4625ad3a8f6f46adfcd7fa6f32f17bdfde682",
+      "benchmark::S::117aaa7ca7bde842a4c1a2863cb4ae93b71f35a30c51818cf8f6c61774908845",
+      "benchmark::S::180f93ccc4beb6986b1c47f37b163ffbfdb031bec172605f6ea16c6774b882a4",
+      "benchmark::S::22079923761a784e606c5d9951d71c848409a48f8eaeed79011b0d0597bc5c3f",
+      "benchmark::S::2b1c5acf24c868aeb5229f4674c69ac27bd0e523f18f4d9b8179497574cb1860",
+      "benchmark::S::314d50e6176e244ab98d24217fb8d765c1e330ed9ab7709a6a274fff83c90e0d",
+      "benchmark::S::347d3bdc9611a289485c1b4103ba866be6ed275695680d56ec976bb3c167cd01",
+      "benchmark::S::34b3ca2501bd483a7f24913af6188644500fc9144eaea25278f16bef997489d6",
+      "benchmark::S::3638b83e95b7657da6e31b11feea221bc396d0a5cb32ddb6f2266dcd1c2c0656",
+      "benchmark::S::3b00a68c935576d0295a9dac15afaca45f078aab5bfad8e4944e6084d72faff4",
+      "benchmark::S::4c8726dcd57006ccc8389400f9674bbb5b94b750ccb2fee4c64fe9808ba4bb55",
+      "benchmark::S::4cbdde2da4908dcdf12b5bb7c412cd8c2d65a1ac4710327a45536b90adb07d68",
+      "benchmark::S::5059e2398ea62184c88db7ed70687376db58a033f56ffaa104993acb6791bd95",
+      "benchmark::S::53ff14e3fc704591f0bfd33b3eb3e188a85cf5b4083e648c8e266541b53d6e61",
+      "benchmark::S::56fde5b6037dafd4578df4c205455ce3de7f95665ed6c8a51d79e2cc9e4a7ea6",
+      "benchmark::S::591f5e1a89672200c8573be8e7e199f86acd0948580e3009c780511f127afe4c",
+      "benchmark::S::59bcd5235fa56dddc3f733376788ef2675cd05a6f3bf78ccb3967f4831b03fe5",
+      "benchmark::S::5a48c7ed8c39b507da580a0d81a292d5254f9a99864d6bedfdefed8ead69cb65",
+      "benchmark::S::5b186a256af59e0a9727f8f0010f11ff1aa3fa90c1ee3bfe3c2f7bf2f471ea4e",
+      "benchmark::S::5b244774a29dc207b0a0f0226fa628609235ffd9765a7427e0bb086d6fddcd19",
+      "benchmark::S::64ea6cf97e648592db66c3a228b826bcc437e5d48b59cf4c83dde44f11006cbd",
+      "benchmark::S::672ecb0adbfb80dcc8c7ff5d55c146f8ecf288748914e7cb91dbc2e66b5d58dc",
+      "benchmark::S::6bdef1f37fb6db2f205a016aff391bdfcbd2a5cbcd4573581b8996199dedf3f7",
+      "benchmark::S::6e35b00711004151a2cfe153074bf6eb3c64767fd46745a3439e2cba84943d36",
+      "benchmark::S::70922b013b389b3900fa39e4aceb7addb25c9b4b8f5d7287d40e0785d93b1fe6",
+      "benchmark::S::7373cbb2b581b3e91a65aac17b19bf6a8f99d476aa807a534e09f443e99c02dd",
+      "benchmark::S::745b614d8d2311febd0e95959052e70674ea60f194ba5219f3196a680321d34c",
+      "benchmark::S::78bb2513fbc76a57e8b7cf0401d1f280c43c9379958e8a6ece66e1c81fe49afe",
+      "benchmark::S::7b3e71c379ec5ee277a320e69af4f98581b3bc774acf13faefdc73c155dcd5a8",
+      "benchmark::S::7cf4ab293e2ed1f0c90a008dc859a7ae42261cc8fb7cc1dc2167703b06dc6883",
+      "benchmark::S::829df4922be24e6dcb68fd67e5d9308a037334d7432bff18b07557b28c63ae7e",
+      "benchmark::S::84d0ed727cfd8737c34bec8bf793384b8801af119e58b662b2063b87a9f5ef39",
+      "benchmark::S::88e2135b55f65366ffb8113bea51b1095acc0d80100740ed8b5e1d8007373456",
+      "benchmark::S::89c20d880630ed50a8e74c68126c4d5cca6c4f273e7f3b0d01bdbd38a1c1f453",
+      "benchmark::S::958b43e1a5ec6c4bac8e35f83bce3b99be4305c0cf4ebf9bb6c81f68a44bc063",
+      "benchmark::S::997fa476b016c622d072e3da040b51906a2807124ac563e1b793a2a9030e625f",
+      "benchmark::S::a0736df3ec172a0f4adedf86c0f110c11a52ec61179aaf0f889bbbe40ae30ac2",
+      "benchmark::S::a268f3854c855c11450b23177e374da9a07652cecf0b9725740ba25bdffe8447",
+      "benchmark::S::a6237478736a0907c049137cb8d3145696920550910e38a5728411248417a0b3",
+      "benchmark::S::a77c8c971366bf32e6991a1ca032c821bb89096c4cdb3a2bb92e32ec36920465",
+      "benchmark::S::a918e0965a61fc5da8c8a1296f83ad1091c0fc3bc8595bd30f12001b551d2690",
+      "benchmark::S::aaa9a5ced0ac55358f3e695b60770be210a13a44bbf9097e1d7d9a36918c2f2c",
+      "benchmark::S::acba31ee9e433e58e56042b475b70827ed1870d19ec7995fd0573e5ba1c1960a",
+      "benchmark::S::adb7bcd227110f29b0ddb21264fa82ab45ced312c0245cb6619e97c70876fa81",
+      "benchmark::S::add7ee86557678b273a65d3a2feaf274f32b437f97342d5f4de4d61d434acfbd",
+      "benchmark::S::adf3c4cf19870394e8adb41f1669d18d1e7027b5b5028f49d8feaf5eeebf51d5",
+      "benchmark::S::b3423e7b2c42e3c5311a91c485879e1485b39b3565b432ea891ae99582ca8f65",
+      "benchmark::S::b75e1220fc0a15b688161d52172851e12db4ba305b8a5286287ce170407a9663",
+      "benchmark::S::b9b34d19d7b27871c6f00a65a220f958a659a0ffc713fdea05b09d2596f8893b",
+      "benchmark::S::bc3164d3dc4264c40d4fce89185f92bd8599a426f1ba4a0f863d71311d3bf999",
+      "benchmark::S::beca066cbe2e5f920ef9f64f6a7411953de9558ae35f3e9e6469541d24af97c2",
+      "benchmark::S::c69a86c0be8b474e97fe78acb8a894db50eebed2ff07fa123bf3c7f61615504a",
+      "benchmark::S::cead41d29e1729b97520fa950eef399d46b8d2aa72057b2bef81449ffcd7f556",
+      "benchmark::S::d473f735348e74b8339b429a23a487686010570eae0513fb6de4410581ec2b6a",
+      "benchmark::S::d60244abb2ae62f98edabfdc878ced9acc3819f260f339c54fe76886f6e3e444",
+      "benchmark::S::d8a2fa0339ded23b2c2af4ea6c3c7e7af55ff670c58c278e44cd473bdf2dd20a",
+      "benchmark::S::dadc695c09b0fee51d44585271e6974127e38b2e583f01abf33e4a608b811e3c",
+      "benchmark::S::dcee1e9198a56948b91ecdffb1dc667c8887e6f5a803740d62e7cda98166326d",
+      "benchmark::S::ec4a7cc21e62f2bd3b0a3bde3332a73b0604fa8e3dc0fbead63297990d845544",
+      "benchmark::S::ecea771c01fbc217c41919be761c9f280c1c0caa6e95053b92bc00f46d44ff89",
+      "benchmark::S::ef88cb6b2a96c4dfddef8023461c61f0e84031cd7216b5f590b92a63e1e51b18",
+      "benchmark::S::fb9b1807e3159661f4f5368c78e2e58e48d9c7023f16af0e2b47ba1ee111d9e9"
+    ],
+    "canonical_descriptor_count": 628,
+    "claim_eligibility": "eligible_after_approval_freeze_and_complete_postflight",
+    "classification": [
+      "S",
+      "M",
+      "Q"
+    ],
+    "comparison_protocol": "rq3_q_policy_transition_v1",
+    "comparison_system_class": "mechanism_control",
+    "comparison_system_id": "rq3_q_policy_transition",
+    "contract_sensitivity_workload_ids": [],
+    "deduplicate_complete_descriptors": true,
+    "execution_platform": "autopcg_native_v1",
+    "expert_prior_condition": "expert_guided_for_provider_arms",
+    "expert_prior_enabled": true,
+    "expert_prior_sha256": "2c90b7113745cca39ba45c70941d5122eae19c6c92819f2a916e5ac3597ae367",
+    "fixed_default_uses_llm": false,
+    "formal_native_resources_required": true,
+    "implementation_sha256": "e53b46b755d26f40e33e128e86f3583487573357f7305206502c039050a8c072",
+    "include_seeded_atsolver": true,
+    "incumbent_noise_margin_policy": "disabled_zero",
+    "llm_systems_share_expert_prior": true,
+    "native_driver_binding": {
+      "backend_versions": {
+        "hypre_native_session": "3.1.0@9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+        "superlu_serial_session": "7.0.0@9c2665629b1fcc003726c87118dd1ccb895d94f8"
+      },
+      "environment_fingerprint_sha256": "1e90d3c5d0932409c38b54f58db45cb3138612263552554da75a46103d6fea3b",
+      "execution_platform": "autopcg_native_v1",
+      "hypre": {
+        "commit": "9dc9e18aed6a945a95f966e57daacfb1c269f6ec",
+        "executable_sha256": "6383fe30063a83e545fa82142ef5a429cd5f9bc68d6808785c42f56ddb1fa5cd",
+        "receipt_sha256": "059f594404ee1a52951099ac1a3f3bee91830fac4646eb26eb7af20d3184caa0",
+        "version": "3.1.0"
+      },
+      "resource_contract": "linux_cgroup_v2_required_for_formal_efficacy",
+      "schema_version": "atsolver-native-driver-binding-v1",
+      "superlu_serial": {
+        "commit": "9c2665629b1fcc003726c87118dd1ccb895d94f8",
+        "executable_sha256": "3925daf9810ec5ffc7bbebb5a67b192a611f1f7e6e78f55f19af45e4ae445e53",
+        "receipt_sha256": "39435d92ac012c9f0ed242078faacaf84199b325db90b2fa22c49d6a7707cac9",
+        "version": "7.0.0"
+      }
+    },
+    "no_hidden_rescue": true,
+    "preserve_source_contracts_outside_canonical_ids": true,
+    "result_pooling_rule": "paired_native_q_policy_transition_arms_only",
+    "seeded_repair_protocol": {
+      "diversity_rule": "distinct_solver_preconditioner_then_fill_v1",
+      "frontier_width": 2,
+      "initial_width": 8,
+      "repairs_per_branch": 2,
+      "scheduling_rule": "shared_sequential_full_history_v1",
+      "selection_rule": "verified_feasibility_coverage_residual_cost_v1"
+    },
+    "sensitivity_design": {
+      "best_of_n_width": [
+        4,
+        8,
+        12
+      ],
+      "confirmatory_defaults": {
+        "best_of_n_width": 8,
+        "frontier_width": 2,
+        "repair_slack": 4
+      },
+      "design": "prespecified_one_factor_at_a_time_separate_plans",
+      "frontier_width": [
+        2,
+        4
+      ],
+      "pooling_rule": "never_pool_sensitivity_with_confirmatory",
+      "repair_slack": [
+        2,
+        4,
+        6
+      ]
+    },
+    "source_collections_are_provenance_aliases_only": true,
+    "source_label_count": 676,
+    "execution_readiness": "runnable_after_core_artifact_sealing",
+    "evidence_tier": "secondary_extension",
+    "primary_claim_eligible": false,
+    "secondary_extension_scope": [
+      "sequence_control",
+      "verified_warm_start",
+      "policy_carryover",
+      "prespecified_rebuild"
+    ],
+    "source_q_workload_count": 34,
+    "eligible_q_workload_count": 7,
+    "excluded_identical_operator_workload_count": 8,
+    "excluded_all_changed_workload_count": 19,
+    "workload_eligibility_rule": "outcome_blind_fixed_dimension_with_both_identical_and_changed_transitions",
+    "workload_eligibility_audit_sha256": "2b0a303117ac70b95964dd394fd316a74adf438f90f883c6d07e830b7b6fa376",
+    "excluded_probe_disposition": "all_changed_sequences_have_a_separate_cross_matrix_lifecycle_estimand;_exact_repeats_remain_source_benchmark_accounting_probes",
+    "q_position_transition": "selected_verifier_accepted_commit_then_fresh_build_with_optional_verified_warm_start_or_public_policy_carryover",
+    "cross_matrix_setup_reuse": false,
+    "krylov_recycling": false,
+    "budget_comparison_boundary": "fixed_sequence_controls_use_one_action_per_position;_joint_structured_uses_sequence_length_plus_prespecified_repair_slack_and_is_reported_as_secondary_not_as_a_matched_primary_effect"
+  },
+  "arm_order_rule": "sha256_campaign_seed_permutation_v1",
+  "artifact_bindings": null,
+  "plan_sha256": "94254ad2c967068c69c0edf9ba2130342031391f04419d21da2ad3ecc22e2e19"
+}

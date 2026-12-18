@@ -1,0 +1,24 @@
+{
+  "name": "baselines_m",
+  "population": "configs/populations/research35.json",
+  "provider": "configs/providers/openai.json",
+  "control_bundle": "configs/m_control_bundle.json",
+  "knowledge": "configs/knowledge/knowledge.json",
+  "knowledge_limit": 3,
+  "renderer": {"bins": 128, "resolution": 512},
+  "arms": ["restricted_atsolver", "model_based", "smac", "random"],
+  "rhs_counts": [2, 8, 32],
+  "contract": {
+    "proposal_budget": 3,
+    "trusted_execution_budget": 3,
+    "search_stopping_rule": "fixed_horizon",
+    "incumbent_min_relative_improvement": 0.0,
+    "incumbent_min_absolute_improvement_sec": 0.0
+  },
+  "repetitions": [0],
+  "epsilon_b": 1e-15,
+  "order_seed": 20261108,
+  "worker_timeout_sec": 1470.0,
+  "selection_objective": "deployment_time",
+  "replay": {"warmups": 1, "measured": 5}
+}

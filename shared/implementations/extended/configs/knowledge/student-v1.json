@@ -1,0 +1,259 @@
+{
+  "version": "student-knowledge-v1",
+  "description": "Curated numerical guidance adapted from the repository's serial_v2 expert advice and current HYPRE/SuperLU action surface. These are candidate hints, not measured performance guarantees.",
+  "knowledge": [
+    {
+      "record_id": "solver-tradeoff",
+      "title": "Solver choice is a measured tradeoff",
+      "body": "Sparse direct factorization is often robust, but fill can make its factors much larger than A. Iterative methods can reduce storage and work when an effective preconditioner exists. No-preconditioner removes preconditioner setup, but can cost many more iterations. Matrix size, nnz, or tolerance alone does not identify the fastest successful workflow.",
+      "tags": [
+        "sparse",
+        "superlu",
+        "ilu",
+        "amg",
+        "setup"
+      ],
+      "source": {
+        "source_id": "Benzi 2002, pp. 418-420; serial_v2 expert rationale",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "memory-fill",
+      "title": "Input sparsity does not determine factor memory",
+      "body": "SuperLU factor fill depends on the sparsity pattern, ordering, and numerical pivoting. Input CSR bytes are useful context, not a reliable prediction of factor peak RSS. Under a RAM limit, consider iterative candidates while accounting for their preconditioner and Krylov storage too. A measured example on different hardware is only a reference.",
+      "tags": [
+        "memory",
+        "ram",
+        "fill",
+        "superlu",
+        "nnz"
+      ],
+      "source": {
+        "source_id": "SuperLU 7.0 User Guide, pp. 12,28",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "pcg-conditions",
+      "title": "PCG needs SPD operator and preconditioner",
+      "body": "PCG requires an SPD matrix and an effective SPD preconditioning operation. A generic ILU is not an SPD preconditioner; use a legal nonsymmetric Krylov method with it. A symmetric AMG relaxation cycle is a necessary compatibility check, not by itself a proof that arbitrary AMG settings are SPD. Respect the public SPD certificate and current legal action schema.",
+      "tags": [
+        "spd",
+        "pcg",
+        "symmetric"
+      ],
+      "source": {
+        "source_id": "Saad 2003, section 9.2; Benzi 2002, pp. 426,430",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "gmres-storage",
+      "title": "Krylov dimension trades memory against convergence",
+      "body": "Larger GMRES/FGMRES krylov_dim permits a larger search space, while increasing basis storage and orthogonalization work. A smaller restart dimension can save memory but may stall. BiCGSTAB uses a fixed number of work vectors, but can suffer breakdown or irregular convergence. Judge the full setup plus solve cost and verified outcome.",
+      "tags": [
+        "memory",
+        "ram",
+        "krylov",
+        "restart",
+        "gmres",
+        "fgmres",
+        "convergence"
+      ],
+      "source": {
+        "source_id": "Saad 2003, sections 6.5.5,7.4.2,9.4.1",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "amg-context",
+      "title": "AMG is a candidate for suitable elliptic structure",
+      "body": "BoomerAMG is well motivated for many diffusion-like elliptic systems. It is not a universal preconditioner for every sparse, symmetric, banded, or block-looking matrix. Combine numerical properties and execution feedback with the image; a pattern image alone does not establish ellipticity, definiteness, conditioning, or convergence.",
+      "tags": [
+        "spd",
+        "amg",
+        "convergence"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 BoomerAMG documentation; serial_v2 expert rationale",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "amg-start",
+      "title": "Use documented AMG settings as starting candidates",
+      "body": "The CPU-oriented HMIS coarsening and extended+i interpolation with p_max=4 are documented BoomerAMG starting settings. They are not universal optima. The current schema exposes a bounded set of these choices; successful setup still requires an original-system residual check after the solve.",
+      "tags": [
+        "amg",
+        "setup",
+        "coarsen",
+        "interp"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 BoomerAMG documentation",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "amg-complexity",
+      "title": "AMG interpolation density also consumes RAM",
+      "body": "BoomerAMG p_max and trunc_factor can limit interpolation stencil complexity and therefore affect setup and memory. More aggressive truncation can harm convergence, and less aggressive truncation can increase setup or storage. Compare measured total cost and acceptance rather than assuming monotonic performance.",
+      "tags": [
+        "amg",
+        "memory",
+        "ram",
+        "fill",
+        "p_max",
+        "trunc_factor"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 BoomerAMG documentation, interpolation options",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "amg-zero-diagonal",
+      "title": "Diagnose AMG setup failures before retrying",
+      "body": "Zero diagonal entries can make common AMG relaxation/setup choices unsuitable. If the runner reports such a setup failure, do not repeat the unchanged configuration merely because the image has a regular pattern. Try a different legal preconditioner or direct workflow, using available RAM and numerical information. A zero diagonal alone does not prove that A is singular.",
+      "tags": [
+        "amg",
+        "zero_diagonal",
+        "zero_diagonal_count",
+        "setup_failure"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 BoomerAMG relaxation documentation; local native failure taxonomy",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "iluk-fill",
+      "title": "ILU(k) changes permitted fill levels",
+      "body": "For HYPRE ILU(k), fill_level specifies level-based fill relative to the elimination pattern. Higher levels can strengthen the approximation but increase factor storage and setup. They do not guarantee fewer iterations or smaller total runtime for every matrix. Begin with a modest legal level and respond to measured convergence and RAM use.",
+      "tags": [
+        "ilu",
+        "fill",
+        "fill_level",
+        "memory",
+        "convergence"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 ILU documentation; serial_v2 expert rationale",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "ilut-drop",
+      "title": "ILUT dropping and row storage are distinct controls",
+      "body": "For HYPRE ILUT, drop_threshold controls numerical dropping and max_nnz_row limits factor entries retained per row. Consider both controls when trading memory against preconditioning quality. Do not treat SciPy fill_factor as a HYPRE ILUT option; submit the exact HYPRE configuration fields advertised by the runner.",
+      "tags": [
+        "ilu",
+        "fill",
+        "drop_threshold",
+        "max_nnz_row",
+        "memory",
+        "ram"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 ILU documentation and HYPRE_ILUSetDropThreshold/HYPRE_ILUSetMaxNnzPerRow",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "ilu-reordering",
+      "title": "RCM is the exposed HYPRE ILU local reordering",
+      "body": "The exposed HYPRE ILU local reordering is 0 for none or 1 for RCM; HYPRE's documented default is RCM. Reordering can change the ILU pattern and convergence, but reducing matrix bandwidth is not a guarantee of reduced fill or faster solves. The displayed RCM image may use a different start-node choice from HYPRE and is structural evidence, not an exact factor preview.",
+      "tags": [
+        "ilu",
+        "reordering",
+        "bandwidth",
+        "rcm"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 HYPRE_ILUSetLocalReordering; current native action schema",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "fsai-pattern",
+      "title": "FSAI targets SPD systems with a tunable pattern",
+      "body": "HYPRE FSAI assumes an SPD system. Adaptive max_steps and max_step_size change pattern growth; kap_tolerance changes the adaptive stopping threshold. Denser approximations can add setup and storage. For the static variant, use its own max_nnz_row, num_levels and threshold controls. Do not assume adaptive and static fields have interchangeable effects.",
+      "tags": [
+        "spd",
+        "fsai",
+        "memory",
+        "fill"
+      ],
+      "source": {
+        "source_id": "HYPRE 3.1.0 FSAI documentation and API",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "superlu-order",
+      "title": "SuperLU ordering is a candidate decision",
+      "body": "Serial SuperLU defaults to COLAMD ordering, equilibration enabled, diagonal pivot threshold 1, and symmetric_mode false. The registry also exposes natural, MMD(A^T A), and MMD(A^T+A) ordering. Different patterns and pivoting behavior can produce different factor fill and runtime; no ordering wins universally.",
+      "tags": [
+        "superlu",
+        "reordering",
+        "fill",
+        "memory",
+        "symmetric"
+      ],
+      "source": {
+        "source_id": "SuperLU 7.0 User Guide, pp. 6,8,11-12; set_default_options",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "superlu-stability",
+      "title": "Pivoting and scaling are numerical choices",
+      "body": "Equilibration is a useful SuperLU default for scaling problems. Lowering diagonal_pivot_threshold biases pivot selection toward diagonal entries and may compromise stability; it is not a free speed or memory improvement. Symmetry alone is not a reason to enable symmetric_mode. A factorization that finishes must still satisfy the original-system residual tolerance.",
+      "tags": [
+        "superlu",
+        "dynamic_range_log10",
+        "scaling",
+        "tolerance",
+        "convergence"
+      ],
+      "source": {
+        "source_id": "SuperLU 7.0 User Guide, pp. 6,11-12,24-27",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "tolerance-cost",
+      "title": "Requested accuracy is part of the workload",
+      "body": "A configuration that is adequate for a loose residual tolerance may fail or require many iterations at a tighter tolerance. Compare methods at the same requested original-system tolerance. Solver-reported convergence is not sufficient for acceptance. Fill settings control the preconditioner approximation, not floating-point precision; this runner uses its documented arithmetic precision.",
+      "tags": [
+        "tolerance",
+        "convergence",
+        "ilu",
+        "amg",
+        "iterations"
+      ],
+      "source": {
+        "source_id": "Saad 2003, iterative stopping criteria; current native solver contract",
+        "version": "2026-09-08"
+      }
+    },
+    {
+      "record_id": "reuse-setup",
+      "title": "Separate setup reuse from warm starts",
+      "body": "For multiple RHS sharing A, legal factorization or preconditioner reuse can reduce repeated setup cost. That is separate from warm starting: the first iterative RHS starts from zero, and later RHS may use a previously verified solution only when explicitly requested. Single-RHS trials start fresh. Compare complete batch cost, including search, setup, repeated solves and verification.",
+      "tags": [
+        "reuse",
+        "setup",
+        "multiple_rhs",
+        "superlu",
+        "amg",
+        "ilu"
+      ],
+      "source": {
+        "source_id": "SuperLU 7.0 User Guide; multiple_rhs expert guidance; current S/M lifecycle contract",
+        "version": "2026-09-08"
+      }
+    }
+  ]
+}

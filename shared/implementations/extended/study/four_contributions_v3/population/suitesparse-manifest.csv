@@ -1,0 +1,30 @@
+group,name,rows,cols,nnz,posdef,kind,relative_path
+GHS_indef,tuma1,22967,22967,87760,0,2D/3D problem,mat/GHS_indef/tuma1.mat
+TSOPF,TSOPF_FS_b162_c1,10798,10798,608540,0,power network problem,mat/TSOPF/TSOPF_FS_b162_c1.mat
+Hollinger,g7jac140,41490,41490,488633,0,economic problem,mat/Hollinger/g7jac140.mat
+Boeing,bcsstk36,23052,23052,1143140,1,structural problem,mat/Boeing/bcsstk36.mat
+GHS_indef,helm3d01,32226,32226,428444,0,2D/3D problem,mat/GHS_indef/helm3d01.mat
+Simon,raefsky3,21200,21200,1488768,0,computational fluid dynamics problem,mat/Simon/raefsky3.mat
+Schenk_IBMNA,c-66,49989,49989,444853,0,optimization problem sequence,mat/Schenk_IBMNA/c-66.mat
+Simon,venkat25,62424,62424,1717763,0,subsequent computational fluid dynamics problem,mat/Simon/venkat25.mat
+Boeing,msc10848,10848,10848,1229776,1,structural problem,mat/Boeing/msc10848.mat
+PARSEC,Na5,5832,5832,305630,0,theoretical/quantum chemistry problem,mat/PARSEC/Na5.mat
+Oberwolfach,t3dl_a,20360,20360,509866,0,duplicate model reduction problem,mat/Oberwolfach/t3dl_a.mat
+Averous,epb3,84617,84617,463625,0,thermal problem,mat/Averous/epb3.mat
+TKK,cbuckle,13681,13681,676515,1,structural problem,mat/TKK/cbuckle.mat
+HB,bcsstk17,10974,10974,428650,1,structural problem,mat/HB/bcsstk17.mat
+GHS_indef,ncvxqp1,12111,12111,73963,0,optimization problem,mat/GHS_indef/ncvxqp1.mat
+Hamm,bcircuit,68902,68902,375558,0,circuit simulation problem,mat/Hamm/bcircuit.mat
+Castrillon,denormal,89400,89400,1156224,1,counter-example problem,mat/Castrillon/denormal.mat
+Rothberg,cfd1,70656,70656,1825580,1,computational fluid dynamics problem,mat/Rothberg/cfd1.mat
+Schenk_IBMSDS,ibm_matrix_2,51448,51448,537038,0,semiconductor device problem,mat/Schenk_IBMSDS/ibm_matrix_2.mat
+Sandia,ASIC_100ks,99190,99190,578890,0,circuit simulation problem,mat/Sandia/ASIC_100ks.mat
+JGD_Trefethen,Trefethen_20000b,19999,19999,554435,1,combinatorial problem,mat/JGD_Trefethen/Trefethen_20000b.mat
+Averous,epb2,25228,25228,175027,0,thermal problem,mat/Averous/epb2.mat
+Wang,wang3,26064,26064,177168,0,semiconductor device problem,mat/Wang/wang3.mat
+UTEP,Dubcova1,16129,16129,253009,1,2D/3D problem,mat/UTEP/Dubcova1.mat
+GHS_psdef,jnlbrng1,40000,40000,199200,1,optimization problem,mat/GHS_psdef/jnlbrng1.mat
+Bai,rdb5000,5000,5000,29600,0,computational fluid dynamics problem,mat/Bai/rdb5000.mat
+Rommes,mimo28x28_system,13251,13251,48737,0,eigenvalue/model reduction problem,mat/Rommes/mimo28x28_system.mat
+GHS_indef,aug3d,24300,24300,69984,0,2D/3D problem,mat/GHS_indef/aug3d.mat
+GHS_indef,boyd1,93279,93279,1211231,0,optimization problem,mat/GHS_indef/boyd1.mat

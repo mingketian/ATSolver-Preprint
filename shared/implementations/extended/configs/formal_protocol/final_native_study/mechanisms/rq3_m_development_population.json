@@ -1,0 +1,429 @@
+{
+  "artifact_sha256": "4f91b6103f664332caec924d40c5455a968802893d5b7c7f88fcf5b22f2d7406",
+  "formal_evaluation_overlap_allowed": false,
+  "rows": [
+    {
+      "benchmark_spec_sha256": "c78f31d4b4e00a6510e00de80f2220a78b1bcfdc9d7fcb272160c30fc84acf3e",
+      "family_group": "formal_calibration_large_elliptic",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-c78f31d4b4e00a65-k2"
+    },
+    {
+      "benchmark_spec_sha256": "c78f31d4b4e00a6510e00de80f2220a78b1bcfdc9d7fcb272160c30fc84acf3e",
+      "family_group": "formal_calibration_large_elliptic",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-c78f31d4b4e00a65-k4"
+    },
+    {
+      "benchmark_spec_sha256": "c78f31d4b4e00a6510e00de80f2220a78b1bcfdc9d7fcb272160c30fc84acf3e",
+      "family_group": "formal_calibration_large_elliptic",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-c78f31d4b4e00a65-k8"
+    },
+    {
+      "benchmark_spec_sha256": "c78f31d4b4e00a6510e00de80f2220a78b1bcfdc9d7fcb272160c30fc84acf3e",
+      "family_group": "formal_calibration_large_elliptic",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-c78f31d4b4e00a65-k16"
+    },
+    {
+      "benchmark_spec_sha256": "c78f31d4b4e00a6510e00de80f2220a78b1bcfdc9d7fcb272160c30fc84acf3e",
+      "family_group": "formal_calibration_large_elliptic",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-c78f31d4b4e00a65-k32"
+    },
+    {
+      "benchmark_spec_sha256": "c5547dddcfdceca5fbe8f1abc3594f9415cd1a4cf638dd0711ce4e261d90601d",
+      "family_group": "formal_calibration_large_transport",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-c5547dddcfdceca5-k2"
+    },
+    {
+      "benchmark_spec_sha256": "c5547dddcfdceca5fbe8f1abc3594f9415cd1a4cf638dd0711ce4e261d90601d",
+      "family_group": "formal_calibration_large_transport",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-c5547dddcfdceca5-k4"
+    },
+    {
+      "benchmark_spec_sha256": "c5547dddcfdceca5fbe8f1abc3594f9415cd1a4cf638dd0711ce4e261d90601d",
+      "family_group": "formal_calibration_large_transport",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-c5547dddcfdceca5-k8"
+    },
+    {
+      "benchmark_spec_sha256": "c5547dddcfdceca5fbe8f1abc3594f9415cd1a4cf638dd0711ce4e261d90601d",
+      "family_group": "formal_calibration_large_transport",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-c5547dddcfdceca5-k16"
+    },
+    {
+      "benchmark_spec_sha256": "c5547dddcfdceca5fbe8f1abc3594f9415cd1a4cf638dd0711ce4e261d90601d",
+      "family_group": "formal_calibration_large_transport",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-c5547dddcfdceca5-k32"
+    },
+    {
+      "benchmark_spec_sha256": "fd0bbb4c9d26b396fe05ba9fca714deb6b4952fdad5348140abfe3629c5cf3ea",
+      "family_group": "formal_calibration_large_graph",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-fd0bbb4c9d26b396-k2"
+    },
+    {
+      "benchmark_spec_sha256": "fd0bbb4c9d26b396fe05ba9fca714deb6b4952fdad5348140abfe3629c5cf3ea",
+      "family_group": "formal_calibration_large_graph",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-fd0bbb4c9d26b396-k4"
+    },
+    {
+      "benchmark_spec_sha256": "fd0bbb4c9d26b396fe05ba9fca714deb6b4952fdad5348140abfe3629c5cf3ea",
+      "family_group": "formal_calibration_large_graph",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-fd0bbb4c9d26b396-k8"
+    },
+    {
+      "benchmark_spec_sha256": "fd0bbb4c9d26b396fe05ba9fca714deb6b4952fdad5348140abfe3629c5cf3ea",
+      "family_group": "formal_calibration_large_graph",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-fd0bbb4c9d26b396-k16"
+    },
+    {
+      "benchmark_spec_sha256": "fd0bbb4c9d26b396fe05ba9fca714deb6b4952fdad5348140abfe3629c5cf3ea",
+      "family_group": "formal_calibration_large_graph",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-fd0bbb4c9d26b396-k32"
+    },
+    {
+      "benchmark_spec_sha256": "e2a03d074f11f7cdbfe655969303789f653a2e5551d0fc13b7096c8db0d7bd87",
+      "family_group": "formal_calibration_large_scaled_spd",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-e2a03d074f11f7cd-k2"
+    },
+    {
+      "benchmark_spec_sha256": "e2a03d074f11f7cdbfe655969303789f653a2e5551d0fc13b7096c8db0d7bd87",
+      "family_group": "formal_calibration_large_scaled_spd",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-e2a03d074f11f7cd-k4"
+    },
+    {
+      "benchmark_spec_sha256": "e2a03d074f11f7cdbfe655969303789f653a2e5551d0fc13b7096c8db0d7bd87",
+      "family_group": "formal_calibration_large_scaled_spd",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-e2a03d074f11f7cd-k8"
+    },
+    {
+      "benchmark_spec_sha256": "e2a03d074f11f7cdbfe655969303789f653a2e5551d0fc13b7096c8db0d7bd87",
+      "family_group": "formal_calibration_large_scaled_spd",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-e2a03d074f11f7cd-k16"
+    },
+    {
+      "benchmark_spec_sha256": "e2a03d074f11f7cdbfe655969303789f653a2e5551d0fc13b7096c8db0d7bd87",
+      "family_group": "formal_calibration_large_scaled_spd",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-e2a03d074f11f7cd-k32"
+    },
+    {
+      "benchmark_spec_sha256": "55f905635ec18f87df3683a6c63137cc2685d2e60638f0087c4f77b201990201",
+      "family_group": "formal_calibration_ilu_fill_saddle",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-55f905635ec18f87-k2"
+    },
+    {
+      "benchmark_spec_sha256": "55f905635ec18f87df3683a6c63137cc2685d2e60638f0087c4f77b201990201",
+      "family_group": "formal_calibration_ilu_fill_saddle",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-55f905635ec18f87-k4"
+    },
+    {
+      "benchmark_spec_sha256": "55f905635ec18f87df3683a6c63137cc2685d2e60638f0087c4f77b201990201",
+      "family_group": "formal_calibration_ilu_fill_saddle",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-55f905635ec18f87-k8"
+    },
+    {
+      "benchmark_spec_sha256": "55f905635ec18f87df3683a6c63137cc2685d2e60638f0087c4f77b201990201",
+      "family_group": "formal_calibration_ilu_fill_saddle",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-55f905635ec18f87-k16"
+    },
+    {
+      "benchmark_spec_sha256": "55f905635ec18f87df3683a6c63137cc2685d2e60638f0087c4f77b201990201",
+      "family_group": "formal_calibration_ilu_fill_saddle",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-55f905635ec18f87-k32"
+    },
+    {
+      "benchmark_spec_sha256": "16ea18fc195ddaab8383e8d9b8c920b66e210ffd577a9086bcc6a729aef06160",
+      "family_group": "formal_calibration_holdout_elliptic",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-16ea18fc195ddaab-k2"
+    },
+    {
+      "benchmark_spec_sha256": "16ea18fc195ddaab8383e8d9b8c920b66e210ffd577a9086bcc6a729aef06160",
+      "family_group": "formal_calibration_holdout_elliptic",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-16ea18fc195ddaab-k4"
+    },
+    {
+      "benchmark_spec_sha256": "16ea18fc195ddaab8383e8d9b8c920b66e210ffd577a9086bcc6a729aef06160",
+      "family_group": "formal_calibration_holdout_elliptic",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-16ea18fc195ddaab-k8"
+    },
+    {
+      "benchmark_spec_sha256": "16ea18fc195ddaab8383e8d9b8c920b66e210ffd577a9086bcc6a729aef06160",
+      "family_group": "formal_calibration_holdout_elliptic",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-16ea18fc195ddaab-k16"
+    },
+    {
+      "benchmark_spec_sha256": "16ea18fc195ddaab8383e8d9b8c920b66e210ffd577a9086bcc6a729aef06160",
+      "family_group": "formal_calibration_holdout_elliptic",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-16ea18fc195ddaab-k32"
+    },
+    {
+      "benchmark_spec_sha256": "a3ef3f1ac36042f9118422302da1b1e730267aa1487a9683416594265230e184",
+      "family_group": "formal_calibration_holdout_transport",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-a3ef3f1ac36042f9-k2"
+    },
+    {
+      "benchmark_spec_sha256": "a3ef3f1ac36042f9118422302da1b1e730267aa1487a9683416594265230e184",
+      "family_group": "formal_calibration_holdout_transport",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-a3ef3f1ac36042f9-k4"
+    },
+    {
+      "benchmark_spec_sha256": "a3ef3f1ac36042f9118422302da1b1e730267aa1487a9683416594265230e184",
+      "family_group": "formal_calibration_holdout_transport",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-a3ef3f1ac36042f9-k8"
+    },
+    {
+      "benchmark_spec_sha256": "a3ef3f1ac36042f9118422302da1b1e730267aa1487a9683416594265230e184",
+      "family_group": "formal_calibration_holdout_transport",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-a3ef3f1ac36042f9-k16"
+    },
+    {
+      "benchmark_spec_sha256": "a3ef3f1ac36042f9118422302da1b1e730267aa1487a9683416594265230e184",
+      "family_group": "formal_calibration_holdout_transport",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-a3ef3f1ac36042f9-k32"
+    },
+    {
+      "benchmark_spec_sha256": "09278f41dd4e6636101d54a8230728a83c98faf7aeb242e96de2f77668615e9e",
+      "family_group": "formal_calibration_holdout_graph",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-09278f41dd4e6636-k2"
+    },
+    {
+      "benchmark_spec_sha256": "09278f41dd4e6636101d54a8230728a83c98faf7aeb242e96de2f77668615e9e",
+      "family_group": "formal_calibration_holdout_graph",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-09278f41dd4e6636-k4"
+    },
+    {
+      "benchmark_spec_sha256": "09278f41dd4e6636101d54a8230728a83c98faf7aeb242e96de2f77668615e9e",
+      "family_group": "formal_calibration_holdout_graph",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-09278f41dd4e6636-k8"
+    },
+    {
+      "benchmark_spec_sha256": "09278f41dd4e6636101d54a8230728a83c98faf7aeb242e96de2f77668615e9e",
+      "family_group": "formal_calibration_holdout_graph",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-09278f41dd4e6636-k16"
+    },
+    {
+      "benchmark_spec_sha256": "09278f41dd4e6636101d54a8230728a83c98faf7aeb242e96de2f77668615e9e",
+      "family_group": "formal_calibration_holdout_graph",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-09278f41dd4e6636-k32"
+    },
+    {
+      "benchmark_spec_sha256": "19f6920814892e024169a3247e0612dd5ae05c799222085c6221ba0e7813292d",
+      "family_group": "formal_calibration_holdout_scaled_spd",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-19f6920814892e02-k2"
+    },
+    {
+      "benchmark_spec_sha256": "19f6920814892e024169a3247e0612dd5ae05c799222085c6221ba0e7813292d",
+      "family_group": "formal_calibration_holdout_scaled_spd",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-19f6920814892e02-k4"
+    },
+    {
+      "benchmark_spec_sha256": "19f6920814892e024169a3247e0612dd5ae05c799222085c6221ba0e7813292d",
+      "family_group": "formal_calibration_holdout_scaled_spd",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-19f6920814892e02-k8"
+    },
+    {
+      "benchmark_spec_sha256": "19f6920814892e024169a3247e0612dd5ae05c799222085c6221ba0e7813292d",
+      "family_group": "formal_calibration_holdout_scaled_spd",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-19f6920814892e02-k16"
+    },
+    {
+      "benchmark_spec_sha256": "19f6920814892e024169a3247e0612dd5ae05c799222085c6221ba0e7813292d",
+      "family_group": "formal_calibration_holdout_scaled_spd",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-19f6920814892e02-k32"
+    },
+    {
+      "benchmark_spec_sha256": "99b5c70e550ca87f8043cfc8b93a06b084b2a0852e46d95b4784ac17e58f4ab5",
+      "family_group": "formal_calibration_holdout_ilu_fill_saddle",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-99b5c70e550ca87f-k2"
+    },
+    {
+      "benchmark_spec_sha256": "99b5c70e550ca87f8043cfc8b93a06b084b2a0852e46d95b4784ac17e58f4ab5",
+      "family_group": "formal_calibration_holdout_ilu_fill_saddle",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-99b5c70e550ca87f-k4"
+    },
+    {
+      "benchmark_spec_sha256": "99b5c70e550ca87f8043cfc8b93a06b084b2a0852e46d95b4784ac17e58f4ab5",
+      "family_group": "formal_calibration_holdout_ilu_fill_saddle",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-99b5c70e550ca87f-k8"
+    },
+    {
+      "benchmark_spec_sha256": "99b5c70e550ca87f8043cfc8b93a06b084b2a0852e46d95b4784ac17e58f4ab5",
+      "family_group": "formal_calibration_holdout_ilu_fill_saddle",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-99b5c70e550ca87f-k16"
+    },
+    {
+      "benchmark_spec_sha256": "99b5c70e550ca87f8043cfc8b93a06b084b2a0852e46d95b4784ac17e58f4ab5",
+      "family_group": "formal_calibration_holdout_ilu_fill_saddle",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-99b5c70e550ca87f-k32"
+    },
+    {
+      "benchmark_spec_sha256": "eef0e05536fdba5be35b8f334e06422aa0bb40115dcced5d20c02af2d9e98b82",
+      "family_group": "formal_calibration_rq3m_direct_elliptic",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-eef0e05536fdba5b-k2"
+    },
+    {
+      "benchmark_spec_sha256": "eef0e05536fdba5be35b8f334e06422aa0bb40115dcced5d20c02af2d9e98b82",
+      "family_group": "formal_calibration_rq3m_direct_elliptic",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-eef0e05536fdba5b-k4"
+    },
+    {
+      "benchmark_spec_sha256": "eef0e05536fdba5be35b8f334e06422aa0bb40115dcced5d20c02af2d9e98b82",
+      "family_group": "formal_calibration_rq3m_direct_elliptic",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-eef0e05536fdba5b-k8"
+    },
+    {
+      "benchmark_spec_sha256": "eef0e05536fdba5be35b8f334e06422aa0bb40115dcced5d20c02af2d9e98b82",
+      "family_group": "formal_calibration_rq3m_direct_elliptic",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-eef0e05536fdba5b-k16"
+    },
+    {
+      "benchmark_spec_sha256": "eef0e05536fdba5be35b8f334e06422aa0bb40115dcced5d20c02af2d9e98b82",
+      "family_group": "formal_calibration_rq3m_direct_elliptic",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-eef0e05536fdba5b-k32"
+    },
+    {
+      "benchmark_spec_sha256": "4284d3107ca839d381fa5ccc4346475d621986d7c3dd199f27fe0fc45b121cde",
+      "family_group": "formal_calibration_rq3m_direct_transport",
+      "rhs_count": 2,
+      "split": "development",
+      "workload_id": "rq3m-development-4284d3107ca839d3-k2"
+    },
+    {
+      "benchmark_spec_sha256": "4284d3107ca839d381fa5ccc4346475d621986d7c3dd199f27fe0fc45b121cde",
+      "family_group": "formal_calibration_rq3m_direct_transport",
+      "rhs_count": 4,
+      "split": "development",
+      "workload_id": "rq3m-development-4284d3107ca839d3-k4"
+    },
+    {
+      "benchmark_spec_sha256": "4284d3107ca839d381fa5ccc4346475d621986d7c3dd199f27fe0fc45b121cde",
+      "family_group": "formal_calibration_rq3m_direct_transport",
+      "rhs_count": 8,
+      "split": "development",
+      "workload_id": "rq3m-development-4284d3107ca839d3-k8"
+    },
+    {
+      "benchmark_spec_sha256": "4284d3107ca839d381fa5ccc4346475d621986d7c3dd199f27fe0fc45b121cde",
+      "family_group": "formal_calibration_rq3m_direct_transport",
+      "rhs_count": 16,
+      "split": "development",
+      "workload_id": "rq3m-development-4284d3107ca839d3-k16"
+    },
+    {
+      "benchmark_spec_sha256": "4284d3107ca839d381fa5ccc4346475d621986d7c3dd199f27fe0fc45b121cde",
+      "family_group": "formal_calibration_rq3m_direct_transport",
+      "rhs_count": 32,
+      "split": "development",
+      "workload_id": "rq3m-development-4284d3107ca839d3-k32"
+    }
+  ],
+  "schema_version": "atsolver.rq3-m-development-population.v1",
+  "selection_rule": "prespecified_formal_calibration_families_crossed_with_k_2_4_8_16_32",
+  "status": "frozen"
+}

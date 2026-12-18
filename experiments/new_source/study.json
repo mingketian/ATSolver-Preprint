@@ -1,0 +1,138 @@
+{
+  "id": "new_source",
+  "title": "Task 7A: selected six-matrix new-source panel",
+  "implementation": "extended",
+  "source_files": [
+    "src/agentic_solver/cli/run_rebuttal_generalization.py",
+    "src/agentic_solver/formal_protocol/rebuttal_generalization.py",
+    "src/agentic_solver/formal_protocol/rebuttal_generalization_retrieval.py",
+    "scripts/prepare_rebuttal_generalization_data.py"
+  ],
+  "config_files": [
+    "study/four_contributions_v3/plans/mechanism_rq1_matched_feedback.candidate.json",
+    "study/four_contributions_v3/population/research_v1.population.candidate.json",
+    "study/four_contributions_v3/population/suitesparse-manifest.csv",
+    "configs/knowledge/student-v1.json",
+    "configs/rebuttal/provider.openai.example.json",
+    "configs/rebuttal/provider.gemini.example.json",
+    "study/four_contributions_v3/population/development_v1.population.candidate.json",
+    "configs/rebuttal/task7_targets.json",
+    "configs/rebuttal/task7_targets_subset6.json",
+    "configs/rebuttal/task7_e5/donor_catalog.csv",
+    "configs/rebuttal/task7_e5/ranking_spec.json",
+    "configs/rebuttal/task7_e5/fixed_recipes.json"
+  ],
+  "phases": {
+    "prepare": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "prepare",
+        "--study",
+        "configuration",
+        "--target-panel",
+        "subset6"
+      ],
+      "description": "Create a draft for the selected six-matrix panel with unchanged search and numerical settings.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "check": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "check"
+      ],
+      "description": "Validate a draft without live calls.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "check-inputs": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "check",
+        "--inputs"
+      ],
+      "description": "Materialize/verify the declared matrix inputs; no API calls.",
+      "execution": "input-preparation",
+      "cgroup": false
+    },
+    "check-native": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "check",
+        "--inputs",
+        "--native"
+      ],
+      "description": "Verify inputs and the formal execution-host binding.",
+      "execution": "native-preflight",
+      "cgroup": true
+    },
+    "freeze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "freeze"
+      ],
+      "description": "Bind verified inputs and the current native execution host.",
+      "execution": "native-preflight",
+      "cgroup": true
+    },
+    "run": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "run"
+      ],
+      "description": "Run the original fixed-budget search protocol.",
+      "execution": "numerical-and-api",
+      "cgroup": true
+    },
+    "replay": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "replay"
+      ],
+      "description": "Replay selected configurations; no model calls.",
+      "execution": "numerical",
+      "cgroup": true
+    },
+    "analyze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.run_rebuttal_generalization",
+      "args": [
+        "summarize"
+      ],
+      "description": "Reconstruct the study summary from an existing output directory.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "prepare-inputs": {
+      "kind": "script",
+      "target": "scripts/prepare_rebuttal_generalization_data.py",
+      "args": [
+        "download",
+        "--target-panel",
+        "subset6"
+      ],
+      "description": "Download and hash-check the six matrices in the selected profile.",
+      "execution": "network-and-input-preparation",
+      "cgroup": false
+    },
+    "verify-inputs": {
+      "kind": "script",
+      "target": "scripts/prepare_rebuttal_generalization_data.py",
+      "args": [
+        "check",
+        "--target-panel",
+        "subset6"
+      ],
+      "description": "Verify the local matrix bytes for the selected six-matrix profile.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+workload_id,base_problem_id,family_id,split,regime,matrix_ref,rhs_ref,rhs_count,rhs_seed,relative_tolerance,proposal_budget,execution_budget,per_action_timeout_sec,peak_memory_bytes,evidence_tier
+dev-scaledspd-4,dev-scaledspd-4,development/scaledspd,development,S,"scaledspd:n=4,decades=2",,1,7,1e-8,6,6,30.0,1073741824,development
+dev-saddlepoint-4,dev-saddlepoint-4,development/saddlepoint2d,development,S,saddlepoint2d:n=4,,1,7,1e-8,6,6,30.0,1073741824,development
+dev-saddlepoint-6,dev-saddlepoint-6,development/saddlepoint2d,development,S,saddlepoint2d:n=6,,1,7,1e-8,6,6,30.0,1073741824,development
+dev-shiftedlap-96,dev-shiftedlap-96,development/shiftedlap2d,development,S,"shiftedlap2d:n=96,shift=2.0",,1,7,1e-8,6,6,30.0,1073741824,development
+dev-saddlepoint-96,dev-saddlepoint-96,development/saddlepoint2d,development,S,saddlepoint2d:n=96,,1,7,1e-8,6,6,30.0,1073741824,development
+dev-scaledspd-96,dev-scaledspd-96,development/scaledspd,development,S,"scaledspd:n=96,decades=10",,1,7,1e-8,6,6,30.0,1073741824,development
+dev-advdiff-128,dev-advdiff-128,development/advdiff2d,development,S,"advdiff2d:n=128,peclet=500",,1,7,1e-8,6,6,30.0,1073741824,development

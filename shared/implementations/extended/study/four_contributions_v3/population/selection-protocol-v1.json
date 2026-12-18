@@ -1,0 +1,26 @@
+{
+  "schema_version": "atsolver-advisor-selection-protocol-v1",
+  "selected_suitesparse_case_count": 29,
+  "probe": {
+    "superlu": "serial SuperLU 7.0.0 direct",
+    "hypre": "serial HYPRE 3.1.0",
+    "hypre_actions": [
+      "gmres(50)+none",
+      "gmres(50)+ilu(0)",
+      "gmres(50)+boomeramg",
+      "bicgstab+ilu",
+      "pcg+none_for_spd",
+      "pcg+amg_for_spd"
+    ],
+    "relative_tolerance": 1e-08,
+    "per_action_timeout_sec": 30,
+    "address_space_cap_gb": 6,
+    "memory_measurement": "development_mode_rss_sampling"
+  },
+  "reported_screening_window": {
+    "minimum_rows": 5000,
+    "maximum_rows": 100000,
+    "maximum_nnz_exclusive": 2000000,
+    "real_square_required": true
+  }
+}

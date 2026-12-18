@@ -1,0 +1,50 @@
+# rsync filter rules (--filter="merge lima/rsync-filter.txt") for syncing the
+# checkout from the read-only host mount /mnt/atsolver-src into the guest build
+# tree /opt/atsolver.  The first matching rule wins, so includes must precede
+# the excludes they carve out.  Excluded paths are also protected from
+# --delete, which is how the guest's virtual environment, native builds and
+# matrix caches survive a re-sync.
+
+# Secrets.  The historical .dockerignore never excluded these.
++ /.env.example
+- .env*
+- atsolver_secrets.env
+
+# Version control and local environments
+- .git/
+- .venv/
+- .venv-task89/
+- .task89-isolated-environment
+- .DS_Store
+
+# Native dependency and build caches: rebuilt inside the guest
+- .native-deps/
+- .hypre-native-deps/
+- .superlu-native-deps/
+- .autohpc/
+
+# Python and tool caches
+- __pycache__/
+- *.py[cod]
+- .pytest_cache/
+- .ruff_cache/
+- *.egg-info/
+- build/
+- dist/
+
+# Generated outputs
+- formal_results/
+- formal-run/
+- outputs/
++ /reports/README.md
+- /reports/*
+- tmp/
+- *.log
+- *.tmp
+
+# Matrix caches are fetched inside the guest, or copied once with
+# `lima/lima_formal.sh bootstrap --sync-matrix-cache`, and must never be
+# removed by a later re-sync.
+- /data/matrices/advisor/
+- /data/matrices/suitesparse/
+- /data/matrices/rebuttal/

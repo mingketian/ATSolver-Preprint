@@ -1,0 +1,60 @@
+.DS_Store
+
+# Local environments and credentials
+.env
+!.env.example
+.venv/
+
+# Python and tool caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Native dependency/build caches
+.native-deps/
+.hypre-native-deps/
+.superlu-native-deps/
+
+# Runtime outputs are generated from hash-bound plans.
+formal_results/
+formal-run/
+reports/
+outputs/
+tmp/
+*.log
+*.tmp
+
+# Keep the release-facing output contract while ignoring generated reports.
+!reports/
+reports/*
+!reports/README.md
+
+# Host-bound protocol review artifacts are regenerated from tracked templates.
+configs/formal_protocol/final_native_study/candidate_*/
+configs/formal_protocol/final_native_study/plan_bound_protocol_candidates/
+
+# LaTeX verification outputs
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+paper/iclr2027_autopreconditioner/main.pdf
+paper/iclr2027_autopreconditioner/appendix_standalone.pdf
+paper/iclr2027_autopreconditioner/ATSOLVER_COMPLETE_APPENDIX_PACKAGE_*/
+*.zip
+.venv
+data/matrices/advisor/
+
+# Reproducibly fetched SuiteSparse payloads are materialized locally from the
+# checked-in selection/checksum manifests and must never be committed.
+data/matrices/suitesparse/
+data/matrices/rebuttal/
+
+atsolver_secrets.env

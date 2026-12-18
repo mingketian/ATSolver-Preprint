@@ -1,0 +1,65 @@
+{
+  "ranking_policy": "e5-regime-aware-rank-v2",
+  "class_match_weight": 0.6,
+  "within_class_weight": 0.4,
+  "within_class_weights": {
+    "nonsymmetric": {
+      "symmetry": 3.0,
+      "diagonal_dominance": 3.0,
+      "n_rows": 1.0,
+      "nnz": 0.5,
+      "scaling": 0.5,
+      "tolerance": 1.0,
+      "zero_diagonal": 0.5,
+      "rhs_count": 0.5,
+      "sequence_length": 0.5,
+      "condition": 0.5
+    },
+    "indefinite": {
+      "negative_extreme_magnitude_ratio": 3.0,
+      "diagonal_dominance": 1.0,
+      "n_rows": 1.0,
+      "nnz": 0.5,
+      "scaling": 0.5,
+      "tolerance": 1.0,
+      "zero_diagonal": 0.5,
+      "rhs_count": 0.5,
+      "sequence_length": 0.5,
+      "condition": 0.5
+    },
+    "spd": {
+      "spectral_ratio": 3.0,
+      "diagonal_dominance": 2.0,
+      "scaling": 1.0,
+      "n_rows": 1.0,
+      "nnz": 0.5,
+      "tolerance": 1.0,
+      "zero_diagonal": 0.5,
+      "rhs_count": 0.5,
+      "sequence_length": 0.5,
+      "condition": 0.5
+    },
+    "symmetric_unknown": {
+      "diagonal_dominance": 2.0,
+      "scaling": 1.0,
+      "n_rows": 1.0,
+      "nnz": 0.5,
+      "tolerance": 1.0,
+      "zero_diagonal": 0.5,
+      "rhs_count": 0.5,
+      "sequence_length": 0.5,
+      "condition": 0.5
+    }
+  },
+  "log_similarity": "exp(-abs(log10(max(a,floor))-log10(max(b,floor))))",
+  "positive_similarity": "exp(-abs(log(1+a)-log(1+b)))",
+  "fraction_similarity": "max(0,1-abs(a-b))",
+  "symmetry_floor": 1e-12,
+  "spectral_ratio_floor": 1e-16,
+  "tolerance_floor": 1e-16,
+  "ordering": "descending score, then ascending card_id",
+  "top_k": 3,
+  "rows_per_card": 6,
+  "retrieval_schedule": "once before each search; fixed during all six proposals",
+  "online_corpus_updates": false
+}

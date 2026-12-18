@@ -1,0 +1,154 @@
+{
+  "id": "cost_accounting",
+  "title": "Tasks 4/5: cost, break-even, RMW and acquisition accounting",
+  "implementation": "extended",
+  "source_files": [
+    "src/agentic_solver/cli/analyze_rebuttal_costs.py",
+    "src/agentic_solver/formal_protocol/rebuttal_cost_analysis.py",
+    "src/agentic_solver/formal_protocol/rebuttal_experience_costs.py",
+    "src/agentic_solver/cli/analyze_rebuttal_development.py",
+    "src/agentic_solver/formal_protocol/rebuttal_development_costs.py",
+    "scripts/analyze_rebuttal_evidence.py"
+  ],
+  "config_files": [],
+  "phases": {
+    "analyze": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "analyze"
+      ],
+      "description": "Analyze a normalized hash-bound cost document.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "task01": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "task01"
+      ],
+      "description": "Import completed six-proposal search/replay records.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "matched": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "matched"
+      ],
+      "description": "Import a matched-space run for a specified RHS count.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "generalization": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "generalization"
+      ],
+      "description": "Import Task7A/7B completed search and replay records.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "rmw": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "rmw-csv"
+      ],
+      "description": "Reconstruct original RMW endpoints from run-metric CSVs.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "historical": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "historical"
+      ],
+      "description": "Import historical E1/E5 records with explicitly bound timer scope.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "e5-acquisition": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "e5-audit"
+      ],
+      "description": "Audit donor probes and validation replays as distinct charges.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "bank-ledger": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "e5-bank-template"
+      ],
+      "description": "Create a source-bound ledger template; missing acquisition costs remain unspecified.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "retrieval-timing": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_costs",
+      "args": [
+        "experience"
+      ],
+      "description": "Measure actual corpus loading/retrieval only; not a solver/model experiment.",
+      "execution": "local-microbenchmark",
+      "cgroup": false
+    },
+    "development-export": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_development",
+      "args": [
+        "export"
+      ],
+      "description": "Audit model-based development and finite-service acquisition accounting.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "development-audit": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_development",
+      "args": [
+        "audit"
+      ],
+      "description": "Audit model-based development and finite-service acquisition accounting.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "development-ledger-template": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_development",
+      "args": [
+        "ledger-template"
+      ],
+      "description": "Audit model-based development and finite-service acquisition accounting.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "development-reuse": {
+      "kind": "module",
+      "target": "agentic_solver.cli.analyze_rebuttal_development",
+      "args": [
+        "reuse"
+      ],
+      "description": "Audit model-based development and finite-service acquisition accounting.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "evidence-audit": {
+      "kind": "script",
+      "target": "scripts/analyze_rebuttal_evidence.py",
+      "args": [],
+      "description": "Audit an external evidence bundle and write a new report.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "arms": {
+    "fill": [
+      "scripted_ilu_k"
+    ],
+    "ram": [
+      "fixed_expert",
+      "single_call",
+      "full"
+    ],
+    "tolerance": [
+      "fixed_expert",
+      "single_call",
+      "full"
+    ]
+  },
+  "confirmatory_memory_mib": 1024,
+  "confirmatory_tolerance": 1e-08,
+  "axis_designs": {
+    "memory": {
+      "primary_outcome": "complete-batch contract satisfaction under the cap",
+      "primary_contrast": "full - fixed_expert within each prespecified RAM cap",
+      "mechanism_outcome": "cap-conditioned selected setup class, interpreted against the re-probed route-feasibility map; arbitrary switching is not adaptation",
+      "controlled_conditions": "same matrix and seeded RHS, tolerance fixed at 1e-8; only the kernel-enforced RAM cap changes"
+    },
+    "tolerance": {
+      "primary_outcome": "contract satisfaction at the requested residual tolerance",
+      "primary_contrast": "supporting full - fixed_expert within each prespecified tolerance",
+      "mechanism_outcome": "whether solver, preconditioner or fill choices change as the requested tolerance tightens, with true residual verified against that request",
+      "controlled_conditions": "same matrix and seeded RHS, RAM fixed at 1024 MiB; only target tolerance changes"
+    },
+    "fill": {
+      "primary_outcome": "measured acceptance, true residual, setup and solve time, peak RSS and factor fill across ILU(k)",
+      "primary_contrast": null,
+      "mechanism_outcome": "provider-free empirical ILU(k) cost-robustness frontier by tolerance; this sweep does not estimate controller adaptation",
+      "controlled_conditions": "same GMRES and bj-ILU(k) action with reordering=1 and tri_solve=1, RAM fixed at 4096 MiB; only k and the crossed tolerance change"
+    }
+  },
+  "contribution": "C3_ram_aware_preconditioning",
+  "population_scope": "all_35_advisor_research_workloads",
+  "population_workload_count": 35,
+  "enforcement": "linux_cgroup_v2_kernel_enforced_peak_rss",
+  "fill_levels": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "fill_note": "ILU fill levels with RCM reordering on (HypreILUConfiguration.reordering=1)",
+  "level_selection_rule": "the global cap grid is frozen before outcomes; a formal Linux cgroup-v2 re-probe measures every one of the 35 matrix/cap cells, and a prespecified no-route cell may only produce a correct STOP rather than a fabricated solver success",
+  "mechanism_outcome": "whether the selected setup class changes with the cap; staying feasible by always taking the cheapest route is not adaptation",
+  "memory_levels_mib": [
+    192,
+    512,
+    4096
+  ],
+  "primary_outcome": "complete-batch contract satisfaction under the cap",
+  "question": "across the complete 35-case research population, does the controller change its configuration when the RAM cap tightens, and does it stay feasible",
+  "reprobe_required_before_claim": true,
+  "reprobe_rule": "before any Gemini call, re-probe all 35 matrices at all three caps under scripts/with_native_cgroup.sh or scripts/with_native_slurm_step.sh; bind the complete current-host route map and audit hashes into regenerated plans; historical seven-case RSS is drift context rather than the formal-host oracle; adjust only the cap grid before outcome collection if the current grid lacks iterative/direct route separation",
+  "schema_version": "atsolver-c3-resource-sweep-v1",
+  "status": "candidate",
+  "tolerances": [
+    1e-06,
+    1e-08,
+    1e-10
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "ablation_contrasts": {
+    "D - C": "structure alone",
+    "E - C": "magnitude alone",
+    "G - D": "what magnitude adds once structure is present",
+    "G - E": "what structure adds once magnitude is present"
+  },
+  "budgets": {
+    "execution_budget": 1,
+    "proposal_budget": 1,
+    "why": "one-shot so the channel effect is not confounded with revision dynamics; a sequential arm would mix the value of seeing an image with the value of trying again"
+  },
+  "candidate_sha256": "3d0d6b4cbaa0e779327e09094d18b37951dbee1639123e59e79dac81f780220f",
+  "cases": "all 35 advisor research workloads",
+  "channels": [
+    {
+      "id": "C",
+      "panels": [],
+      "receives": "numeric card and exact render statistics, no pixels",
+      "role": "reference"
+    },
+    {
+      "id": "D",
+      "isolates": "sparsity structure",
+      "panels": [
+        "structure_natural",
+        "structure_rcm"
+      ],
+      "role": "treatment"
+    },
+    {
+      "id": "E",
+      "isolates": "coefficient magnitude and sign",
+      "panels": [
+        "magnitude_positive",
+        "magnitude_negative"
+      ],
+      "role": "treatment"
+    },
+    {
+      "id": "G",
+      "isolates": "both together",
+      "panels": [
+        "structure_natural",
+        "structure_rcm",
+        "magnitude_positive",
+        "magnitude_negative"
+      ],
+      "role": "treatment"
+    }
+  ],
+  "complementarity_test": "if (D - C) + (E - C) is approximately (G - C) the two channels carry independent information; if G is near the larger of the two they are redundant",
+  "contribution": "C2_multimodal_matrix_evidence",
+  "cost_accounting": "all four arms are charged the same shared render wall time because every arm receives statistics produced by the render pass; image input tokens are charged only where PNGs are attached and are reported beside the effect; a channel that helps but costs more than it saves is not a contribution",
+  "design_invariant": "the numeric card, render statistics, system instruction, user text, and four canonical panel-slot labels are byte-identical across all four channels; only pixels vary through insertion of PNG bytes into the already-labeled slots. The renderer produces every panel and the statistics in one pass, so channel selection cannot perturb the numeric half of the prompt",
+  "panel_identification_protocol": "shared_four_text_slots_then_selected_png_v1",
+  "panel_identification_details": "all arms receive four identical text slots in canonical G order: structure_natural, structure_rcm, magnitude_positive, magnitude_negative. A channel inserts only its declared PNG after the corresponding shared label; absent slots retain the same label and no image. This preserves pixel-only treatment while making every attached panel semantically unambiguous",
+  "primary_contrast": "G - C",
+  "provider_requirement": "image input; the frozen provider must be identical across all four channels of one comparison",
+  "question": "do rendered matrix views improve selection beyond the shared numerical summaries every arm already receives",
+  "renderer": {
+    "bins": 128,
+    "magnitude_scale": "12-decade shared log scale, sign carried by panel not hue",
+    "module": "agentic_solver.evidence.render",
+    "rcm_construction": "Boolean union of A and A.T, never the numeric sum: opposite signs must not cancel and erase a graph edge",
+    "resolution": 512,
+    "structure_scale": "log1p(count), natural and RCM share one normalisation",
+    "version": "atsolver-render-v2"
+  },
+  "population_id": "advisor-research-v1",
+  "population_workload_count": 35,
+  "schema_version": "atsolver-c2-multimodal-design-v2",
+  "status": "candidate",
+  "what_images_do_not_establish": "pixels aggregate bins rather than individual coefficients, so a view neither certifies symmetric positive definiteness nor predicts fill-in"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "implementation_audit",
+  "title": "Implementation, readiness and source-binding audit",
+  "implementation": "extended",
+  "source_files": [
+    "src/agentic_solver/cli/audit_formal_protocol_readiness.py",
+    "src/agentic_solver/cli/snapshot_formal_implementation.py",
+    "src/agentic_solver/cli/build_formal_freeze_candidates.py",
+    "src/agentic_solver/cli/freeze_formal_protocol.py",
+    "src/agentic_solver/cli/seal_formal_campaign_plan.py",
+    "src/agentic_solver/formal_protocol/campaign_plan.py",
+    "src/agentic_solver/formal_protocol/plan_sealing.py"
+  ],
+  "config_files": [],
+  "phases": {
+    "snapshot": {
+      "kind": "module",
+      "target": "agentic_solver.cli.snapshot_formal_implementation",
+      "args": [],
+      "description": "Write current implementation binding.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "audit": {
+      "kind": "module",
+      "target": "agentic_solver.cli.audit_formal_protocol_readiness",
+      "args": [],
+      "description": "Inspect formal-protocol readiness; does not run a study.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "freeze-protocol": {
+      "kind": "module",
+      "target": "agentic_solver.cli.freeze_formal_protocol",
+      "args": [],
+      "description": "Promote reviewed hash-bound calibration/protocol artifacts.",
+      "execution": "offline",
+      "cgroup": false
+    },
+    "seal-plan": {
+      "kind": "module",
+      "target": "agentic_solver.cli.seal_formal_campaign_plan",
+      "args": [],
+      "description": "Seal a reviewed plan against its protocol artifacts.",
+      "execution": "offline",
+      "cgroup": false
+    }
+  }
+}

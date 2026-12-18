@@ -1,0 +1,25 @@
+{
+  "candidate_sha256": "df9feb216b8d54ce132e8633cd6ab172fc89135040808b2ed125febefcc61962",
+  "cross_matrix_setup_reuse": "not implemented; no claim",
+  "freeze_blockers": [
+    "freeze exact Q sequence families and rebuild schedule after pilot"
+  ],
+  "krylov_recycling": "not implemented; no claim",
+  "regime_M": [
+    "rebuild_every_rhs",
+    "library_default_reuse",
+    "validated_setup_reuse",
+    "lifecycle_aware"
+  ],
+  "regime_Q": [
+    "cold_static",
+    "verified_warm_start",
+    "policy_carryover",
+    "carryover_prespecified_rebuild"
+  ],
+  "regime_S": "one system, one RHS, one shared proposal/execution controller",
+  "rq3_action_budget": "prespecified lifecycle controls receive one proposal/action; budget-matched joint independent and structured arms receive the frozen N-slot horizon",
+  "same_matrix_reuse": "CSR fingerprint equality checked before validated reuse",
+  "status": "ready_for_review",
+  "worker_isolation": "fresh spawn process per workload-arm plus one fresh child per legal numerical action; native action failure consumes one trusted slot without destroying controller history; outer/action peak RSS, action wall time, exit code, timeout, and retained outer RSS audited"
+}

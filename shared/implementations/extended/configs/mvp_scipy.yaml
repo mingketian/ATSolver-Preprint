@@ -1,0 +1,17 @@
+# Documentation-only config for the future SciPy MVP stage.
+cases:
+  - poisson_2d_small
+  - random_spd_small
+  - random_nonsymmetric_small
+
+workflows:
+  - cg_none
+  - cg_jacobi
+  - gmres_none
+  - gmres_jacobi
+  - gmres_ilu
+  - direct
+
+budget:
+  max_attempts: 3
+  timeout_sec: 30

@@ -1,0 +1,37 @@
+{
+  "axes": {
+    "best_of_n_width": [
+      6,
+      12
+    ],
+    "frontier_width": [
+      3
+    ],
+    "repair_slack": [
+      2,
+      6
+    ]
+  },
+  "benchmark_evidence_tier": "teacher_screened_primary_population",
+  "defaults": {
+    "best_of_n_width": 3,
+    "frontier_width": 2,
+    "repair_slack": 3,
+    "repairs_per_branch": 2
+  },
+  "design": "prespecified_one_factor_at_a_time",
+  "generated": {
+    "best_of_n_width_12": "study/four_contributions_v3/plans/sensitivity/best_of_n_width_12.candidate.json",
+    "best_of_n_width_6": "study/four_contributions_v3/plans/sensitivity/best_of_n_width_6.candidate.json",
+    "frontier_width_3": "study/four_contributions_v3/plans/sensitivity/frontier_width_3.candidate.json",
+    "repair_slack_2": "study/four_contributions_v3/plans/sensitivity/repair_slack_2.candidate.json",
+    "repair_slack_6": "study/four_contributions_v3/plans/sensitivity/repair_slack_6.candidate.json"
+  },
+  "implementation_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+  "index_sha256": "36750c62d10b9e5faf4b972beb751ee52727ae1212aec375e8da08a03ebb08f1",
+  "pooling_rule": "diagnostic_only_never_select_confirmatory_setting_posthoc",
+  "protocol_sha256": "9bae30e3a3dede26ebd0b026ebb0abd0931213db5427ef36719deefa8077fb22",
+  "schema_version": "atsolver-native-sensitivity-index-v1",
+  "status": "draft_diagnostic_requires_preflight_and_freeze",
+  "workload_count_per_plan": 35
+}

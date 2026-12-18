@@ -1,0 +1,38 @@
+{
+  "provider": "openai",
+  "model_id": "gpt-5.6-terra",
+  "transport": "openai_chat",
+  "effort": "medium",
+  "input_price_per_million_usd": 2.0,
+  "output_price_per_million_usd": 12.0,
+  "cache_read_price_per_million_usd": 0.2,
+  "cache_creation_price_per_million_usd": null,
+  "pricing_source": "OpenAI model pricing page",
+  "temperature": null,
+  "thinking_level": null,
+  "max_completion_tokens": 8192,
+  "timeout_sec": 90.0,
+  "request_seed_supported": false,
+  "retry_policy": {
+    "backoff_multiplier": 2.0,
+    "initial_backoff_sec": 0.5,
+    "jitter_ratio": 0.25,
+    "max_attempts": 4,
+    "max_backoff_sec": 8.0,
+    "max_retry_after_sec": 10.0,
+    "max_total_retry_sleep_sec": 10.0,
+    "respect_retry_after": true,
+    "retry_on_transport_error": true,
+    "retryable_http_statuses": [
+      408,
+      409,
+      425,
+      429,
+      500,
+      502,
+      503,
+      504,
+      529
+    ]
+  }
+}

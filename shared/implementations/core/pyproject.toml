@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atsolver"
+version = "1.0.0"
+description = "Agentic tuning of sparse linear solvers with numerical feedback"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = [
+  "numpy==2.5.2",
+  "scipy==1.18.0",
+  "pydantic==2.13.4",
+  "psutil==7.2.2",
+  "pyamg==5.3.0",
+  "networkx==3.6.1",
+  "pillow==12.3.0",
+]
+
+[project.optional-dependencies]
+smac = [
+  "smac==2.4.0",
+  "ConfigSpace==1.2.2",
+  "scikit-learn==1.6.1",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/atsolver/protocol/schemas.py" = ["E402"]
